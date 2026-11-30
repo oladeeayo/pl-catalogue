@@ -109,16 +109,16 @@ fixture_id,gw,kickoff_time,home_team,away_team,home_score,away_score,finished,st
 108,11,2026-11-21T12:30:00Z,Man City,Fulham,1.0,1.0,1,1,2,5,31287
 109,11,2026-11-21T17:30:00Z,Newcastle,Arsenal,2.0,2.0,1,1,4,3,31288
 110,11,2026-11-21T15:00:00Z,Spurs,Ipswich Town,2.0,0.0,1,1,2,3,31289
-111,12,2026-11-29T16:30:00Z,Arsenal,Man City,,,0,0,4,5,31290
-112,12,2026-11-29T14:05:00Z,Brighton,Newcastle,,,0,0,3,4,31291
-113,12,2026-11-29T14:05:00Z,Crystal Palace,Hull City,,,0,0,2,2,31292
-114,12,2026-11-29T12:00:00Z,Everton,Liverpool,,,0,0,4,3,31293
-115,12,2026-11-29T14:05:00Z,Fulham,Bournemouth,,,0,0,3,3,31294
-116,12,2026-11-28T17:30:00Z,Ipswich Town,Aston Villa,,,0,0,3,2,31295
-117,12,2026-11-28T15:00:00Z,Leeds,Coventry City,,,0,0,2,3,31296
-118,12,2026-11-28T15:00:00Z,Man Utd,Brentford,,,0,0,3,3,31297
-119,12,2026-11-27T20:00:00Z,Nott'm Forest,Chelsea,,,0,0,4,2,31298
-120,12,2026-11-29T14:05:00Z,Sunderland,Spurs,,,0,0,3,3,31299
+111,12,2026-11-29T16:30:00Z,Arsenal,Man City,2.0,2.0,1,1,4,5,31290
+112,12,2026-11-29T14:05:00Z,Brighton,Newcastle,0.0,1.0,1,1,3,4,31291
+113,12,2026-11-29T14:05:00Z,Crystal Palace,Hull City,2.0,3.0,1,1,2,2,31292
+114,12,2026-11-29T12:00:00Z,Everton,Liverpool,1.0,1.0,1,1,4,3,31293
+115,12,2026-11-29T14:05:00Z,Fulham,Bournemouth,1.0,2.0,1,1,3,3,31294
+116,12,2026-11-28T17:30:00Z,Ipswich Town,Aston Villa,2.0,2.0,1,1,3,2,31295
+117,12,2026-11-28T15:00:00Z,Leeds,Coventry City,3.0,0.0,1,1,2,3,31296
+118,12,2026-11-28T15:00:00Z,Man Utd,Brentford,0.0,4.0,1,1,3,3,31297
+119,12,2026-11-27T20:00:00Z,Nott'm Forest,Chelsea,3.0,2.0,1,1,4,2,31298
+120,12,2026-11-29T14:05:00Z,Sunderland,Spurs,0.0,2.0,1,1,3,3,31299
 121,13,2026-12-02T20:15:00Z,Aston Villa,Everton,,,0,0,3,3,31301
 122,13,2026-12-02T20:15:00Z,Bournemouth,Brighton,,,0,0,4,4,31300
 123,13,2026-12-02T20:15:00Z,Brentford,Arsenal,,,0,0,4,4,31302
