@@ -123,7 +123,7 @@ fixture_id,gw,kickoff_time,home_team,away_team,home_score,away_score,finished,st
 122,13,2026-12-02T20:15:00Z,Bournemouth,Brighton,,,0,0,4,4,31300
 123,13,2026-12-02T20:15:00Z,Brentford,Arsenal,,,0,0,4,4,31302
 124,13,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,,,0,0,2,4,31303
-125,13,2026-12-01T20:00:00Z,Coventry City,Ipswich Town,,,0,0,2,2,31304
+125,13,2026-12-01T20:00:00Z,Coventry City,Ipswich Town,2.0,0.0,0,1,2,2,31304
 126,13,2026-12-02T19:30:00Z,Hull City,Nott'm Forest,,,0,0,3,2,31305
 127,13,2026-12-02T19:30:00Z,Liverpool,Sunderland,,,0,0,2,4,31306
 128,13,2026-12-02T19:30:00Z,Man City,Leeds,,,0,0,3,5,31307
