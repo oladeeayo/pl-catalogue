@@ -7,11 +7,11 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 692361,31203,28,3,2026-09-05 14:00:00,80,499,Pedro Porro,Jan Paul van Hecke,0.529,0.068,0.0062,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31203
 695663,31221,48,5,2026-09-19 11:30:00,10,499,Pedro Porro,,0.722,0.376,0.0134,MissedShots,FromCorner,RightFoot,None,h,understat,31221
 700843,31255,73,8,2026-10-24 16:30:00,81,499,Pedro Porro,,0.744,0.433,0.0576,BlockedShot,DirectFreekick,RightFoot,Standard,a,understat,31255
-9342128,,90,9,2026-10-31,52,499,Pedro Porro,,0.746,0.688,0.0237,shot,assisted,right-foot,,h,sofascore,16363910
-9342438,,90,9,2026-10-31,65,499,Pedro Porro,,0.957,0.658,0.053,shot,assisted,right-foot,,h,sofascore,16363910
-9342899,,90,9,2026-10-31,88,499,Pedro Porro,,0.853,0.387,0.0524,shot,corner,right-foot,,h,sofascore,16363910
-9893529,,130,13,2026-12-03,33,499,Pedro Porro,,0.778,0.295,0.0479,shot,free-kick,right-foot,,h,sofascore,16363693
-9932890,,140,14,2026-12-06,54,499,Pedro Porro,,0.742,0.565,0.0592,shot,fast-break,right-foot,,h,sofascore,16363708
-9933474,,140,14,2026-12-06,67,499,Pedro Porro,,0.889,0.656,0.0927,shot,assisted,right-foot,,h,sofascore,16363708
-9933734,,140,14,2026-12-06,78,499,Pedro Porro,,0.79,0.562,0.0818,shot,assisted,right-foot,,h,sofascore,16363708
-9933737,,140,14,2026-12-06,78,499,Pedro Porro,,0.802,0.573,0.0477,shot,regular,left-foot,,h,sofascore,16363708
+9342128,,90,9,2026-10-31,52,499,Pedro Porro,,0.746,0.312,0.0237,shot,assisted,right-foot,,h,sofascore,16363910
+9342438,,90,9,2026-10-31,65,499,Pedro Porro,,0.957,0.342,0.053,shot,assisted,right-foot,,h,sofascore,16363910
+9342899,,90,9,2026-10-31,88,499,Pedro Porro,,0.853,0.613,0.0524,shot,corner,right-foot,,h,sofascore,16363910
+9893529,,130,13,2026-12-03,33,499,Pedro Porro,,0.778,0.705,0.0479,shot,free-kick,right-foot,,h,sofascore,16363693
+9932890,,140,14,2026-12-06,54,499,Pedro Porro,,0.742,0.435,0.0592,shot,fast-break,right-foot,,h,sofascore,16363708
+9933474,,140,14,2026-12-06,67,499,Pedro Porro,,0.889,0.344,0.0927,shot,assisted,right-foot,,h,sofascore,16363708
+9933734,,140,14,2026-12-06,78,499,Pedro Porro,,0.79,0.438,0.0818,shot,assisted,right-foot,,h,sofascore,16363708
+9933737,,140,14,2026-12-06,78,499,Pedro Porro,,0.802,0.427,0.0477,shot,regular,left-foot,,h,sofascore,16363708

@@ -3,5 +3,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 692355,31203,28,3,2026-09-05 14:00:00,54,503,Van de Ven,Sávio,0.977,0.491,0.6257,MissedShots,FromCorner,Head,Aerial,a,understat,31203
 695694,31221,48,5,2026-09-19 11:30:00,94,503,Van de Ven,Andrew Robertson,0.895,0.527,0.0432,MissedShots,FromCorner,Head,Chipped,h,understat,31221
 700141,31249,70,7,2026-10-19 19:00:00,51,503,Van de Ven,Mohammed Kudus,0.916,0.385,0.0507,MissedShots,FromCorner,RightFoot,Cross,h,understat,31249
-9810232,,120,12,2026-11-29,32,503,Van de Ven,,0.793,0.362,0.0316,shot,assisted,left-foot,,a,sofascore,16363675
-9933215,,140,14,2026-12-06,65,503,Van de Ven,,0.911,0.485,0.0512,shot,corner,head,,h,sofascore,16363708
+9810232,,120,12,2026-11-29,32,503,Van de Ven,,0.793,0.638,0.0316,shot,assisted,left-foot,,a,sofascore,16363675
+9933215,,140,14,2026-12-06,65,503,Van de Ven,,0.911,0.515,0.0512,shot,corner,head,,h,sofascore,16363708

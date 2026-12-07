@@ -8,6 +8,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697470,31234,60,6,2026-10-10 14:00:00,73,533,Mukiele,Noah Sadiki,0.753,0.445,0.0228,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31234
 697474,31234,60,6,2026-10-10 14:00:00,77,533,Mukiele,Kevin Danso,0.761,0.429,0.0256,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31234
 701522,31259,80,8,2026-10-25 16:30:00,12,533,Mukiele,Noah Sadiki,0.675,0.424,0.0083,MissedShots,OpenPlay,RightFoot,LayOff,h,understat,31259
-9874898,,127,13,2026-12-02,13,533,Mukiele,,0.908,0.511,0.0445,shot,corner,head,,a,sofascore,16363687
-9927635,,138,14,2026-12-06,49,533,Mukiele,,0.751,0.657,0.0203,shot,assisted,right-foot,,a,sofascore,16363706
-9927888,,138,14,2026-12-06,57,533,Mukiele,,0.815,0.519,0.0799,shot,assisted,left-foot,,a,sofascore,16363706
+9874898,,127,13,2026-12-02,13,533,Mukiele,,0.908,0.489,0.0445,shot,corner,head,,a,sofascore,16363687
+9927635,,138,14,2026-12-06,49,533,Mukiele,,0.751,0.343,0.0203,shot,assisted,right-foot,,a,sofascore,16363706
+9927888,,138,14,2026-12-06,57,533,Mukiele,,0.815,0.481,0.0799,shot,assisted,left-foot,,a,sofascore,16363706

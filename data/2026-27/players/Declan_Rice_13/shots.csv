@@ -5,11 +5,11 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 695965,31224,42,5,2026-09-19 14:00:00,92,13,Rice,Riccardo Calafiori,0.7,0.381,0.0076,MissedShots,OpenPlay,LeftFoot,None,a,understat,31224
 699910,31248,69,7,2026-10-18 15:30:00,71,13,Rice,Jurriën Timber,0.886,0.416,0.1103,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31248
 700652,31254,71,8,2026-10-24 14:00:00,3,13,Rice,Ben White,0.804,0.342,0.0262,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31254
-9361173,,87,9,2026-11-01,15,13,Rice,,0.744,0.311,0.0217,shot,assisted,right-foot,,a,sofascore,16363907
-9361392,,87,9,2026-11-01,25,13,Rice,,0.842,0.646,0.0552,shot,assisted,right-foot,,a,sofascore,16363907
-9361907,,87,9,2026-11-01,45,13,Rice,,0.757,0.536,0.0467,shot,assisted,right-foot,,a,sofascore,16363907
-9466438,,91,10,2026-11-07,28,13,Rice,,0.788,0.605,0.0521,shot,regular,right-foot,,h,sofascore,16363911
-9466670,,91,10,2026-11-07,35,13,Rice,,0.786,0.262,0.0159,shot,set-piece,right-foot,,h,sofascore,16363911
-9466904,,91,10,2026-11-07,45,13,Rice,,0.904,0.49,0.0589,shot,assisted,head,,h,sofascore,16363911
-9689777,,109,11,2026-11-21,29,13,Rice,,0.722,0.513,0.0218,shot,set-piece,right-foot,,a,sofascore,16363662
-9932835,,140,14,2026-12-06,49,13,Rice,,0.812,0.507,0.0248,shot,corner,right-foot,,a,sofascore,16363708
+9361173,,87,9,2026-11-01,15,13,Rice,,0.744,0.689,0.0217,shot,assisted,right-foot,,a,sofascore,16363907
+9361392,,87,9,2026-11-01,25,13,Rice,,0.842,0.354,0.0552,shot,assisted,right-foot,,a,sofascore,16363907
+9361907,,87,9,2026-11-01,45,13,Rice,,0.757,0.464,0.0467,shot,assisted,right-foot,,a,sofascore,16363907
+9466438,,91,10,2026-11-07,28,13,Rice,,0.788,0.395,0.0521,shot,regular,right-foot,,h,sofascore,16363911
+9466670,,91,10,2026-11-07,35,13,Rice,,0.786,0.738,0.0159,shot,set-piece,right-foot,,h,sofascore,16363911
+9466904,,91,10,2026-11-07,45,13,Rice,,0.904,0.51,0.0589,shot,assisted,head,,h,sofascore,16363911
+9689777,,109,11,2026-11-21,29,13,Rice,,0.722,0.487,0.0218,shot,set-piece,right-foot,,a,sofascore,16363662
+9932835,,140,14,2026-12-06,49,13,Rice,,0.812,0.493,0.0248,shot,corner,right-foot,,a,sofascore,16363708

@@ -1,8 +1,8 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
-9338838,,83,9,2026-10-31,54,489,Yates,,0.933,0.471,0.2803,shot,assisted,head,,a,sofascore,16363903
-9470469,,99,10,2026-11-07,67,489,Yates,,0.821,0.354,0.022,shot,assisted,right-foot,,h,sofascore,16363919
-9874912,,126,13,2026-12-02,17,489,Yates,,0.733,0.69,0.0191,shot,throw-in-set-piece,left-foot,,a,sofascore,16363685
-9875328,,126,13,2026-12-02,43,489,Yates,,0.796,0.613,0.027,shot,assisted,right-foot,,a,sofascore,16363685
-9875753,,126,13,2026-12-02,48,489,Yates,,0.752,0.485,0.0188,shot,assisted,right-foot,,a,sofascore,16363685
-9876232,,126,13,2026-12-02,75,489,Yates,,0.787,0.564,0.0189,shot,regular,left-foot,,a,sofascore,16363685
-9912956,,139,14,2026-12-05,19,489,Yates,,0.951,0.528,0.2696,shot,corner,head,,h,sofascore,16363707
+9338838,,83,9,2026-10-31,54,489,Yates,,0.933,0.529,0.2803,shot,assisted,head,,a,sofascore,16363903
+9470469,,99,10,2026-11-07,67,489,Yates,,0.821,0.646,0.022,shot,assisted,right-foot,,h,sofascore,16363919
+9874912,,126,13,2026-12-02,17,489,Yates,,0.733,0.31,0.0191,shot,throw-in-set-piece,left-foot,,a,sofascore,16363685
+9875328,,126,13,2026-12-02,43,489,Yates,,0.796,0.387,0.027,shot,assisted,right-foot,,a,sofascore,16363685
+9875753,,126,13,2026-12-02,48,489,Yates,,0.752,0.515,0.0188,shot,assisted,right-foot,,a,sofascore,16363685
+9876232,,126,13,2026-12-02,75,489,Yates,,0.787,0.436,0.0189,shot,regular,left-foot,,a,sofascore,16363685
+9912956,,139,14,2026-12-05,19,489,Yates,,0.951,0.472,0.2696,shot,corner,head,,h,sofascore,16363707

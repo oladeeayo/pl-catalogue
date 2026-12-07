@@ -14,8 +14,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699553,31245,63,7,2026-10-18 13:00:00,83,504,Vuskovic,Maxim De Cuyper,0.973,0.57,0.3538,SavedShot,FromCorner,Head,Cross,h,understat,31245
 701131,31252,78,8,2026-10-25 14:00:00,47,504,Vuskovic,Maxim De Cuyper,0.924,0.538,0.0975,MissedShots,FromCorner,Head,Cross,a,understat,31252
 701133,31252,78,8,2026-10-25 14:00:00,60,504,Vuskovic,,0.764,0.58,0.0709,MissedShots,DirectFreekick,RightFoot,Standard,a,understat,31252
-9484103,,92,10,2026-11-08,34,504,Vuskovic,,0.701,0.687,0.0148,shot,assisted,right-foot,,h,sofascore,16363912
-9809900,,112,12,2026-11-29,13,504,Vuskovic,,0.762,0.685,0.0177,shot,assisted,left-foot,,h,sofascore,16363666
-9810170,,112,12,2026-11-29,26,504,Vuskovic,,0.825,0.526,0.0502,shot,corner,right-foot,,h,sofascore,16363666
-9875856,,122,13,2026-12-02,35,504,Vuskovic,,0.872,0.521,0.0662,shot,set-piece,right-foot,,a,sofascore,16363678
-9876929,,122,13,2026-12-02,74,504,Vuskovic,,0.968,0.451,0.1932,shot,corner,left-foot,,a,sofascore,16363678
+9484103,,92,10,2026-11-08,34,504,Vuskovic,,0.701,0.313,0.0148,shot,assisted,right-foot,,h,sofascore,16363912
+9809900,,112,12,2026-11-29,13,504,Vuskovic,,0.762,0.315,0.0177,shot,assisted,left-foot,,h,sofascore,16363666
+9810170,,112,12,2026-11-29,26,504,Vuskovic,,0.825,0.474,0.0502,shot,corner,right-foot,,h,sofascore,16363666
+9875856,,122,13,2026-12-02,35,504,Vuskovic,,0.872,0.479,0.0662,shot,set-piece,right-foot,,a,sofascore,16363678
+9876929,,122,13,2026-12-02,74,504,Vuskovic,,0.968,0.549,0.1932,shot,corner,left-foot,,a,sofascore,16363678

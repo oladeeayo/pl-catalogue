@@ -19,19 +19,19 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 701118,31252,78,8,2026-10-25 14:00:00,18,379,Isak,,0.859,0.356,0.0736,MissedShots,OpenPlay,RightFoot,BallRecovery,h,understat,31252
 701119,31252,78,8,2026-10-25 14:00:00,20,379,Isak,Bradley Barcola,0.948,0.447,0.5952,Goal,OpenPlay,LeftFoot,Pass,h,understat,31252
 701120,31252,78,8,2026-10-25 14:00:00,26,379,Isak,Cody Gakpo,0.889,0.283,0.0984,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31252
-9361634,,87,9,2026-11-01,36,379,Isak,,0.867,0.354,0.0518,shot,assisted,left-foot,,h,sofascore,16363907
-9362600,,87,9,2026-11-01,56,379,Isak,,0.93,0.317,0.0312,shot,assisted,left-foot,,h,sofascore,16363907
-9483567,,93,10,2026-11-08,4,379,Isak,,0.91,0.348,0.0545,shot,assisted,left-foot,,a,sofascore,16363913
-9485425,,93,10,2026-11-08,87,379,Isak,,0.849,0.532,0.3058,shot,fast-break,right-foot,,a,sofascore,16363913
-9485481,,93,10,2026-11-08,89,379,Isak,,0.918,0.413,0.1465,shot,fast-break,right-foot,,a,sofascore,16363913
-9703282,,107,11,2026-11-22,6,379,Isak,,0.898,0.591,0.3011,shot,fast-break,right-foot,,h,sofascore,16363660
-9703516,,107,11,2026-11-22,16,379,Isak,,0.85,0.478,0.186,shot,assisted,right-foot,,h,sofascore,16363660
-9703586,,107,11,2026-11-22,21,379,Isak,,0.929,0.488,0.1742,shot,assisted,right-foot,,h,sofascore,16363660
-9704008,,107,11,2026-11-22,40,379,Isak,,0.948,0.546,0.2085,shot,assisted,right-foot,,h,sofascore,16363660
-9704713,,107,11,2026-11-22,62,379,Isak,,0.913,0.654,0.2118,shot,fast-break,right-foot,,h,sofascore,16363660
-9704871,,107,11,2026-11-22,75,379,Isak,,0.873,0.442,0.235,shot,fast-break,right-foot,,h,sofascore,16363660
-9807350,,114,12,2026-11-29,7,379,Isak,,0.816,0.393,0.0789,shot,fast-break,right-foot,,a,sofascore,16363668
-9807803,,114,12,2026-11-29,36,379,Isak,,0.912,0.499,0.4745,shot,assisted,right-foot,,a,sofascore,16363668
-9809058,,114,12,2026-11-29,85,379,Isak,,0.882,0.612,0.1269,shot,assisted,left-foot,,a,sofascore,16363668
-9875169,,127,13,2026-12-02,30,379,Isak,,0.964,0.53,0.6,shot,assisted,head,,h,sofascore,16363687
-9907996,,134,14,2026-12-05,7,379,Isak,,0.777,0.556,0.0265,shot,assisted,right-foot,,a,sofascore,16363701
+9361634,,87,9,2026-11-01,36,379,Isak,,0.867,0.646,0.0518,shot,assisted,left-foot,,h,sofascore,16363907
+9362600,,87,9,2026-11-01,56,379,Isak,,0.93,0.683,0.0312,shot,assisted,left-foot,,h,sofascore,16363907
+9483567,,93,10,2026-11-08,4,379,Isak,,0.91,0.652,0.0545,shot,assisted,left-foot,,a,sofascore,16363913
+9485425,,93,10,2026-11-08,87,379,Isak,,0.849,0.468,0.3058,shot,fast-break,right-foot,,a,sofascore,16363913
+9485481,,93,10,2026-11-08,89,379,Isak,,0.918,0.587,0.1465,shot,fast-break,right-foot,,a,sofascore,16363913
+9703282,,107,11,2026-11-22,6,379,Isak,,0.898,0.409,0.3011,shot,fast-break,right-foot,,h,sofascore,16363660
+9703516,,107,11,2026-11-22,16,379,Isak,,0.85,0.522,0.186,shot,assisted,right-foot,,h,sofascore,16363660
+9703586,,107,11,2026-11-22,21,379,Isak,,0.929,0.512,0.1742,shot,assisted,right-foot,,h,sofascore,16363660
+9704008,,107,11,2026-11-22,40,379,Isak,,0.948,0.454,0.2085,shot,assisted,right-foot,,h,sofascore,16363660
+9704713,,107,11,2026-11-22,62,379,Isak,,0.913,0.346,0.2118,shot,fast-break,right-foot,,h,sofascore,16363660
+9704871,,107,11,2026-11-22,75,379,Isak,,0.873,0.558,0.235,shot,fast-break,right-foot,,h,sofascore,16363660
+9807350,,114,12,2026-11-29,7,379,Isak,,0.816,0.607,0.0789,shot,fast-break,right-foot,,a,sofascore,16363668
+9807803,,114,12,2026-11-29,36,379,Isak,,0.912,0.501,0.4745,shot,assisted,right-foot,,a,sofascore,16363668
+9809058,,114,12,2026-11-29,85,379,Isak,,0.882,0.388,0.1269,shot,assisted,left-foot,,a,sofascore,16363668
+9875169,,127,13,2026-12-02,30,379,Isak,,0.964,0.47,0.6,shot,assisted,head,,h,sofascore,16363687
+9907996,,134,14,2026-12-05,7,379,Isak,,0.777,0.444,0.0265,shot,assisted,right-foot,,a,sofascore,16363701

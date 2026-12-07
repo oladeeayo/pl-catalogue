@@ -5,7 +5,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 691349,31198,18,2,2026-08-30 15:30:00,85,415,Dorgu,Bryan Mbeumo,0.968,0.591,0.1869,SavedShot,OpenPlay,Head,Cross,h,understat,31198
 691352,31198,18,2,2026-08-30 15:30:00,96,415,Dorgu,Benjamin Sesko,0.856,0.695,0.0985,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31198
 696692,31229,50,5,2026-09-20 15:30:00,93,415,Dorgu,Bryan Mbeumo,0.961,0.563,0.0639,MissedShots,FromCorner,Head,Aerial,a,understat,31229
-9488644,,98,10,2026-11-08,90,415,Dorgu,,0.973,0.519,0.35,shot,corner,head,,h,sofascore,16363918
-9792090,,118,12,2026-11-28,18,415,Dorgu,,0.958,0.443,0.3675,shot,assisted,head,,h,sofascore,16363672
-9792679,,118,12,2026-11-28,43,415,Dorgu,,0.936,0.466,0.1973,shot,regular,right-foot,,h,sofascore,16363672
-9793366,,118,12,2026-11-28,54,415,Dorgu,,0.898,0.374,0.1017,shot,assisted,left-foot,,h,sofascore,16363672
+9488644,,98,10,2026-11-08,90,415,Dorgu,,0.973,0.481,0.35,shot,corner,head,,h,sofascore,16363918
+9792090,,118,12,2026-11-28,18,415,Dorgu,,0.958,0.557,0.3675,shot,assisted,head,,h,sofascore,16363672
+9792679,,118,12,2026-11-28,43,415,Dorgu,,0.936,0.534,0.1973,shot,regular,right-foot,,h,sofascore,16363672
+9793366,,118,12,2026-11-28,54,415,Dorgu,,0.898,0.626,0.1017,shot,assisted,left-foot,,h,sofascore,16363672

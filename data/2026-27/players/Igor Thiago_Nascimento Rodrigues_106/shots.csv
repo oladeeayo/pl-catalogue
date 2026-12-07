@@ -17,9 +17,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699000,31242,62,7,2026-10-17 14:00:00,32,106,Thiago,Kristoffer Ajer,0.97,0.564,0.1059,MissedShots,SetPiece,Head,HeadPass,h,understat,31242
 699019,31242,62,7,2026-10-17 14:00:00,72,106,Thiago,,0.93,0.548,0.0912,MissedShots,OpenPlay,RightFoot,None,h,understat,31242
 701171,31258,76,8,2026-10-25 14:00:00,0,106,Thiago,Michael Kayode,0.91,0.467,0.0957,MissedShots,OpenPlay,Head,Cross,a,understat,31258
-9337470,,83,9,2026-10-31,20,106,Thiago,,0.82,0.336,0.0334,shot,fast-break,left-foot,,h,sofascore,16363903
-9339302,,83,9,2026-10-31,76,106,Thiago,,0.911,0.441,0.2495,shot,fast-break,right-foot,,h,sofascore,16363903
-9483710,,92,10,2026-11-08,12,106,Thiago,,0.759,0.585,0.056,shot,assisted,right-foot,,a,sofascore,16363912
-9915760,,133,14,2026-12-05,68,106,Thiago,,0.911,0.426,0.1294,shot,set-piece,right-foot,,h,sofascore,16363700
-9915771,,133,14,2026-12-05,71,106,Thiago,,0.94,0.493,0.1466,shot,corner,head,,h,sofascore,16363700
-9915863,,133,14,2026-12-05,88,106,Thiago,,0.992,0.507,0.9899,shot,regular,right-foot,,h,sofascore,16363700
+9337470,,83,9,2026-10-31,20,106,Thiago,,0.82,0.664,0.0334,shot,fast-break,left-foot,,h,sofascore,16363903
+9339302,,83,9,2026-10-31,76,106,Thiago,,0.911,0.559,0.2495,shot,fast-break,right-foot,,h,sofascore,16363903
+9483710,,92,10,2026-11-08,12,106,Thiago,,0.759,0.415,0.056,shot,assisted,right-foot,,a,sofascore,16363912
+9915760,,133,14,2026-12-05,68,106,Thiago,,0.911,0.574,0.1294,shot,set-piece,right-foot,,h,sofascore,16363700
+9915771,,133,14,2026-12-05,71,106,Thiago,,0.94,0.507,0.1466,shot,corner,head,,h,sofascore,16363700
+9915863,,133,14,2026-12-05,88,106,Thiago,,0.992,0.493,0.9899,shot,regular,right-foot,,h,sofascore,16363700

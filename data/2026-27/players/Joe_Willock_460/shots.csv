@@ -15,14 +15,14 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 698539,31239,54,6,2026-10-12 19:00:00,49,460,Willock,Jacob Murphy,0.978,0.577,0.1289,MissedShots,OpenPlay,Head,Cross,a,understat,31239
 698542,31239,54,6,2026-10-12 19:00:00,58,460,Willock,Jacob Murphy,0.899,0.374,0.0895,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31239
 699261,31244,68,7,2026-10-17 16:30:00,14,460,Willock,Lewis Hall,0.99,0.626,0.0811,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31244
-9388287,,89,9,2026-11-02,30,460,Willock,,0.805,0.318,0.0171,shot,assisted,right-foot,,h,sofascore,16363909
-9389551,,89,9,2026-11-02,61,460,Willock,,0.92,0.534,0.1015,shot,assisted,head,,h,sofascore,16363909
-9467901,,95,10,2026-11-07,78,460,Willock,,0.78,0.536,0.0378,shot,assisted,right-foot,,a,sofascore,16363915
-9690195,,109,11,2026-11-21,52,460,Willock,,0.788,0.329,0.0479,shot,fast-break,right-foot,,h,sofascore,16363662
-9690507,,109,11,2026-11-21,62,460,Willock,,0.987,0.488,0.6642,shot,corner,right-foot,,h,sofascore,16363662
-9690474,,109,11,2026-11-21,65,460,Willock,,0.933,0.27,0.0148,shot,assisted,left-foot,,h,sofascore,16363662
-9690751,,109,11,2026-11-21,73,460,Willock,,0.791,0.534,0.1469,shot,fast-break,right-foot,,h,sofascore,16363662
-9875741,,129,13,2026-12-02,27,460,Willock,,0.909,0.673,0.0376,shot,assisted,right-foot,,h,sofascore,16363691
-9876570,,129,13,2026-12-02,51,460,Willock,,0.909,0.454,0.2765,shot,assisted,right-foot,,h,sofascore,16363691
-9926493,,138,14,2026-12-06,12,460,Willock,,0.796,0.718,0.0295,shot,regular,right-foot,,h,sofascore,16363706
-9927622,,138,14,2026-12-06,48,460,Willock,,0.902,0.503,0.0797,shot,corner,right-foot,,h,sofascore,16363706
+9388287,,89,9,2026-11-02,30,460,Willock,,0.805,0.682,0.0171,shot,assisted,right-foot,,h,sofascore,16363909
+9389551,,89,9,2026-11-02,61,460,Willock,,0.92,0.466,0.1015,shot,assisted,head,,h,sofascore,16363909
+9467901,,95,10,2026-11-07,78,460,Willock,,0.78,0.464,0.0378,shot,assisted,right-foot,,a,sofascore,16363915
+9690195,,109,11,2026-11-21,52,460,Willock,,0.788,0.671,0.0479,shot,fast-break,right-foot,,h,sofascore,16363662
+9690507,,109,11,2026-11-21,62,460,Willock,,0.987,0.512,0.6642,shot,corner,right-foot,,h,sofascore,16363662
+9690474,,109,11,2026-11-21,65,460,Willock,,0.933,0.73,0.0148,shot,assisted,left-foot,,h,sofascore,16363662
+9690751,,109,11,2026-11-21,73,460,Willock,,0.791,0.466,0.1469,shot,fast-break,right-foot,,h,sofascore,16363662
+9875741,,129,13,2026-12-02,27,460,Willock,,0.909,0.327,0.0376,shot,assisted,right-foot,,h,sofascore,16363691
+9876570,,129,13,2026-12-02,51,460,Willock,,0.909,0.546,0.2765,shot,assisted,right-foot,,h,sofascore,16363691
+9926493,,138,14,2026-12-06,12,460,Willock,,0.796,0.282,0.0295,shot,regular,right-foot,,h,sofascore,16363706
+9927622,,138,14,2026-12-06,48,460,Willock,,0.902,0.497,0.0797,shot,corner,right-foot,,h,sofascore,16363706

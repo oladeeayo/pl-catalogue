@@ -20,8 +20,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700638,31253,74,8,2026-10-24 14:00:00,24,268,King,Alex Iwobi,0.926,0.321,0.0725,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31253
 700642,31253,74,8,2026-10-24 14:00:00,55,268,King,,0.784,0.589,0.0306,MissedShots,OpenPlay,RightFoot,None,a,understat,31253
 700647,31253,74,8,2026-10-24 14:00:00,75,268,King,Sander Berge,0.808,0.702,0.0212,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31253
-9466776,,95,10,2026-11-07,37,268,King,,0.806,0.519,0.0358,shot,assisted,right-foot,,h,sofascore,16363915
-9466913,,95,10,2026-11-07,45,268,King,,0.939,0.43,0.1175,shot,regular,head,,h,sofascore,16363915
-9809931,,115,12,2026-11-29,14,268,King,,0.88,0.687,0.042,shot,assisted,right-foot,,h,sofascore,16363669
-9811512,,115,12,2026-11-29,74,268,King,,0.865,0.529,0.1709,shot,assisted,left-foot,,h,sofascore,16363669
-9893338,,130,13,2026-12-03,8,268,King,,0.929,0.517,0.1581,shot,assisted,right-foot,,a,sofascore,16363693
+9466776,,95,10,2026-11-07,37,268,King,,0.806,0.481,0.0358,shot,assisted,right-foot,,h,sofascore,16363915
+9466913,,95,10,2026-11-07,45,268,King,,0.939,0.57,0.1175,shot,regular,head,,h,sofascore,16363915
+9809931,,115,12,2026-11-29,14,268,King,,0.88,0.313,0.042,shot,assisted,right-foot,,h,sofascore,16363669
+9811512,,115,12,2026-11-29,74,268,King,,0.865,0.471,0.1709,shot,assisted,left-foot,,h,sofascore,16363669
+9893338,,130,13,2026-12-03,8,268,King,,0.929,0.483,0.1581,shot,assisted,right-foot,,a,sofascore,16363693

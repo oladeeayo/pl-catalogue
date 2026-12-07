@@ -18,16 +18,16 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 701114,31252,78,8,2026-10-25 14:00:00,13,129,Ayari,Pascal Groß,0.884,0.456,0.3993,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31252
 701123,31252,78,8,2026-10-25 14:00:00,35,129,Ayari,Maxim De Cuyper,0.734,0.549,0.0174,ShotOnPost,OpenPlay,RightFoot,Pass,a,understat,31252
 701135,31252,78,8,2026-10-25 14:00:00,65,129,Ayari,,0.746,0.517,0.0267,MissedShots,OpenPlay,RightFoot,TakeOn,a,understat,31252
-9337271,,88,9,2026-10-31,11,129,Ayari,,0.927,0.504,0.5213,shot,set-piece,left-foot,,a,sofascore,16363908
-9484364,,92,10,2026-11-08,45,129,Ayari,,0.737,0.403,0.0273,shot,assisted,right-foot,,h,sofascore,16363912
-9485125,,92,10,2026-11-08,74,129,Ayari,,0.818,0.336,0.0411,shot,assisted,right-foot,,h,sofascore,16363912
-9485138,,92,10,2026-11-08,75,129,Ayari,,0.869,0.651,0.0361,shot,corner,right-foot,,h,sofascore,16363912
-9485178,,92,10,2026-11-08,77,129,Ayari,,0.844,0.54,0.113,shot,assisted,right-foot,,h,sofascore,16363912
-9701090,,106,11,2026-11-22,21,129,Ayari,,0.923,0.534,0.2216,shot,assisted,right-foot,,a,sofascore,16363659
-9701304,,106,11,2026-11-22,37,129,Ayari,,0.878,0.571,0.1943,shot,assisted,right-foot,,a,sofascore,16363659
-9809661,,112,12,2026-11-29,5,129,Ayari,,0.827,0.515,0.0508,shot,assisted,right-foot,,h,sofascore,16363666
-9810893,,112,12,2026-11-29,46,129,Ayari,,0.788,0.455,0.0558,shot,assisted,right-foot,,h,sofascore,16363666
-9912832,,139,14,2026-12-05,7,129,Ayari,,0.877,0.689,0.0322,shot,assisted,right-foot,,a,sofascore,16363707
-9913136,,139,14,2026-12-05,31,129,Ayari,,0.762,0.336,0.0211,shot,assisted,right-foot,,a,sofascore,16363707
-9913732,,139,14,2026-12-05,49,129,Ayari,,0.874,0.467,0.0254,shot,throw-in-set-piece,head,,a,sofascore,16363707
-9913874,,139,14,2026-12-05,65,129,Ayari,,0.862,0.34,0.0567,shot,assisted,right-foot,,a,sofascore,16363707
+9337271,,88,9,2026-10-31,11,129,Ayari,,0.927,0.496,0.5213,shot,set-piece,left-foot,,a,sofascore,16363908
+9484364,,92,10,2026-11-08,45,129,Ayari,,0.737,0.597,0.0273,shot,assisted,right-foot,,h,sofascore,16363912
+9485125,,92,10,2026-11-08,74,129,Ayari,,0.818,0.664,0.0411,shot,assisted,right-foot,,h,sofascore,16363912
+9485138,,92,10,2026-11-08,75,129,Ayari,,0.869,0.349,0.0361,shot,corner,right-foot,,h,sofascore,16363912
+9485178,,92,10,2026-11-08,77,129,Ayari,,0.844,0.46,0.113,shot,assisted,right-foot,,h,sofascore,16363912
+9701090,,106,11,2026-11-22,21,129,Ayari,,0.923,0.466,0.2216,shot,assisted,right-foot,,a,sofascore,16363659
+9701304,,106,11,2026-11-22,37,129,Ayari,,0.878,0.429,0.1943,shot,assisted,right-foot,,a,sofascore,16363659
+9809661,,112,12,2026-11-29,5,129,Ayari,,0.827,0.485,0.0508,shot,assisted,right-foot,,h,sofascore,16363666
+9810893,,112,12,2026-11-29,46,129,Ayari,,0.788,0.545,0.0558,shot,assisted,right-foot,,h,sofascore,16363666
+9912832,,139,14,2026-12-05,7,129,Ayari,,0.877,0.311,0.0322,shot,assisted,right-foot,,a,sofascore,16363707
+9913136,,139,14,2026-12-05,31,129,Ayari,,0.762,0.664,0.0211,shot,assisted,right-foot,,a,sofascore,16363707
+9913732,,139,14,2026-12-05,49,129,Ayari,,0.874,0.533,0.0254,shot,throw-in-set-piece,head,,a,sofascore,16363707
+9913874,,139,14,2026-12-05,65,129,Ayari,,0.862,0.66,0.0567,shot,assisted,right-foot,,a,sofascore,16363707

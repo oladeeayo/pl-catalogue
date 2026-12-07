@@ -4,6 +4,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 693963,31210,32,4,2026-09-12 14:00:00,92,61,Truffert,Alex Scott,0.896,0.709,0.0467,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31210
 696435,31228,49,5,2026-09-20 13:00:00,84,61,Truffert,David Brooks,0.692,0.727,0.0113,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31228
 699579,31246,61,7,2026-10-18 13:00:00,71,61,Truffert,Ryan Christie,0.729,0.561,0.0185,MissedShots,SetPiece,LeftFoot,Pass,h,understat,31246
-9337792,,82,9,2026-10-31,31,61,Truffert,,0.777,0.282,0.0296,shot,assisted,left-foot,,h,sofascore,16363902
-9485060,,96,10,2026-11-08,76,61,Truffert,,0.768,0.505,0.0196,shot,regular,right-foot,,a,sofascore,16363916
-9875873,,122,13,2026-12-02,39,61,Truffert,,0.852,0.3,0.02,shot,assisted,left-foot,,h,sofascore,16363678
+9337792,,82,9,2026-10-31,31,61,Truffert,,0.777,0.718,0.0296,shot,assisted,left-foot,,h,sofascore,16363902
+9485060,,96,10,2026-11-08,76,61,Truffert,,0.768,0.495,0.0196,shot,regular,right-foot,,a,sofascore,16363916
+9875873,,122,13,2026-12-02,39,61,Truffert,,0.852,0.7,0.02,shot,assisted,left-foot,,h,sofascore,16363678

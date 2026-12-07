@@ -1,4 +1,4 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 695935,31223,46,5,2026-09-19 14:00:00,89,589,Gourna-Douath,,0.761,0.438,0.0113,BlockedShot,OpenPlay,RightFoot,Aerial,a,understat,31223
-9809673,,113,12,2026-11-29,5,589,Gourna-Douath,,0.907,0.63,0.1065,shot,throw-in-set-piece,right-foot,,a,sofascore,16363667
-9910454,,132,14,2026-12-05,29,589,Gourna-Douath,,0.825,0.385,0.0595,shot,regular,right-foot,,a,sofascore,16363698
+9809673,,113,12,2026-11-29,5,589,Gourna-Douath,,0.907,0.37,0.1065,shot,throw-in-set-piece,right-foot,,a,sofascore,16363667
+9910454,,132,14,2026-12-05,29,589,Gourna-Douath,,0.825,0.615,0.0595,shot,regular,right-foot,,a,sofascore,16363698

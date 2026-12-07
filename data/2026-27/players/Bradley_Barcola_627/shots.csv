@@ -7,16 +7,16 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699015,31242,62,7,2026-10-17 14:00:00,65,627,Barcola,Florian Wirtz,0.866,0.493,0.0916,MissedShots,OpenPlay,RightFoot,BallTouch,a,understat,31242
 699021,31242,62,7,2026-10-17 14:00:00,78,627,Barcola,,0.872,0.684,0.0337,ShotOnPost,FromCorner,RightFoot,None,a,understat,31242
 701137,31252,78,8,2026-10-25 14:00:00,72,627,Barcola,Cody Gakpo,0.777,0.473,0.046,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31252
-9363343,,87,9,2026-11-01,90,627,Barcola,,0.899,0.391,0.0745,shot,assisted,right-foot,,h,sofascore,16363907
-9483824,,93,10,2026-11-08,20,627,Barcola,,0.92,0.342,0.1041,shot,assisted,left-foot,,a,sofascore,16363913
-9484147,,93,10,2026-11-08,37,627,Barcola,,0.931,0.425,0.2778,shot,throw-in-set-piece,right-foot,,a,sofascore,16363913
-9484816,,93,10,2026-11-08,58,627,Barcola,,0.908,0.658,0.0647,shot,assisted,right-foot,,a,sofascore,16363913
-9703115,,107,11,2026-11-22,2,627,Barcola,,0.819,0.656,0.0767,shot,assisted,left-foot,,h,sofascore,16363660
-9704728,,107,11,2026-11-22,65,627,Barcola,,0.915,0.414,0.2353,shot,assisted,left-foot,,h,sofascore,16363660
-9704784,,107,11,2026-11-22,68,627,Barcola,,0.909,0.546,0.3908,shot,fast-break,right-foot,,h,sofascore,16363660
-9808481,,114,12,2026-11-29,55,627,Barcola,,0.759,0.407,0.0391,shot,regular,right-foot,,a,sofascore,16363668
-9808490,,114,12,2026-11-29,56,627,Barcola,,0.805,0.315,0.0257,shot,assisted,right-foot,,a,sofascore,16363668
-9876174,,127,13,2026-12-02,81,627,Barcola,,0.912,0.327,0.1041,shot,regular,right-foot,,h,sofascore,16363687
-9876559,,127,13,2026-12-02,90,627,Barcola,,0.856,0.297,0.03,shot,assisted,right-foot,,h,sofascore,16363687
-9876578,,127,13,2026-12-02,90,627,Barcola,,0.952,0.44,0.507,shot,regular,right-foot,,h,sofascore,16363687
-9908371,,134,14,2026-12-05,43,627,Barcola,,0.86,0.641,0.0264,shot,corner,right-foot,,a,sofascore,16363701
+9363343,,87,9,2026-11-01,90,627,Barcola,,0.899,0.609,0.0745,shot,assisted,right-foot,,h,sofascore,16363907
+9483824,,93,10,2026-11-08,20,627,Barcola,,0.92,0.658,0.1041,shot,assisted,left-foot,,a,sofascore,16363913
+9484147,,93,10,2026-11-08,37,627,Barcola,,0.931,0.575,0.2778,shot,throw-in-set-piece,right-foot,,a,sofascore,16363913
+9484816,,93,10,2026-11-08,58,627,Barcola,,0.908,0.342,0.0647,shot,assisted,right-foot,,a,sofascore,16363913
+9703115,,107,11,2026-11-22,2,627,Barcola,,0.819,0.344,0.0767,shot,assisted,left-foot,,h,sofascore,16363660
+9704728,,107,11,2026-11-22,65,627,Barcola,,0.915,0.586,0.2353,shot,assisted,left-foot,,h,sofascore,16363660
+9704784,,107,11,2026-11-22,68,627,Barcola,,0.909,0.454,0.3908,shot,fast-break,right-foot,,h,sofascore,16363660
+9808481,,114,12,2026-11-29,55,627,Barcola,,0.759,0.593,0.0391,shot,regular,right-foot,,a,sofascore,16363668
+9808490,,114,12,2026-11-29,56,627,Barcola,,0.805,0.685,0.0257,shot,assisted,right-foot,,a,sofascore,16363668
+9876174,,127,13,2026-12-02,81,627,Barcola,,0.912,0.673,0.1041,shot,regular,right-foot,,h,sofascore,16363687
+9876559,,127,13,2026-12-02,90,627,Barcola,,0.856,0.703,0.03,shot,assisted,right-foot,,h,sofascore,16363687
+9876578,,127,13,2026-12-02,90,627,Barcola,,0.952,0.56,0.507,shot,regular,right-foot,,h,sofascore,16363687
+9908371,,134,14,2026-12-05,43,627,Barcola,,0.86,0.359,0.0264,shot,corner,right-foot,,a,sofascore,16363701

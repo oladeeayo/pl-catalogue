@@ -3,6 +3,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697960,31237,56,6,2026-10-11 13:00:00,8,238,Grealish,Kiernan Dewsbury-Hall,0.779,0.652,0.0232,SavedShot,SetPiece,RightFoot,Pass,a,understat,31237
 697971,31237,56,6,2026-10-11 13:00:00,45,238,Grealish,Ainsley Maitland-Niles,0.923,0.721,0.0355,MissedShots,OpenPlay,RightFoot,Chipped,a,understat,31237
 698794,31240,64,7,2026-10-17 11:30:00,29,238,Grealish,James Tarkowski,0.859,0.643,0.0568,SavedShot,SetPiece,RightFoot,Pass,h,understat,31240
-9875757,,121,13,2026-12-02,31,238,Grealish,,0.893,0.308,0.0386,shot,fast-break,right-foot,,a,sofascore,16363676
-9877150,,121,13,2026-12-02,81,238,Grealish,,0.864,0.312,0.0226,shot,assisted,right-foot,,a,sofascore,16363676
-9926732,,135,14,2026-12-06,17,238,Grealish,,0.914,0.378,0.1088,shot,assisted,right-foot,,h,sofascore,16363702
+9875757,,121,13,2026-12-02,31,238,Grealish,,0.893,0.692,0.0386,shot,fast-break,right-foot,,a,sofascore,16363676
+9877150,,121,13,2026-12-02,81,238,Grealish,,0.864,0.688,0.0226,shot,assisted,right-foot,,a,sofascore,16363676
+9926732,,135,14,2026-12-06,17,238,Grealish,,0.914,0.622,0.1088,shot,assisted,right-foot,,h,sofascore,16363702

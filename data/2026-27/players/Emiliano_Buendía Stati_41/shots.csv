@@ -13,13 +13,13 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697325,31231,52,6,2026-10-10 14:00:00,57,41,Buendía,Nicolas Jackson,0.899,0.714,0.0464,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31231
 697328,31231,52,6,2026-10-10 14:00:00,61,41,Buendía,Boubacar Kamara,0.824,0.481,0.0715,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31231
 699270,31244,68,7,2026-10-17 16:30:00,37,41,Buendía,Nicolas Jackson,0.878,0.532,0.1233,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31244
-9345617,,81,9,2026-10-31,88,41,Buendía,,0.903,0.402,0.0351,shot,assisted,head,,h,sofascore,16363901
-9687118,,101,11,2026-11-21,37,41,Buendía,,0.805,0.461,0.0547,shot,assisted,left-foot,,h,sofascore,16363654
-9687182,,101,11,2026-11-21,39,41,Buendía,,0.784,0.373,0.0313,shot,assisted,right-foot,,h,sofascore,16363654
-9687222,,101,11,2026-11-21,40,41,Buendía,,0.709,0.488,0.0206,shot,regular,right-foot,,h,sofascore,16363654
-9687973,,101,11,2026-11-21,59,41,Buendía,,0.855,0.582,0.0893,shot,assisted,left-foot,,h,sofascore,16363654
-9876914,,121,13,2026-12-02,66,41,Buendía,,0.781,0.39,0.0333,shot,assisted,right-foot,,h,sofascore,16363676
-9876924,,121,13,2026-12-02,70,41,Buendía,,0.855,0.487,0.1549,shot,assisted,right-foot,,h,sofascore,16363676
-9910087,,131,14,2026-12-05,21,41,Buendía,,0.853,0.505,0.1085,shot,throw-in-set-piece,right-foot,,h,sofascore,16363695
-9910477,,131,14,2026-12-05,31,41,Buendía,,0.716,0.468,0.0351,shot,free-kick,right-foot,,h,sofascore,16363695
-9910933,,131,14,2026-12-05,47,41,Buendía,,0.743,0.411,0.0237,shot,regular,right-foot,,h,sofascore,16363695
+9345617,,81,9,2026-10-31,88,41,Buendía,,0.903,0.598,0.0351,shot,assisted,head,,h,sofascore,16363901
+9687118,,101,11,2026-11-21,37,41,Buendía,,0.805,0.539,0.0547,shot,assisted,left-foot,,h,sofascore,16363654
+9687182,,101,11,2026-11-21,39,41,Buendía,,0.784,0.627,0.0313,shot,assisted,right-foot,,h,sofascore,16363654
+9687222,,101,11,2026-11-21,40,41,Buendía,,0.709,0.512,0.0206,shot,regular,right-foot,,h,sofascore,16363654
+9687973,,101,11,2026-11-21,59,41,Buendía,,0.855,0.418,0.0893,shot,assisted,left-foot,,h,sofascore,16363654
+9876914,,121,13,2026-12-02,66,41,Buendía,,0.781,0.61,0.0333,shot,assisted,right-foot,,h,sofascore,16363676
+9876924,,121,13,2026-12-02,70,41,Buendía,,0.855,0.513,0.1549,shot,assisted,right-foot,,h,sofascore,16363676
+9910087,,131,14,2026-12-05,21,41,Buendía,,0.853,0.495,0.1085,shot,throw-in-set-piece,right-foot,,h,sofascore,16363695
+9910477,,131,14,2026-12-05,31,41,Buendía,,0.716,0.532,0.0351,shot,free-kick,right-foot,,h,sofascore,16363695
+9910933,,131,14,2026-12-05,47,41,Buendía,,0.743,0.589,0.0237,shot,regular,right-foot,,h,sofascore,16363695

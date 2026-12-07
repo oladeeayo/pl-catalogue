@@ -8,13 +8,13 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699520,31247,66,7,2026-10-18 13:00:00,62,336,Okafor,Anton Stach,0.904,0.705,0.0327,MissedShots,FromCorner,LeftFoot,Cross,h,understat,31247
 701541,31259,80,8,2026-10-25 16:30:00,90,336,Okafor,,0.862,0.602,0.0547,BlockedShot,FromCorner,RightFoot,None,a,understat,31259
 701543,31259,80,8,2026-10-25 16:30:00,94,336,Okafor,James Justin,0.9,0.651,0.0485,MissedShots,OpenPlay,RightFoot,Cross,a,understat,31259
-9465051,,97,10,2026-11-07,79,336,Okafor,,0.893,0.454,0.5315,shot,throw-in-set-piece,right-foot,,h,sofascore,16363917
-9686859,,104,11,2026-11-21,28,336,Okafor,,0.898,0.362,0.0583,shot,assisted,left-foot,,a,sofascore,16363657
-9688041,,104,11,2026-11-21,58,336,Okafor,,0.912,0.474,0.1553,shot,throw-in-set-piece,right-foot,,a,sofascore,16363657
-9688247,,104,11,2026-11-21,65,336,Okafor,,0.796,0.391,0.0516,shot,throw-in-set-piece,right-foot,,a,sofascore,16363657
-9792022,,117,12,2026-11-28,14,336,Okafor,,0.914,0.35,0.1229,shot,regular,right-foot,,h,sofascore,16363671
-9792034,,117,12,2026-11-28,15,336,Okafor,,0.79,0.304,0.0103,shot,corner,right-foot,,h,sofascore,16363671
-9792472,,117,12,2026-11-28,36,336,Okafor,,0.872,0.289,0.0288,shot,regular,right-foot,,h,sofascore,16363671
-9793401,,117,12,2026-11-28,58,336,Okafor,,0.868,0.348,0.0666,shot,fast-break,right-foot,,h,sofascore,16363671
-9875173,,128,13,2026-12-02,30,336,Okafor,,0.865,0.262,0.017,shot,regular,right-foot,,a,sofascore,16363689
-9910068,,136,14,2026-12-05,20,336,Okafor,,0.898,0.309,0.0277,shot,assisted,right-foot,,h,sofascore,16363703
+9465051,,97,10,2026-11-07,79,336,Okafor,,0.893,0.546,0.5315,shot,throw-in-set-piece,right-foot,,h,sofascore,16363917
+9686859,,104,11,2026-11-21,28,336,Okafor,,0.898,0.638,0.0583,shot,assisted,left-foot,,a,sofascore,16363657
+9688041,,104,11,2026-11-21,58,336,Okafor,,0.912,0.526,0.1553,shot,throw-in-set-piece,right-foot,,a,sofascore,16363657
+9688247,,104,11,2026-11-21,65,336,Okafor,,0.796,0.609,0.0516,shot,throw-in-set-piece,right-foot,,a,sofascore,16363657
+9792022,,117,12,2026-11-28,14,336,Okafor,,0.914,0.65,0.1229,shot,regular,right-foot,,h,sofascore,16363671
+9792034,,117,12,2026-11-28,15,336,Okafor,,0.79,0.696,0.0103,shot,corner,right-foot,,h,sofascore,16363671
+9792472,,117,12,2026-11-28,36,336,Okafor,,0.872,0.711,0.0288,shot,regular,right-foot,,h,sofascore,16363671
+9793401,,117,12,2026-11-28,58,336,Okafor,,0.868,0.652,0.0666,shot,fast-break,right-foot,,h,sofascore,16363671
+9875173,,128,13,2026-12-02,30,336,Okafor,,0.865,0.738,0.017,shot,regular,right-foot,,a,sofascore,16363689
+9910068,,136,14,2026-12-05,20,336,Okafor,,0.898,0.691,0.0277,shot,assisted,right-foot,,h,sofascore,16363703

@@ -1,11 +1,11 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 701538,31259,80,8,2026-10-25 16:30:00,79,549,Talbi,,0.839,0.546,0.0618,BlockedShot,OpenPlay,RightFoot,None,h,understat,31259
-9338945,,85,9,2026-10-31,59,549,Talbi,,0.924,0.661,0.1016,shot,fast-break,right-foot,,a,sofascore,16363905
-9339533,,85,9,2026-10-31,85,549,Talbi,,0.761,0.549,0.019,shot,corner,right-foot,,a,sofascore,16363905
-9485296,,100,10,2026-11-08,78,549,Talbi,,0.753,0.681,0.023,shot,corner,right-foot,,h,sofascore,16363920
-9485489,,100,10,2026-11-08,87,549,Talbi,,0.797,0.253,0.0243,shot,fast-break,right-foot,,h,sofascore,16363920
-9688669,,101,11,2026-11-21,89,549,Talbi,,0.853,0.276,0.0302,shot,assisted,right-foot,,a,sofascore,16363654
-9688715,,101,11,2026-11-21,90,549,Talbi,,0.858,0.259,0.0472,shot,fast-break,right-foot,,a,sofascore,16363654
-9809651,,120,12,2026-11-29,4,549,Talbi,,0.892,0.266,0.0637,shot,assisted,right-foot,,h,sofascore,16363675
-9875178,,127,13,2026-12-02,32,549,Talbi,,0.781,0.329,0.0219,shot,assisted,right-foot,,a,sofascore,16363687
-9928137,,138,14,2026-12-06,62,549,Talbi,,0.9,0.337,0.107,shot,fast-break,left-foot,,a,sofascore,16363706
+9338945,,85,9,2026-10-31,59,549,Talbi,,0.924,0.339,0.1016,shot,fast-break,right-foot,,a,sofascore,16363905
+9339533,,85,9,2026-10-31,85,549,Talbi,,0.761,0.451,0.019,shot,corner,right-foot,,a,sofascore,16363905
+9485296,,100,10,2026-11-08,78,549,Talbi,,0.753,0.319,0.023,shot,corner,right-foot,,h,sofascore,16363920
+9485489,,100,10,2026-11-08,87,549,Talbi,,0.797,0.747,0.0243,shot,fast-break,right-foot,,h,sofascore,16363920
+9688669,,101,11,2026-11-21,89,549,Talbi,,0.853,0.724,0.0302,shot,assisted,right-foot,,a,sofascore,16363654
+9688715,,101,11,2026-11-21,90,549,Talbi,,0.858,0.741,0.0472,shot,fast-break,right-foot,,a,sofascore,16363654
+9809651,,120,12,2026-11-29,4,549,Talbi,,0.892,0.734,0.0637,shot,assisted,right-foot,,h,sofascore,16363675
+9875178,,127,13,2026-12-02,32,549,Talbi,,0.781,0.671,0.0219,shot,assisted,right-foot,,a,sofascore,16363687
+9928137,,138,14,2026-12-06,62,549,Talbi,,0.9,0.663,0.107,shot,fast-break,left-foot,,a,sofascore,16363706

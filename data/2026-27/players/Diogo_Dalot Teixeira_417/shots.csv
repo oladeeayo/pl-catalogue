@@ -8,6 +8,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 696659,31229,50,5,2026-09-20 15:30:00,23,417,Dalot,Bruno Fernandes,0.766,0.483,0.0262,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31229
 696682,31229,50,5,2026-09-20 15:30:00,69,417,Dalot,Bruno Fernandes,0.875,0.534,0.0448,MissedShots,SetPiece,Head,Cross,a,understat,31229
 701147,31256,79,8,2026-10-25 14:00:00,17,417,Dalot,Mason Mount,0.864,0.747,0.0293,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31256
-9486923,,98,10,2026-11-08,29,417,Dalot,,0.718,0.517,0.0142,shot,corner,right-foot,,h,sofascore,16363918
-9911658,,137,14,2026-12-05,2,417,Dalot,,0.755,0.519,0.028,shot,regular,right-foot,,h,sofascore,16363705
-9912141,,137,14,2026-12-05,24,417,Dalot,,0.802,0.505,0.0597,shot,assisted,left-foot,,h,sofascore,16363705
+9486923,,98,10,2026-11-08,29,417,Dalot,,0.718,0.483,0.0142,shot,corner,right-foot,,h,sofascore,16363918
+9911658,,137,14,2026-12-05,2,417,Dalot,,0.755,0.481,0.028,shot,regular,right-foot,,h,sofascore,16363705
+9912141,,137,14,2026-12-05,24,417,Dalot,,0.802,0.495,0.0597,shot,assisted,left-foot,,h,sofascore,16363705

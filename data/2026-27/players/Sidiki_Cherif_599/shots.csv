@@ -4,5 +4,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 698541,31239,54,6,2026-10-12 19:00:00,54,599,Cherif,,0.891,0.589,0.4294,BlockedShot,OpenPlay,RightFoot,None,h,understat,31239
 700136,31249,70,7,2026-10-19 19:00:00,35,599,Cherif,,0.694,0.465,0.0196,BlockedShot,OpenPlay,RightFoot,Dispossessed,a,understat,31249
 700640,31253,74,8,2026-10-24 14:00:00,45,599,Cherif,,0.755,0.325,0.0164,MissedShots,OpenPlay,RightFoot,BallRecovery,h,understat,31253
-9339444,,85,9,2026-10-31,82,599,Cherif,,0.725,0.301,0.0191,shot,fast-break,right-foot,,h,sofascore,16363905
-9792011,,117,12,2026-11-28,14,599,Cherif,,0.843,0.534,0.1792,shot,fast-break,right-foot,,a,sofascore,16363671
+9339444,,85,9,2026-10-31,82,599,Cherif,,0.725,0.699,0.0191,shot,fast-break,right-foot,,h,sofascore,16363905
+9792011,,117,12,2026-11-28,14,599,Cherif,,0.843,0.466,0.1792,shot,fast-break,right-foot,,a,sofascore,16363671

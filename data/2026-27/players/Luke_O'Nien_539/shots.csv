@@ -3,6 +3,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 701521,31259,80,8,2026-10-25 16:30:00,7,539,O'Nien,Enzo Le Fée,0.935,0.591,0.0587,MissedShots,FromCorner,Head,Cross,h,understat,31259
 701534,31259,80,8,2026-10-25 16:30:00,63,539,O'Nien,Enzo Le Fée,0.907,0.538,0.1028,MissedShots,SetPiece,Head,Cross,h,understat,31259
 701535,31259,80,8,2026-10-25 16:30:00,71,539,O'Nien,,0.961,0.4,0.094,MissedShots,FromCorner,LeftFoot,None,h,understat,31259
-9339059,,85,9,2026-10-31,63,539,O'Nien,,0.858,0.63,0.0403,shot,assisted,left-foot,,a,sofascore,16363905
-9339308,,85,9,2026-10-31,77,539,O'Nien,,0.872,0.652,0.049,shot,set-piece,right-foot,,a,sofascore,16363905
-9339438,,85,9,2026-10-31,80,539,O'Nien,,0.864,0.556,0.0811,shot,assisted,left-foot,,a,sofascore,16363905
+9339059,,85,9,2026-10-31,63,539,O'Nien,,0.858,0.37,0.0403,shot,assisted,left-foot,,a,sofascore,16363905
+9339308,,85,9,2026-10-31,77,539,O'Nien,,0.872,0.348,0.049,shot,set-piece,right-foot,,a,sofascore,16363905
+9339438,,85,9,2026-10-31,80,539,O'Nien,,0.864,0.444,0.0811,shot,assisted,left-foot,,a,sofascore,16363905

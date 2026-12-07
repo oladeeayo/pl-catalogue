@@ -1,11 +1,11 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 688585,31182,3,1,2026-08-22 14:00:00,9,241,McNeil,Jean-Philippe Mateta,0.757,0.505,0.025,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31182
 701301,31257,75,8,2026-10-25 14:00:00,20,241,McNeil,Yeremi Pino,0.926,0.706,0.0604,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31257
-9342411,,90,9,2026-10-31,63,241,McNeil,,0.895,0.532,0.1092,shot,throw-in-set-piece,left-foot,,a,sofascore,16363910
-9485468,,93,10,2026-11-08,89,241,McNeil,,0.774,0.742,0.0159,shot,assisted,left-foot,,h,sofascore,16363913
-9687087,,105,11,2026-11-21,35,241,McNeil,,0.848,0.33,0.0771,shot,assisted,left-foot,,a,sofascore,16363658
-9688712,,105,11,2026-11-21,85,241,McNeil,,0.983,0.497,,shot,throw-in-set-piece,left-foot,,h,sofascore,16363658
-9809911,,113,12,2026-11-29,13,241,McNeil,,0.802,0.57,0.059,shot,assisted,left-foot,,h,sofascore,16363667
-9809912,,113,12,2026-11-29,13,241,McNeil,,0.914,0.428,0.1429,shot,throw-in-set-piece,left-foot,,h,sofascore,16363667
-9874906,,124,13,2026-12-02,16,241,McNeil,,0.804,0.63,0.0754,shot,regular,left-foot,,a,sofascore,16363680
-9875067,,124,13,2026-12-02,24,241,McNeil,,0.912,0.536,0.1598,shot,assisted,head,,a,sofascore,16363680
+9342411,,90,9,2026-10-31,63,241,McNeil,,0.895,0.468,0.1092,shot,throw-in-set-piece,left-foot,,a,sofascore,16363910
+9485468,,93,10,2026-11-08,89,241,McNeil,,0.774,0.258,0.0159,shot,assisted,left-foot,,h,sofascore,16363913
+9687087,,105,11,2026-11-21,35,241,McNeil,,0.848,0.67,0.0771,shot,assisted,left-foot,,a,sofascore,16363658
+9688712,,105,11,2026-11-21,85,241,McNeil,,0.983,0.503,,shot,throw-in-set-piece,left-foot,,h,sofascore,16363658
+9809911,,113,12,2026-11-29,13,241,McNeil,,0.802,0.43,0.059,shot,assisted,left-foot,,h,sofascore,16363667
+9809912,,113,12,2026-11-29,13,241,McNeil,,0.914,0.572,0.1429,shot,throw-in-set-piece,left-foot,,h,sofascore,16363667
+9874906,,124,13,2026-12-02,16,241,McNeil,,0.804,0.37,0.0754,shot,regular,left-foot,,a,sofascore,16363680
+9875067,,124,13,2026-12-02,24,241,McNeil,,0.912,0.464,0.1598,shot,assisted,head,,a,sofascore,16363680

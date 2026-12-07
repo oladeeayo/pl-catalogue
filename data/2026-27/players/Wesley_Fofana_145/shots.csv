@@ -1,4 +1,4 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
-9334861,,84,9,2026-10-31,22,145,Fofana,,0.909,0.481,0.0778,shot,corner,head,,h,sofascore,16363904
-9335260,,84,9,2026-10-31,42,145,Fofana,,0.916,0.521,0.0561,shot,corner,head,,h,sofascore,16363904
-9484997,,100,10,2026-11-08,66,145,Fofana,,0.903,0.513,0.0584,shot,set-piece,head,,a,sofascore,16363920
+9334861,,84,9,2026-10-31,22,145,Fofana,,0.909,0.519,0.0778,shot,corner,head,,h,sofascore,16363904
+9335260,,84,9,2026-10-31,42,145,Fofana,,0.916,0.479,0.0561,shot,corner,head,,h,sofascore,16363904
+9484997,,100,10,2026-11-08,66,145,Fofana,,0.903,0.487,0.0584,shot,set-piece,head,,a,sofascore,16363920

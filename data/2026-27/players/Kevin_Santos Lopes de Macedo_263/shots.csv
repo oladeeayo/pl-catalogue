@@ -2,5 +2,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 694064,31214,35,4,2026-09-12 14:00:00,78,263,Kevin,Sander Berge,0.815,0.309,0.0289,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31214
 696686,31229,50,5,2026-09-20 15:30:00,75,263,Kevin,César Palacios,0.853,0.268,0.0566,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31229
 697381,31233,57,6,2026-10-10 14:00:00,93,263,Kevin,Kenny Tete,0.908,0.438,0.1153,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31233
-9928156,,135,14,2026-12-06,70,263,Kevin,,0.893,0.697,0.0442,shot,assisted,right-foot,,a,sofascore,16363702
-9928323,,135,14,2026-12-06,80,263,Kevin,,0.878,0.656,0.0537,shot,assisted,left-foot,,a,sofascore,16363702
+9928156,,135,14,2026-12-06,70,263,Kevin,,0.893,0.303,0.0442,shot,assisted,right-foot,,a,sofascore,16363702
+9928323,,135,14,2026-12-06,80,263,Kevin,,0.878,0.344,0.0537,shot,assisted,left-foot,,a,sofascore,16363702

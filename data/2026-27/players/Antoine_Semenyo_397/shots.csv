@@ -7,10 +7,10 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 696474,31222,45,5,2026-09-20 13:00:00,42,397,Semenyo,Marc Guehi,0.872,0.585,0.0652,Goal,FromCorner,RightFoot,None,h,understat,31222
 696479,31222,45,5,2026-09-20 13:00:00,56,397,Semenyo,,0.88,0.662,0.0707,Goal,OpenPlay,LeftFoot,None,h,understat,31222
 698248,31238,58,6,2026-10-11 15:30:00,39,397,Semenyo,Marc Guehi,0.782,0.742,0.0194,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31238
-9876229,,128,13,2026-12-02,85,397,Semenyo,,0.906,0.297,0.0212,shot,assisted,right-foot,,h,sofascore,16363689
-9876551,,128,13,2026-12-02,90,397,Semenyo,,0.898,0.295,0.0288,shot,fast-break,right-foot,,h,sofascore,16363689
-9914878,,133,14,2026-12-05,6,397,Semenyo,,0.916,0.313,0.035,shot,fast-break,right-foot,,a,sofascore,16363700
-9914883,,133,14,2026-12-05,6,397,Semenyo,,0.904,0.452,0.2288,shot,fast-break,right-foot,,a,sofascore,16363700
-9914977,,133,14,2026-12-05,16,397,Semenyo,,0.788,0.376,0.0347,shot,regular,right-foot,,a,sofascore,16363700
-9915133,,133,14,2026-12-05,31,397,Semenyo,,0.821,0.427,0.0467,shot,corner,right-foot,,a,sofascore,16363700
-9915693,,133,14,2026-12-05,57,397,Semenyo,,0.883,0.321,0.0612,shot,fast-break,right-foot,,a,sofascore,16363700
+9876229,,128,13,2026-12-02,85,397,Semenyo,,0.906,0.703,0.0212,shot,assisted,right-foot,,h,sofascore,16363689
+9876551,,128,13,2026-12-02,90,397,Semenyo,,0.898,0.705,0.0288,shot,fast-break,right-foot,,h,sofascore,16363689
+9914878,,133,14,2026-12-05,6,397,Semenyo,,0.916,0.687,0.035,shot,fast-break,right-foot,,a,sofascore,16363700
+9914883,,133,14,2026-12-05,6,397,Semenyo,,0.904,0.548,0.2288,shot,fast-break,right-foot,,a,sofascore,16363700
+9914977,,133,14,2026-12-05,16,397,Semenyo,,0.788,0.624,0.0347,shot,regular,right-foot,,a,sofascore,16363700
+9915133,,133,14,2026-12-05,31,397,Semenyo,,0.821,0.573,0.0467,shot,corner,right-foot,,a,sofascore,16363700
+9915693,,133,14,2026-12-05,57,397,Semenyo,,0.883,0.679,0.0612,shot,fast-break,right-foot,,a,sofascore,16363700

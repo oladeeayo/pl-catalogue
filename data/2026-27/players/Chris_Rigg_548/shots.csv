@@ -1,8 +1,8 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 701525,31259,80,8,2026-10-25 16:30:00,30,548,Rigg,Noah Sadiki,0.826,0.311,0.0335,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31259
 701530,31259,80,8,2026-10-25 16:30:00,59,548,Rigg,Granit Xhaka,0.858,0.307,0.0417,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31259
-9337322,,85,9,2026-10-31,14,548,Rigg,,0.811,0.591,0.063,shot,assisted,left-foot,,a,sofascore,16363905
-9337406,,85,9,2026-10-31,16,548,Rigg,,0.818,0.55,0.0863,shot,corner,left-foot,,a,sofascore,16363905
-9337549,,85,9,2026-10-31,25,548,Rigg,,0.809,0.717,0.018,shot,set-piece,left-foot,,a,sofascore,16363905
-9811580,,120,12,2026-11-29,83,548,Rigg,,0.771,0.521,0.0991,shot,free-kick,left-foot,,h,sofascore,16363675
-9875063,,127,13,2026-12-02,22,548,Rigg,,0.856,0.511,0.075,shot,assisted,left-foot,,a,sofascore,16363687
+9337322,,85,9,2026-10-31,14,548,Rigg,,0.811,0.409,0.063,shot,assisted,left-foot,,a,sofascore,16363905
+9337406,,85,9,2026-10-31,16,548,Rigg,,0.818,0.45,0.0863,shot,corner,left-foot,,a,sofascore,16363905
+9337549,,85,9,2026-10-31,25,548,Rigg,,0.809,0.283,0.018,shot,set-piece,left-foot,,a,sofascore,16363905
+9811580,,120,12,2026-11-29,83,548,Rigg,,0.771,0.479,0.0991,shot,free-kick,left-foot,,h,sofascore,16363675
+9875063,,127,13,2026-12-02,22,548,Rigg,,0.856,0.489,0.075,shot,assisted,left-foot,,a,sofascore,16363687

@@ -25,17 +25,17 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 701149,31256,79,8,2026-10-25 14:00:00,37,67,Rayan,Justin Kluivert,0.925,0.634,0.1789,Goal,SetPiece,LeftFoot,Cross,a,understat,31256
 701153,31256,79,8,2026-10-25 14:00:00,49,67,Rayan,Justin Kluivert,0.907,0.342,0.2493,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31256
 701157,31256,79,8,2026-10-25 14:00:00,65,67,Rayan,Marcus Tavernier,0.906,0.357,0.4566,MissedShots,OpenPlay,RightFoot,TakeOn,a,understat,31256
-9339203,,82,9,2026-10-31,66,67,Rayan,,0.908,0.682,0.0539,shot,assisted,left-foot,,h,sofascore,16363902
-9483951,,96,10,2026-11-08,24,67,Rayan,,0.848,0.661,0.0228,shot,regular,left-foot,,a,sofascore,16363916
-9686574,,102,11,2026-11-21,17,67,Rayan,,0.923,0.691,0.1895,shot,assisted,right-foot,,h,sofascore,16363655
-9688073,,102,11,2026-11-21,64,67,Rayan,,0.903,0.582,0.1304,shot,assisted,left-foot,,h,sofascore,16363655
-9688261,,102,11,2026-11-21,68,67,Rayan,,0.753,0.579,0.0192,shot,assisted,left-foot,,h,sofascore,16363655
-9688555,,102,11,2026-11-21,82,67,Rayan,,0.715,0.472,0.017,shot,assisted,left-foot,,h,sofascore,16363655
-9688642,,102,11,2026-11-21,86,67,Rayan,,0.89,0.549,0.2734,shot,assisted,left-foot,,h,sofascore,16363655
-9810046,,115,12,2026-11-29,23,67,Rayan,,0.768,0.569,0.0425,shot,assisted,left-foot,,a,sofascore,16363669
-9810442,,115,12,2026-11-29,41,67,Rayan,,0.983,0.403,0.1134,shot,assisted,left-foot,,a,sofascore,16363669
-9811083,,115,12,2026-11-29,58,67,Rayan,,0.806,0.677,0.0297,shot,regular,left-foot,,a,sofascore,16363669
-9876746,,122,13,2026-12-02,60,67,Rayan,,0.723,0.744,0.0154,shot,assisted,left-foot,,h,sofascore,16363678
-9876910,,122,13,2026-12-02,69,67,Rayan,,0.821,0.655,0.0266,shot,assisted,left-foot,,h,sofascore,16363678
-9909854,,132,14,2026-12-05,2,67,Rayan,,0.855,0.677,0.0493,shot,fast-break,right-foot,,h,sofascore,16363698
-9910759,,132,14,2026-12-05,45,67,Rayan,,0.713,0.536,0.0252,shot,assisted,left-foot,,h,sofascore,16363698
+9339203,,82,9,2026-10-31,66,67,Rayan,,0.908,0.318,0.0539,shot,assisted,left-foot,,h,sofascore,16363902
+9483951,,96,10,2026-11-08,24,67,Rayan,,0.848,0.339,0.0228,shot,regular,left-foot,,a,sofascore,16363916
+9686574,,102,11,2026-11-21,17,67,Rayan,,0.923,0.309,0.1895,shot,assisted,right-foot,,h,sofascore,16363655
+9688073,,102,11,2026-11-21,64,67,Rayan,,0.903,0.418,0.1304,shot,assisted,left-foot,,h,sofascore,16363655
+9688261,,102,11,2026-11-21,68,67,Rayan,,0.753,0.421,0.0192,shot,assisted,left-foot,,h,sofascore,16363655
+9688555,,102,11,2026-11-21,82,67,Rayan,,0.715,0.528,0.017,shot,assisted,left-foot,,h,sofascore,16363655
+9688642,,102,11,2026-11-21,86,67,Rayan,,0.89,0.451,0.2734,shot,assisted,left-foot,,h,sofascore,16363655
+9810046,,115,12,2026-11-29,23,67,Rayan,,0.768,0.431,0.0425,shot,assisted,left-foot,,a,sofascore,16363669
+9810442,,115,12,2026-11-29,41,67,Rayan,,0.983,0.597,0.1134,shot,assisted,left-foot,,a,sofascore,16363669
+9811083,,115,12,2026-11-29,58,67,Rayan,,0.806,0.323,0.0297,shot,regular,left-foot,,a,sofascore,16363669
+9876746,,122,13,2026-12-02,60,67,Rayan,,0.723,0.256,0.0154,shot,assisted,left-foot,,h,sofascore,16363678
+9876910,,122,13,2026-12-02,69,67,Rayan,,0.821,0.345,0.0266,shot,assisted,left-foot,,h,sofascore,16363678
+9909854,,132,14,2026-12-05,2,67,Rayan,,0.855,0.323,0.0493,shot,fast-break,right-foot,,h,sofascore,16363698
+9910759,,132,14,2026-12-05,45,67,Rayan,,0.713,0.464,0.0252,shot,assisted,left-foot,,h,sofascore,16363698

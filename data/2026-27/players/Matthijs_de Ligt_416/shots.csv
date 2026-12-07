@@ -1,4 +1,4 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
-9704425,,107,11,2026-11-22,52,416,De Ligt,,0.908,0.593,0.0164,shot,corner,head,,a,sofascore,16363660
-9875647,,129,13,2026-12-02,11,416,De Ligt,,0.871,0.386,0.0456,shot,assisted,right-foot,,a,sofascore,16363691
-9913350,,137,14,2026-12-05,68,416,De Ligt,,0.895,0.514,0.0907,shot,set-piece,right-foot,,h,sofascore,16363705
+9704425,,107,11,2026-11-22,52,416,De Ligt,,0.908,0.407,0.0164,shot,corner,head,,a,sofascore,16363660
+9875647,,129,13,2026-12-02,11,416,De Ligt,,0.871,0.614,0.0456,shot,assisted,right-foot,,a,sofascore,16363691
+9913350,,137,14,2026-12-05,68,416,De Ligt,,0.895,0.486,0.0907,shot,set-piece,right-foot,,h,sofascore,16363705

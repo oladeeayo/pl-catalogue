@@ -1,15 +1,15 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 697634,31235,59,6,2026-10-10 16:30:00,61,440,Zirkzee,Bruno Fernandes,0.964,0.605,0.0823,BlockedShot,SetPiece,LeftFoot,Chipped,h,understat,31235
 701167,31256,79,8,2026-10-25 14:00:00,88,440,Zirkzee,,0.78,0.503,0.0333,BlockedShot,OpenPlay,RightFoot,BallTouch,h,understat,31256
-9336136,,84,9,2026-10-31,84,440,Zirkzee,,0.734,0.497,0.035,shot,assisted,right-foot,,a,sofascore,16363904
-9336300,,84,9,2026-10-31,90,440,Zirkzee,,0.944,0.723,0.0301,shot,assisted,right-foot,,a,sofascore,16363904
-9488579,,98,10,2026-11-08,90,440,Zirkzee,,0.905,0.466,0.1998,shot,assisted,left-foot,,h,sofascore,16363918
-9704415,,107,11,2026-11-22,51,440,Zirkzee,,0.744,0.412,0.0383,shot,fast-break,right-foot,,a,sofascore,16363660
-9704896,,107,11,2026-11-22,79,440,Zirkzee,,0.923,0.569,0.1162,shot,assisted,head,,a,sofascore,16363660
-9791809,,118,12,2026-11-28,4,440,Zirkzee,,0.91,0.685,0.097,shot,assisted,right-foot,,h,sofascore,16363672
-9793271,,118,12,2026-11-28,51,440,Zirkzee,,0.758,0.588,0.0434,shot,assisted,right-foot,,h,sofascore,16363672
-9875645,,129,13,2026-12-02,6,440,Zirkzee,,0.949,0.595,0.0968,shot,regular,left-foot,,a,sofascore,16363691
-9875444,,129,13,2026-12-02,7,440,Zirkzee,,0.851,0.524,0.061,shot,assisted,right-foot,,a,sofascore,16363691
-9913497,,137,14,2026-12-05,77,440,Zirkzee,,0.737,0.535,0.0295,shot,assisted,right-foot,,h,sofascore,16363705
-9913551,,137,14,2026-12-05,82,440,Zirkzee,,0.881,0.477,0.1445,shot,fast-break,right-foot,,h,sofascore,16363705
-9913573,,137,14,2026-12-05,85,440,Zirkzee,,0.908,0.298,0.0307,shot,assisted,left-foot,,h,sofascore,16363705
+9336136,,84,9,2026-10-31,84,440,Zirkzee,,0.734,0.503,0.035,shot,assisted,right-foot,,a,sofascore,16363904
+9336300,,84,9,2026-10-31,90,440,Zirkzee,,0.944,0.277,0.0301,shot,assisted,right-foot,,a,sofascore,16363904
+9488579,,98,10,2026-11-08,90,440,Zirkzee,,0.905,0.534,0.1998,shot,assisted,left-foot,,h,sofascore,16363918
+9704415,,107,11,2026-11-22,51,440,Zirkzee,,0.744,0.588,0.0383,shot,fast-break,right-foot,,a,sofascore,16363660
+9704896,,107,11,2026-11-22,79,440,Zirkzee,,0.923,0.431,0.1162,shot,assisted,head,,a,sofascore,16363660
+9791809,,118,12,2026-11-28,4,440,Zirkzee,,0.91,0.315,0.097,shot,assisted,right-foot,,h,sofascore,16363672
+9793271,,118,12,2026-11-28,51,440,Zirkzee,,0.758,0.412,0.0434,shot,assisted,right-foot,,h,sofascore,16363672
+9875645,,129,13,2026-12-02,6,440,Zirkzee,,0.949,0.405,0.0968,shot,regular,left-foot,,a,sofascore,16363691
+9875444,,129,13,2026-12-02,7,440,Zirkzee,,0.851,0.476,0.061,shot,assisted,right-foot,,a,sofascore,16363691
+9913497,,137,14,2026-12-05,77,440,Zirkzee,,0.737,0.465,0.0295,shot,assisted,right-foot,,h,sofascore,16363705
+9913551,,137,14,2026-12-05,82,440,Zirkzee,,0.881,0.523,0.1445,shot,fast-break,right-foot,,h,sofascore,16363705
+9913573,,137,14,2026-12-05,85,440,Zirkzee,,0.908,0.702,0.0307,shot,assisted,left-foot,,h,sofascore,16363705

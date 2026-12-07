@@ -2,6 +2,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 690387,31192,13,2,2026-08-29 14:00:00,20,576,Stroud,Hidemasa Morita,0.733,0.612,0.0186,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31192
 692580,31207,25,3,2026-09-05 16:30:00,50,576,Stroud,Lucas Gourna Douath,0.937,0.735,0.0403,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31207
 694003,31212,33,4,2026-09-12 14:00:00,46,576,Stroud,,0.74,0.6,0.014,MissedShots,OpenPlay,LeftFoot,Aerial,a,understat,31212
-9466305,,91,10,2026-11-07,18,576,Stroud,,0.921,0.304,0.0257,shot,assisted,left-foot,,a,sofascore,16363911
-9466660,,91,10,2026-11-07,31,576,Stroud,,0.769,0.394,0.0229,shot,corner,left-foot,,a,sofascore,16363911
-9810035,,113,12,2026-11-29,22,576,Stroud,,0.899,0.306,0.0706,shot,assisted,left-foot,,a,sofascore,16363667
+9466305,,91,10,2026-11-07,18,576,Stroud,,0.921,0.696,0.0257,shot,assisted,left-foot,,a,sofascore,16363911
+9466660,,91,10,2026-11-07,31,576,Stroud,,0.769,0.606,0.0229,shot,corner,left-foot,,a,sofascore,16363911
+9810035,,113,12,2026-11-29,22,576,Stroud,,0.899,0.694,0.0706,shot,assisted,left-foot,,a,sofascore,16363667

@@ -8,4 +8,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 695954,31224,42,5,2026-09-19 14:00:00,71,8,Calafiori,Declan Rice,0.924,0.604,0.0151,MissedShots,FromCorner,Head,Aerial,a,understat,31224
 697119,31230,51,6,2026-10-10 11:30:00,61,8,Calafiori,Ben White,0.955,0.52,0.5819,Goal,OpenPlay,LeftFoot,HeadPass,h,understat,31230
 697121,31230,51,6,2026-10-10 11:30:00,66,8,Calafiori,,0.849,0.547,0.0581,MissedShots,FromCorner,LeftFoot,None,h,understat,31230
-9689861,,109,11,2026-11-21,39,8,Calafiori,,0.868,0.671,0.0425,shot,assisted,left-foot,,a,sofascore,16363662
+9689861,,109,11,2026-11-21,39,8,Calafiori,,0.868,0.329,0.0425,shot,assisted,left-foot,,a,sofascore,16363662

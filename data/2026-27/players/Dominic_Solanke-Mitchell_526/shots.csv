@@ -11,14 +11,14 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700133,31249,70,7,2026-10-19 19:00:00,11,526,Solanke,,0.833,0.429,0.0561,BlockedShot,OpenPlay,RightFoot,None,h,understat,31249
 700138,31249,70,7,2026-10-19 19:00:00,38,526,Solanke,Sandro Tonali,0.911,0.592,0.1431,MissedShots,OpenPlay,LeftFoot,Throughball,h,understat,31249
 700147,31249,70,7,2026-10-19 19:00:00,63,526,Solanke,Jan Paul van Hecke,0.892,0.415,0.1421,BlockedShot,OpenPlay,LeftFoot,TakeOn,h,understat,31249
-9340866,,90,9,2026-10-31,17,526,Solanke,,0.844,0.376,0.0321,shot,assisted,right-foot,,h,sofascore,16363910
-9341105,,90,9,2026-10-31,27,526,Solanke,,0.942,0.485,0.1864,shot,set-piece,head,,h,sofascore,16363910
-9342118,,90,9,2026-10-31,51,526,Solanke,,0.849,0.519,0.0851,shot,assisted,right-foot,,h,sofascore,16363910
-9342185,,90,9,2026-10-31,59,526,Solanke,,0.853,0.425,0.0598,shot,assisted,left-foot,,h,sofascore,16363910
-9686322,,110,11,2026-11-21,6,526,Solanke,,0.853,0.455,0.1176,shot,assisted,right-foot,,h,sofascore,16363663
-9686448,,110,11,2026-11-21,11,526,Solanke,,0.966,0.438,0.1527,shot,corner,head,,h,sofascore,16363663
-9686516,,110,11,2026-11-21,11,526,Solanke,,0.889,0.38,0.0298,shot,corner,right-foot,,h,sofascore,16363663
-9686596,,110,11,2026-11-21,14,526,Solanke,,0.926,0.419,0.0476,shot,corner,head,,h,sofascore,16363663
-9687796,,110,11,2026-11-21,52,526,Solanke,,0.977,0.508,0.9787,shot,assisted,right-foot,,h,sofascore,16363663
-9810992,,120,12,2026-11-29,48,526,Solanke,,0.905,0.503,0.0632,shot,assisted,head,,a,sofascore,16363675
-9934094,,140,14,2026-12-06,90,526,Solanke,,0.746,0.485,0.026,shot,assisted,left-foot,,h,sofascore,16363708
+9340866,,90,9,2026-10-31,17,526,Solanke,,0.844,0.624,0.0321,shot,assisted,right-foot,,h,sofascore,16363910
+9341105,,90,9,2026-10-31,27,526,Solanke,,0.942,0.515,0.1864,shot,set-piece,head,,h,sofascore,16363910
+9342118,,90,9,2026-10-31,51,526,Solanke,,0.849,0.481,0.0851,shot,assisted,right-foot,,h,sofascore,16363910
+9342185,,90,9,2026-10-31,59,526,Solanke,,0.853,0.575,0.0598,shot,assisted,left-foot,,h,sofascore,16363910
+9686322,,110,11,2026-11-21,6,526,Solanke,,0.853,0.545,0.1176,shot,assisted,right-foot,,h,sofascore,16363663
+9686448,,110,11,2026-11-21,11,526,Solanke,,0.966,0.562,0.1527,shot,corner,head,,h,sofascore,16363663
+9686516,,110,11,2026-11-21,11,526,Solanke,,0.889,0.62,0.0298,shot,corner,right-foot,,h,sofascore,16363663
+9686596,,110,11,2026-11-21,14,526,Solanke,,0.926,0.581,0.0476,shot,corner,head,,h,sofascore,16363663
+9687796,,110,11,2026-11-21,52,526,Solanke,,0.977,0.492,0.9787,shot,assisted,right-foot,,h,sofascore,16363663
+9810992,,120,12,2026-11-29,48,526,Solanke,,0.905,0.497,0.0632,shot,assisted,head,,a,sofascore,16363675
+9934094,,140,14,2026-12-06,90,526,Solanke,,0.746,0.515,0.026,shot,assisted,left-foot,,h,sofascore,16363708

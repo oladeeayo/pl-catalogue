@@ -7,7 +7,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 695677,31221,48,5,2026-09-19 11:30:00,49,525,Fernandes,Andrew Robertson,0.853,0.668,0.0343,MissedShots,OpenPlay,LeftFoot,Chipped,h,understat,31221
 700152,31249,70,7,2026-10-19 19:00:00,81,525,Fernandes,,0.77,0.5,0.0421,SavedShot,OpenPlay,RightFoot,None,h,understat,31249
 700841,31255,73,8,2026-10-24 16:30:00,75,525,Fernandes,,0.719,0.552,0.0149,BlockedShot,OpenPlay,RightFoot,Dispossessed,a,understat,31255
-9341988,,90,9,2026-10-31,47,525,Fernandes,,0.838,0.401,0.0198,shot,corner,right-foot,,h,sofascore,16363910
-9342005,,90,9,2026-10-31,49,525,Fernandes,,0.803,0.718,0.0188,shot,regular,right-foot,,h,sofascore,16363910
-9342156,,90,9,2026-10-31,55,525,Fernandes,,0.778,0.582,0.0434,shot,regular,left-foot,,h,sofascore,16363910
-9893605,,130,13,2026-12-03,45,525,Fernandes,,0.746,0.432,0.0281,shot,assisted,right-foot,,h,sofascore,16363693
+9341988,,90,9,2026-10-31,47,525,Fernandes,,0.838,0.599,0.0198,shot,corner,right-foot,,h,sofascore,16363910
+9342005,,90,9,2026-10-31,49,525,Fernandes,,0.803,0.282,0.0188,shot,regular,right-foot,,h,sofascore,16363910
+9342156,,90,9,2026-10-31,55,525,Fernandes,,0.778,0.418,0.0434,shot,regular,left-foot,,h,sofascore,16363910
+9893605,,130,13,2026-12-03,45,525,Fernandes,,0.746,0.568,0.0281,shot,assisted,right-foot,,h,sofascore,16363693

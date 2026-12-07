@@ -15,19 +15,19 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 698254,31238,58,6,2026-10-11 15:30:00,54,366,Wirtz,Ryan Gravenberch,0.78,0.458,0.0738,MissedShots,OpenPlay,RightFoot,BallTouch,h,understat,31238
 699004,31242,62,7,2026-10-17 14:00:00,48,366,Wirtz,,0.858,0.343,0.0369,BlockedShot,FromCorner,RightFoot,None,a,understat,31242
 701115,31252,78,8,2026-10-25 14:00:00,16,366,Wirtz,,0.906,0.282,0.0481,MissedShots,OpenPlay,RightFoot,Challenge,h,understat,31252
-9361713,,87,9,2026-11-01,39,366,Wirtz,,0.867,0.182,0.0396,shot,free-kick,right-foot,,h,sofascore,16363907
-9362572,,87,9,2026-11-01,54,366,Wirtz,,0.855,0.487,0.0646,shot,regular,left-foot,,h,sofascore,16363907
-9362842,,87,9,2026-11-01,66,366,Wirtz,,0.855,0.544,0.1783,shot,fast-break,right-foot,,h,sofascore,16363907
-9484087,,93,10,2026-11-08,32,366,Wirtz,,0.868,0.679,0.0463,shot,assisted,right-foot,,a,sofascore,16363913
-9484397,,93,10,2026-11-08,45,366,Wirtz,,0.837,0.276,0.0426,shot,regular,right-foot,,a,sofascore,16363913
-9484759,,93,10,2026-11-08,54,366,Wirtz,,0.875,0.44,0.185,shot,assisted,right-foot,,a,sofascore,16363913
-9485382,,93,10,2026-11-08,85,366,Wirtz,,0.85,0.534,0.0993,shot,assisted,right-foot,,a,sofascore,16363913
-9703488,,107,11,2026-11-22,13,366,Wirtz,,0.946,0.491,0.3189,shot,assisted,left-foot,,h,sofascore,16363660
-9705238,,107,11,2026-11-22,89,366,Wirtz,,0.864,0.373,0.0379,shot,assisted,right-foot,,h,sofascore,16363660
-9807611,,114,12,2026-11-29,35,366,Wirtz,,0.893,0.38,0.1509,shot,fast-break,right-foot,,a,sofascore,16363668
-9807839,,114,12,2026-11-29,37,366,Wirtz,,0.769,0.487,0.037,shot,assisted,right-foot,,a,sofascore,16363668
-9808720,,114,12,2026-11-29,69,366,Wirtz,,0.815,0.534,0.0799,shot,assisted,right-foot,,a,sofascore,16363668
-9809004,,114,12,2026-11-29,80,366,Wirtz,,0.801,0.41,0.0416,shot,corner,right-foot,,a,sofascore,16363668
-9874895,,127,13,2026-12-02,9,366,Wirtz,,0.925,0.636,0.1983,shot,assisted,right-foot,,h,sofascore,16363687
-9876256,,127,13,2026-12-02,83,366,Wirtz,,0.924,0.395,0.0332,shot,assisted,head,,h,sofascore,16363687
-9907880,,134,14,2026-12-05,1,366,Wirtz,,0.894,0.445,0.1054,shot,assisted,left-foot,,a,sofascore,16363701
+9361713,,87,9,2026-11-01,39,366,Wirtz,,0.867,0.818,0.0396,shot,free-kick,right-foot,,h,sofascore,16363907
+9362572,,87,9,2026-11-01,54,366,Wirtz,,0.855,0.513,0.0646,shot,regular,left-foot,,h,sofascore,16363907
+9362842,,87,9,2026-11-01,66,366,Wirtz,,0.855,0.456,0.1783,shot,fast-break,right-foot,,h,sofascore,16363907
+9484087,,93,10,2026-11-08,32,366,Wirtz,,0.868,0.321,0.0463,shot,assisted,right-foot,,a,sofascore,16363913
+9484397,,93,10,2026-11-08,45,366,Wirtz,,0.837,0.724,0.0426,shot,regular,right-foot,,a,sofascore,16363913
+9484759,,93,10,2026-11-08,54,366,Wirtz,,0.875,0.56,0.185,shot,assisted,right-foot,,a,sofascore,16363913
+9485382,,93,10,2026-11-08,85,366,Wirtz,,0.85,0.466,0.0993,shot,assisted,right-foot,,a,sofascore,16363913
+9703488,,107,11,2026-11-22,13,366,Wirtz,,0.946,0.509,0.3189,shot,assisted,left-foot,,h,sofascore,16363660
+9705238,,107,11,2026-11-22,89,366,Wirtz,,0.864,0.627,0.0379,shot,assisted,right-foot,,h,sofascore,16363660
+9807611,,114,12,2026-11-29,35,366,Wirtz,,0.893,0.62,0.1509,shot,fast-break,right-foot,,a,sofascore,16363668
+9807839,,114,12,2026-11-29,37,366,Wirtz,,0.769,0.513,0.037,shot,assisted,right-foot,,a,sofascore,16363668
+9808720,,114,12,2026-11-29,69,366,Wirtz,,0.815,0.466,0.0799,shot,assisted,right-foot,,a,sofascore,16363668
+9809004,,114,12,2026-11-29,80,366,Wirtz,,0.801,0.59,0.0416,shot,corner,right-foot,,a,sofascore,16363668
+9874895,,127,13,2026-12-02,9,366,Wirtz,,0.925,0.364,0.1983,shot,assisted,right-foot,,h,sofascore,16363687
+9876256,,127,13,2026-12-02,83,366,Wirtz,,0.924,0.605,0.0332,shot,assisted,head,,h,sofascore,16363687
+9907880,,134,14,2026-12-05,1,366,Wirtz,,0.894,0.555,0.1054,shot,assisted,left-foot,,a,sofascore,16363701

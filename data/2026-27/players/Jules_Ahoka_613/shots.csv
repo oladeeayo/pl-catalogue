@@ -1,5 +1,5 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
-9687166,,101,11,2026-11-21,38,613,Ahoka,,0.756,0.411,0.0133,shot,set-piece,right-foot,,a,sofascore,16363654
-9810567,,120,12,2026-11-29,45,613,Ahoka,,0.905,0.519,0.3298,shot,set-piece,left-foot,,h,sofascore,16363675
-9875678,,127,13,2026-12-02,50,613,Ahoka,,0.871,0.626,0.0114,shot,throw-in-set-piece,head,,a,sofascore,16363687
-9928291,,138,14,2026-12-06,72,613,Ahoka,,0.796,0.342,0.0286,shot,assisted,left-foot,,a,sofascore,16363706
+9687166,,101,11,2026-11-21,38,613,Ahoka,,0.756,0.589,0.0133,shot,set-piece,right-foot,,a,sofascore,16363654
+9810567,,120,12,2026-11-29,45,613,Ahoka,,0.905,0.481,0.3298,shot,set-piece,left-foot,,h,sofascore,16363675
+9875678,,127,13,2026-12-02,50,613,Ahoka,,0.871,0.374,0.0114,shot,throw-in-set-piece,head,,a,sofascore,16363687
+9928291,,138,14,2026-12-06,72,613,Ahoka,,0.796,0.658,0.0286,shot,assisted,left-foot,,a,sofascore,16363706

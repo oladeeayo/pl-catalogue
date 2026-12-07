@@ -2,9 +2,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 688540,31181,4,1,2026-08-22 11:30:00,16,279,Ajayi,,0.969,0.468,0.7059,Goal,FromCorner,RightFoot,Rebound,h,understat,31181
 694000,31212,33,4,2026-09-12 14:00:00,33,279,Ajayi,Regan Slater,0.931,0.493,0.2259,ShotOnPost,FromCorner,Head,Aerial,a,understat,31212
 695928,31223,46,5,2026-09-19 14:00:00,80,279,Ajayi,Ryan John Giles,0.877,0.378,0.0115,MissedShots,FromCorner,Head,Aerial,a,understat,31223
-9466123,,91,10,2026-11-07,9,279,Ajayi,,0.865,0.393,0.0087,shot,set-piece,head,,a,sofascore,16363911
-9466631,,91,10,2026-11-07,31,279,Ajayi,,0.929,0.496,0.1134,shot,corner,head,,a,sofascore,16363911
-9875317,,126,13,2026-12-02,39,279,Ajayi,,0.914,0.593,0.0597,shot,corner,right-foot,,h,sofascore,16363685
-9875342,,126,13,2026-12-02,45,279,Ajayi,,0.859,0.423,0.0612,shot,throw-in-set-piece,right-foot,,h,sofascore,16363685
-9910500,,132,14,2026-12-05,34,279,Ajayi,,0.875,0.526,0.0209,shot,set-piece,head,,a,sofascore,16363698
-9910683,,132,14,2026-12-05,43,279,Ajayi,,0.934,0.479,0.1841,shot,corner,head,,a,sofascore,16363698
+9466123,,91,10,2026-11-07,9,279,Ajayi,,0.865,0.607,0.0087,shot,set-piece,head,,a,sofascore,16363911
+9466631,,91,10,2026-11-07,31,279,Ajayi,,0.929,0.504,0.1134,shot,corner,head,,a,sofascore,16363911
+9875317,,126,13,2026-12-02,39,279,Ajayi,,0.914,0.407,0.0597,shot,corner,right-foot,,h,sofascore,16363685
+9875342,,126,13,2026-12-02,45,279,Ajayi,,0.859,0.577,0.0612,shot,throw-in-set-piece,right-foot,,h,sofascore,16363685
+9910500,,132,14,2026-12-05,34,279,Ajayi,,0.875,0.474,0.0209,shot,set-piece,head,,a,sofascore,16363698
+9910683,,132,14,2026-12-05,43,279,Ajayi,,0.934,0.521,0.1841,shot,corner,head,,a,sofascore,16363698

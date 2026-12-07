@@ -13,11 +13,11 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 698813,31240,64,7,2026-10-17 11:30:00,89,156,Neto,,0.863,0.45,0.0775,Goal,SetPiece,LeftFoot,Rebound,a,understat,31240
 700835,31255,73,8,2026-10-24 16:30:00,43,156,Neto,Jorrel Hato,0.913,0.739,0.027,SavedShot,SetPiece,LeftFoot,Pass,h,understat,31255
 700838,31255,73,8,2026-10-24 16:30:00,61,156,Neto,,0.855,0.444,0.0704,SavedShot,OpenPlay,RightFoot,None,h,understat,31255
-9334810,,84,9,2026-10-31,15,156,Neto,,0.866,0.721,0.0394,shot,fast-break,left-foot,,h,sofascore,16363904
-9335268,,84,9,2026-10-31,44,156,Neto,,0.962,0.331,0.1361,shot,regular,left-foot,,h,sofascore,16363904
-9335635,,84,9,2026-10-31,51,156,Neto,,0.922,0.47,0.2472,shot,fast-break,head,,h,sofascore,16363904
-9484379,,100,10,2026-11-08,45,156,Neto,,0.791,0.633,0.0346,shot,assisted,right-foot,,a,sofascore,16363920
-9784224,,119,12,2026-11-27,54,156,Neto,,0.738,0.548,0.0265,shot,assisted,left-foot,,a,sofascore,16363673
-9875180,,124,13,2026-12-02,33,156,Neto,,0.898,0.34,0.0694,shot,regular,right-foot,,h,sofascore,16363680
-9875968,,124,13,2026-12-02,73,156,Neto,,0.756,0.328,0.017,shot,assisted,right-foot,,h,sofascore,16363680
-9908044,,134,14,2026-12-05,12,156,Neto,,0.851,0.371,0.0641,shot,regular,right-foot,,h,sofascore,16363701
+9334810,,84,9,2026-10-31,15,156,Neto,,0.866,0.279,0.0394,shot,fast-break,left-foot,,h,sofascore,16363904
+9335268,,84,9,2026-10-31,44,156,Neto,,0.962,0.669,0.1361,shot,regular,left-foot,,h,sofascore,16363904
+9335635,,84,9,2026-10-31,51,156,Neto,,0.922,0.53,0.2472,shot,fast-break,head,,h,sofascore,16363904
+9484379,,100,10,2026-11-08,45,156,Neto,,0.791,0.367,0.0346,shot,assisted,right-foot,,a,sofascore,16363920
+9784224,,119,12,2026-11-27,54,156,Neto,,0.738,0.452,0.0265,shot,assisted,left-foot,,a,sofascore,16363673
+9875180,,124,13,2026-12-02,33,156,Neto,,0.898,0.66,0.0694,shot,regular,right-foot,,h,sofascore,16363680
+9875968,,124,13,2026-12-02,73,156,Neto,,0.756,0.672,0.017,shot,assisted,right-foot,,h,sofascore,16363680
+9908044,,134,14,2026-12-05,12,156,Neto,,0.851,0.629,0.0641,shot,regular,right-foot,,h,sofascore,16363701

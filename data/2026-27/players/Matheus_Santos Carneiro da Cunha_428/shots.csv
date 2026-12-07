@@ -16,12 +16,12 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699531,31247,66,7,2026-10-18 13:00:00,93,428,Cunha,Mason Mount,0.752,0.336,0.0195,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31247
 701155,31256,79,8,2026-10-25 14:00:00,56,428,Cunha,Amad Diallo Traore,0.813,0.326,0.0335,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31256
 701160,31256,79,8,2026-10-25 14:00:00,72,428,Cunha,Lisandro Martínez,0.96,0.501,0.1231,BlockedShot,FromCorner,Head,Chipped,h,understat,31256
-9335007,,84,9,2026-10-31,30,428,Cunha,,0.918,0.542,0.2382,shot,assisted,right-foot,,a,sofascore,16363904
-9486839,,98,10,2026-11-08,24,428,Cunha,,0.8,0.237,0.0276,shot,assisted,right-foot,,h,sofascore,16363918
-9488184,,98,10,2026-11-08,62,428,Cunha,,0.809,0.472,0.0215,shot,set-piece,right-foot,,h,sofascore,16363918
-9488241,,98,10,2026-11-08,70,428,Cunha,,0.879,0.294,0.0559,shot,regular,left-foot,,h,sofascore,16363918
-9794228,,118,12,2026-11-28,85,428,Cunha,,0.894,0.428,0.0307,shot,assisted,head,,h,sofascore,16363672
-9794331,,118,12,2026-11-28,90,428,Cunha,,0.883,0.519,0.2405,shot,assisted,right-foot,,h,sofascore,16363672
-9911790,,137,14,2026-12-05,8,428,Cunha,,0.901,0.644,0.4089,shot,fast-break,right-foot,,h,sofascore,16363705
-9911823,,137,14,2026-12-05,10,428,Cunha,,0.923,0.501,0.2456,shot,throw-in-set-piece,right-foot,,h,sofascore,16363705
-9912027,,137,14,2026-12-05,14,428,Cunha,,0.895,0.445,0.0627,shot,set-piece,head,,h,sofascore,16363705
+9335007,,84,9,2026-10-31,30,428,Cunha,,0.918,0.458,0.2382,shot,assisted,right-foot,,a,sofascore,16363904
+9486839,,98,10,2026-11-08,24,428,Cunha,,0.8,0.763,0.0276,shot,assisted,right-foot,,h,sofascore,16363918
+9488184,,98,10,2026-11-08,62,428,Cunha,,0.809,0.528,0.0215,shot,set-piece,right-foot,,h,sofascore,16363918
+9488241,,98,10,2026-11-08,70,428,Cunha,,0.879,0.706,0.0559,shot,regular,left-foot,,h,sofascore,16363918
+9794228,,118,12,2026-11-28,85,428,Cunha,,0.894,0.572,0.0307,shot,assisted,head,,h,sofascore,16363672
+9794331,,118,12,2026-11-28,90,428,Cunha,,0.883,0.481,0.2405,shot,assisted,right-foot,,h,sofascore,16363672
+9911790,,137,14,2026-12-05,8,428,Cunha,,0.901,0.356,0.4089,shot,fast-break,right-foot,,h,sofascore,16363705
+9911823,,137,14,2026-12-05,10,428,Cunha,,0.923,0.499,0.2456,shot,throw-in-set-piece,right-foot,,h,sofascore,16363705
+9912027,,137,14,2026-12-05,14,428,Cunha,,0.895,0.555,0.0627,shot,set-piece,head,,h,sofascore,16363705

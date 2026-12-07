@@ -3,7 +3,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 693946,31210,32,4,2026-09-12 14:00:00,51,87,Ajer,,0.877,0.325,0.0519,MissedShots,SetPiece,RightFoot,BallTouch,a,understat,31210
 697332,31231,52,6,2026-10-10 14:00:00,78,87,Ajer,,0.905,0.651,0.0569,BlockedShot,OpenPlay,RightFoot,None,a,understat,31231
 697333,31231,52,6,2026-10-10 14:00:00,78,87,Ajer,Jaidon Anthony,0.923,0.601,0.412,Goal,OpenPlay,RightFoot,Pass,a,understat,31231
-9483739,,92,10,2026-11-08,14,87,Ajer,,0.949,0.542,0.1395,shot,corner,head,,a,sofascore,16363912
-9794081,,118,12,2026-11-28,82,87,Ajer,,0.96,0.522,0.6584,shot,corner,right-foot,,a,sofascore,16363672
-9915711,,133,14,2026-12-05,59,87,Ajer,,0.776,0.709,0.0214,shot,regular,left-foot,,h,sofascore,16363700
-9915757,,133,14,2026-12-05,68,87,Ajer,,0.909,0.54,0.1069,shot,set-piece,left-foot,,h,sofascore,16363700
+9483739,,92,10,2026-11-08,14,87,Ajer,,0.949,0.458,0.1395,shot,corner,head,,a,sofascore,16363912
+9794081,,118,12,2026-11-28,82,87,Ajer,,0.96,0.478,0.6584,shot,corner,right-foot,,a,sofascore,16363672
+9915711,,133,14,2026-12-05,59,87,Ajer,,0.776,0.291,0.0214,shot,regular,left-foot,,h,sofascore,16363700
+9915757,,133,14,2026-12-05,68,87,Ajer,,0.909,0.46,0.1069,shot,set-piece,left-foot,,h,sofascore,16363700

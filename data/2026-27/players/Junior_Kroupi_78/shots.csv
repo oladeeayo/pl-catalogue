@@ -1,9 +1,9 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
-9810398,,115,12,2026-11-29,37,78,Kroupi.Jr,,0.921,0.443,0.6021,shot,assisted,right-foot,,a,sofascore,16363669
-9875750,,122,13,2026-12-02,28,78,Kroupi.Jr,,0.92,0.389,0.1985,shot,fast-break,left-foot,,h,sofascore,16363678
-9875883,,122,13,2026-12-02,41,78,Kroupi.Jr,,0.752,0.597,0.049,shot,regular,right-foot,,h,sofascore,16363678
-9876519,,122,13,2026-12-02,49,78,Kroupi.Jr,,0.854,0.606,0.0388,shot,corner,right-foot,,h,sofascore,16363678
-9876761,,122,13,2026-12-02,61,78,Kroupi.Jr,,0.879,0.621,0.3811,shot,fast-break,right-foot,,h,sofascore,16363678
-9911791,,132,14,2026-12-05,87,78,Kroupi.Jr,,0.799,0.419,0.0573,shot,assisted,right-foot,,h,sofascore,16363698
-9911853,,132,14,2026-12-05,90,78,Kroupi.Jr,,0.808,0.466,0.0541,shot,set-piece,right-foot,,h,sofascore,16363698
-9911862,,132,14,2026-12-05,90,78,Kroupi.Jr,,0.906,0.447,0.1605,shot,set-piece,right-foot,,h,sofascore,16363698
+9810398,,115,12,2026-11-29,37,78,Kroupi.Jr,,0.921,0.557,0.6021,shot,assisted,right-foot,,a,sofascore,16363669
+9875750,,122,13,2026-12-02,28,78,Kroupi.Jr,,0.92,0.611,0.1985,shot,fast-break,left-foot,,h,sofascore,16363678
+9875883,,122,13,2026-12-02,41,78,Kroupi.Jr,,0.752,0.403,0.049,shot,regular,right-foot,,h,sofascore,16363678
+9876519,,122,13,2026-12-02,49,78,Kroupi.Jr,,0.854,0.394,0.0388,shot,corner,right-foot,,h,sofascore,16363678
+9876761,,122,13,2026-12-02,61,78,Kroupi.Jr,,0.879,0.379,0.3811,shot,fast-break,right-foot,,h,sofascore,16363678
+9911791,,132,14,2026-12-05,87,78,Kroupi.Jr,,0.799,0.581,0.0573,shot,assisted,right-foot,,h,sofascore,16363698
+9911853,,132,14,2026-12-05,90,78,Kroupi.Jr,,0.808,0.534,0.0541,shot,set-piece,right-foot,,h,sofascore,16363698
+9911862,,132,14,2026-12-05,90,78,Kroupi.Jr,,0.906,0.553,0.1605,shot,set-piece,right-foot,,h,sofascore,16363698

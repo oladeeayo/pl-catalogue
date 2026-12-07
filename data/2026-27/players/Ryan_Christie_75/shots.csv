@@ -7,8 +7,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699572,31246,61,7,2026-10-18 13:00:00,51,75,Christie,Adrien Truffert,0.869,0.515,0.1196,BlockedShot,OpenPlay,RightFoot,Cross,h,understat,31246
 699574,31246,61,7,2026-10-18 13:00:00,56,75,Christie,Evanilson,0.878,0.601,0.0893,BlockedShot,OpenPlay,LeftFoot,None,h,understat,31246
 699577,31246,61,7,2026-10-18 13:00:00,61,75,Christie,Lewis Cook,0.941,0.652,0.0135,MissedShots,FromCorner,Head,Cross,h,understat,31246
-9337394,,82,9,2026-10-31,17,75,Christie,,0.807,0.533,0.0745,shot,regular,left-foot,,h,sofascore,16363902
-9483797,,96,10,2026-11-08,18,75,Christie,,0.961,0.612,0.0426,shot,corner,head,,a,sofascore,16363916
-9483972,,96,10,2026-11-08,25,75,Christie,,0.761,0.471,0.0306,shot,assisted,left-foot,,a,sofascore,16363916
-9484630,,96,10,2026-11-08,46,75,Christie,,0.899,0.366,0.0576,shot,regular,left-foot,,a,sofascore,16363916
-9687732,,102,11,2026-11-21,49,75,Christie,,0.813,0.468,0.0416,shot,assisted,left-foot,,h,sofascore,16363655
+9337394,,82,9,2026-10-31,17,75,Christie,,0.807,0.467,0.0745,shot,regular,left-foot,,h,sofascore,16363902
+9483797,,96,10,2026-11-08,18,75,Christie,,0.961,0.388,0.0426,shot,corner,head,,a,sofascore,16363916
+9483972,,96,10,2026-11-08,25,75,Christie,,0.761,0.529,0.0306,shot,assisted,left-foot,,a,sofascore,16363916
+9484630,,96,10,2026-11-08,46,75,Christie,,0.899,0.634,0.0576,shot,regular,left-foot,,a,sofascore,16363916
+9687732,,102,11,2026-11-21,49,75,Christie,,0.813,0.532,0.0416,shot,assisted,left-foot,,h,sofascore,16363655

@@ -29,21 +29,21 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700402,31251,72,8,2026-10-24 11:30:00,51,411,Haaland,Iliman Ndiaye,0.951,0.517,0.5311,Goal,SetPiece,Head,Aerial,a,understat,31251
 700409,31251,72,8,2026-10-24 11:30:00,88,411,Haaland,Phil Foden,0.923,0.462,0.0428,BlockedShot,OpenPlay,Head,Aerial,a,understat,31251
 700411,31251,72,8,2026-10-24 11:30:00,92,411,Haaland,Elliot Anderson,0.913,0.46,0.0444,SavedShot,OpenPlay,Head,Aerial,a,understat,31251
-9337796,,88,9,2026-10-31,30,411,Haaland,,0.914,0.421,0.0929,shot,assisted,left-foot,,h,sofascore,16363908
-9338048,,88,9,2026-10-31,42,411,Haaland,,0.878,0.389,0.1286,shot,fast-break,left-foot,,h,sofascore,16363908
-9339085,,88,9,2026-10-31,62,411,Haaland,,0.853,0.427,0.0895,shot,regular,left-foot,,h,sofascore,16363908
-9339091,,88,9,2026-10-31,62,411,Haaland,,0.954,0.561,0.1629,shot,corner,head,,h,sofascore,16363908
-9469396,,99,10,2026-11-07,32,411,Haaland,,0.909,0.31,0.0835,shot,assisted,left-foot,,a,sofascore,16363919
-9469551,,99,10,2026-11-07,41,411,Haaland,,0.961,0.362,0.3362,shot,assisted,left-foot,,a,sofascore,16363919
-9469588,,99,10,2026-11-07,45,411,Haaland,,0.933,0.699,0.0082,shot,corner,left-foot,,a,sofascore,16363919
-9470190,,99,10,2026-11-07,57,411,Haaland,,0.854,0.473,0.0688,shot,assisted,right-foot,,a,sofascore,16363919
-9684061,,108,11,2026-11-21,7,411,Haaland,,0.894,0.307,0.0231,shot,assisted,left-foot,,h,sofascore,16363661
-9684257,,108,11,2026-11-21,24,411,Haaland,,0.965,0.466,0.6955,shot,assisted,left-foot,,h,sofascore,16363661
-9684388,,108,11,2026-11-21,35,411,Haaland,,0.905,0.317,0.1417,shot,assisted,left-foot,,h,sofascore,16363661
-9684472,,108,11,2026-11-21,41,411,Haaland,,0.861,0.483,0.1706,shot,fast-break,left-foot,,h,sofascore,16363661
-9812830,,111,12,2026-11-29,27,411,Haaland,,0.882,0.553,0.03,shot,assisted,head,,a,sofascore,16363664
-9812958,,111,12,2026-11-29,34,411,Haaland,,0.894,0.435,0.2165,shot,assisted,right-foot,,a,sofascore,16363664
-9813102,,111,12,2026-11-29,44,411,Haaland,,0.775,0.405,0.0356,shot,regular,left-foot,,a,sofascore,16363664
-9814362,,111,12,2026-11-29,90,411,Haaland,,0.902,0.646,0.0894,shot,assisted,right-foot,,a,sofascore,16363664
-9875311,,128,13,2026-12-02,40,411,Haaland,,0.871,0.499,0.5722,shot,assisted,left-foot,,h,sofascore,16363689
+9337796,,88,9,2026-10-31,30,411,Haaland,,0.914,0.579,0.0929,shot,assisted,left-foot,,h,sofascore,16363908
+9338048,,88,9,2026-10-31,42,411,Haaland,,0.878,0.611,0.1286,shot,fast-break,left-foot,,h,sofascore,16363908
+9339085,,88,9,2026-10-31,62,411,Haaland,,0.853,0.573,0.0895,shot,regular,left-foot,,h,sofascore,16363908
+9339091,,88,9,2026-10-31,62,411,Haaland,,0.954,0.439,0.1629,shot,corner,head,,h,sofascore,16363908
+9469396,,99,10,2026-11-07,32,411,Haaland,,0.909,0.69,0.0835,shot,assisted,left-foot,,a,sofascore,16363919
+9469551,,99,10,2026-11-07,41,411,Haaland,,0.961,0.638,0.3362,shot,assisted,left-foot,,a,sofascore,16363919
+9469588,,99,10,2026-11-07,45,411,Haaland,,0.933,0.301,0.0082,shot,corner,left-foot,,a,sofascore,16363919
+9470190,,99,10,2026-11-07,57,411,Haaland,,0.854,0.527,0.0688,shot,assisted,right-foot,,a,sofascore,16363919
+9684061,,108,11,2026-11-21,7,411,Haaland,,0.894,0.693,0.0231,shot,assisted,left-foot,,h,sofascore,16363661
+9684257,,108,11,2026-11-21,24,411,Haaland,,0.965,0.534,0.6955,shot,assisted,left-foot,,h,sofascore,16363661
+9684388,,108,11,2026-11-21,35,411,Haaland,,0.905,0.683,0.1417,shot,assisted,left-foot,,h,sofascore,16363661
+9684472,,108,11,2026-11-21,41,411,Haaland,,0.861,0.517,0.1706,shot,fast-break,left-foot,,h,sofascore,16363661
+9812830,,111,12,2026-11-29,27,411,Haaland,,0.882,0.447,0.03,shot,assisted,head,,a,sofascore,16363664
+9812958,,111,12,2026-11-29,34,411,Haaland,,0.894,0.565,0.2165,shot,assisted,right-foot,,a,sofascore,16363664
+9813102,,111,12,2026-11-29,44,411,Haaland,,0.775,0.595,0.0356,shot,regular,left-foot,,a,sofascore,16363664
+9814362,,111,12,2026-11-29,90,411,Haaland,,0.902,0.354,0.0894,shot,assisted,right-foot,,a,sofascore,16363664
+9875311,,128,13,2026-12-02,40,411,Haaland,,0.871,0.501,0.5722,shot,assisted,left-foot,,h,sofascore,16363689
 9915452,,133,14,2026-12-05,45,411,Haaland,,0.885,0.5,0.7884,shot,penalty,left-foot,,a,sofascore,16363700

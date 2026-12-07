@@ -2,6 +2,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 695019,31219,40,4,2026-09-14 19:00:00,26,598,Elvedi,Anton Stach,0.952,0.325,0.0644,MissedShots,OpenPlay,RightFoot,HeadPass,h,understat,31219
 696452,31225,44,5,2026-09-20 13:00:00,41,598,Elvedi,,0.909,0.575,0.0931,SavedShot,FromCorner,RightFoot,None,h,understat,31225
 699508,31247,66,7,2026-10-18 13:00:00,25,598,Elvedi,Anton Stach,0.913,0.483,0.3408,SavedShot,SetPiece,Head,Cross,h,understat,31247
-9464521,,97,10,2026-11-07,50,598,Elvedi,,0.979,0.462,0.2735,shot,corner,head,,h,sofascore,16363917
-9688550,,104,11,2026-11-21,78,598,Elvedi,,0.91,0.519,0.0531,shot,corner,head,,a,sofascore,16363657
-9794056,,117,12,2026-11-28,82,598,Elvedi,,0.933,0.418,0.1013,shot,set-piece,head,,h,sofascore,16363671
+9464521,,97,10,2026-11-07,50,598,Elvedi,,0.979,0.538,0.2735,shot,corner,head,,h,sofascore,16363917
+9688550,,104,11,2026-11-21,78,598,Elvedi,,0.91,0.481,0.0531,shot,corner,head,,a,sofascore,16363657
+9794056,,117,12,2026-11-28,82,598,Elvedi,,0.933,0.582,0.1013,shot,set-piece,head,,h,sofascore,16363671

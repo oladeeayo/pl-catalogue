@@ -2,6 +2,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 696017,31226,43,5,2026-09-19 14:00:00,75,245,Dibling,Ainsley Maitland-Niles,0.842,0.338,0.0609,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31226
 696019,31226,43,5,2026-09-19 14:00:00,76,245,Dibling,Kiernan Dewsbury-Hall,0.959,0.334,0.0911,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31226
 696020,31226,43,5,2026-09-19 14:00:00,81,245,Dibling,James Garner,0.964,0.351,0.0977,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31226
-9456184,,94,10,2026-11-06,67,245,Dibling,,0.883,0.652,0.039,shot,assisted,left-foot,,h,sofascore,16363914
-9926360,,135,14,2026-12-06,3,245,Dibling,,0.771,0.548,0.0233,shot,regular,left-foot,,h,sofascore,16363702
-9928142,,135,14,2026-12-06,68,245,Dibling,,0.821,0.615,0.0994,shot,assisted,left-foot,,h,sofascore,16363702
+9456184,,94,10,2026-11-06,67,245,Dibling,,0.883,0.348,0.039,shot,assisted,left-foot,,h,sofascore,16363914
+9926360,,135,14,2026-12-06,3,245,Dibling,,0.771,0.452,0.0233,shot,regular,left-foot,,h,sofascore,16363702
+9928142,,135,14,2026-12-06,68,245,Dibling,,0.821,0.385,0.0994,shot,assisted,left-foot,,h,sofascore,16363702

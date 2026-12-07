@@ -1,4 +1,4 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 701172,31258,76,8,2026-10-25 14:00:00,0,85,Van den Berg,Michael Kayode,0.913,0.552,0.0459,SavedShot,OpenPlay,Head,Aerial,a,understat,31258
 701180,31258,76,8,2026-10-25 14:00:00,46,85,Van den Berg,Michael Kayode,0.925,0.439,0.052,SavedShot,OpenPlay,Head,Pass,a,understat,31258
-9914997,,133,14,2026-12-05,18,85,Van den Berg,,0.939,0.583,0.0557,shot,corner,head,,h,sofascore,16363700
+9914997,,133,14,2026-12-05,18,85,Van den Berg,,0.939,0.417,0.0557,shot,corner,head,,h,sofascore,16363700

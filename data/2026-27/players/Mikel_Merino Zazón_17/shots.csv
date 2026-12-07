@@ -7,7 +7,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700667,31254,71,8,2026-10-24 14:00:00,47,17,Merino,Declan Rice,0.886,0.45,0.0572,MissedShots,SetPiece,Head,Cross,h,understat,31254
 700670,31254,71,8,2026-10-24 14:00:00,57,17,Merino,Eberechi Eze,0.786,0.661,0.0269,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31254
 700671,31254,71,8,2026-10-24 14:00:00,65,17,Merino,Noni Madueke,0.814,0.531,0.0741,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31254
-9467916,,91,10,2026-11-07,78,17,Merino,,0.795,0.346,0.047,shot,assisted,left-foot,,h,sofascore,16363911
-9468198,,91,10,2026-11-07,88,17,Merino,,0.948,0.344,0.028,shot,set-piece,head,,h,sofascore,16363911
-9875661,,123,13,2026-12-02,19,17,Merino,,0.753,0.423,0.0446,shot,assisted,left-foot,,a,sofascore,16363679
-9876773,,123,13,2026-12-02,62,17,Merino,,0.958,0.532,0.6375,shot,assisted,left-foot,,a,sofascore,16363679
+9467916,,91,10,2026-11-07,78,17,Merino,,0.795,0.654,0.047,shot,assisted,left-foot,,h,sofascore,16363911
+9468198,,91,10,2026-11-07,88,17,Merino,,0.948,0.656,0.028,shot,set-piece,head,,h,sofascore,16363911
+9875661,,123,13,2026-12-02,19,17,Merino,,0.753,0.577,0.0446,shot,assisted,left-foot,,a,sofascore,16363679
+9876773,,123,13,2026-12-02,62,17,Merino,,0.958,0.468,0.6375,shot,assisted,left-foot,,a,sofascore,16363679

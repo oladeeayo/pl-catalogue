@@ -2,6 +2,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 688598,31182,3,1,2026-08-22 14:00:00,48,247,Hackney,Tyrique George,0.895,0.756,0.0381,BlockedShot,FromCorner,RightFoot,Pass,h,understat,31182
 692881,31208,30,3,2026-09-06 13:00:00,93,247,Hackney,Tyrique George,0.907,0.726,0.045,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31208
 700675,31254,71,8,2026-10-24 14:00:00,88,247,Hackney,Tyrique George,0.703,0.599,0.0091,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31254
-9456333,,94,10,2026-11-06,90,247,Hackney,,0.868,0.46,0.0485,shot,assisted,head,,h,sofascore,16363914
-9807578,,114,12,2026-11-29,28,247,Hackney,,0.736,0.427,0.0216,shot,assisted,right-foot,,h,sofascore,16363668
-9927809,,135,14,2026-12-06,56,247,Hackney,,0.743,0.574,0.0251,shot,assisted,right-foot,,h,sofascore,16363702
+9456333,,94,10,2026-11-06,90,247,Hackney,,0.868,0.54,0.0485,shot,assisted,head,,h,sofascore,16363914
+9807578,,114,12,2026-11-29,28,247,Hackney,,0.736,0.573,0.0216,shot,assisted,right-foot,,h,sofascore,16363668
+9927809,,135,14,2026-12-06,56,247,Hackney,,0.743,0.426,0.0251,shot,assisted,right-foot,,h,sofascore,16363702

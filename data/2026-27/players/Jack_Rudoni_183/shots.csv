@@ -9,16 +9,16 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700139,31249,70,7,2026-10-19 19:00:00,48,183,Rudoni,Caleb Yirenkyi,0.94,0.745,0.0678,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31249
 700140,31249,70,7,2026-10-19 19:00:00,48,183,Rudoni,Brandon Thomas-Asante,0.961,0.605,0.5622,Goal,OpenPlay,RightFoot,BallTouch,a,understat,31249
 700641,31253,74,8,2026-10-24 14:00:00,51,183,Rudoni,,0.786,0.285,0.0556,BlockedShot,DirectFreekick,LeftFoot,Standard,h,understat,31253
-9338135,,85,9,2026-10-31,45,183,Rudoni,,0.911,0.658,0.0358,shot,throw-in-set-piece,left-foot,,h,sofascore,16363905
-9338830,,85,9,2026-10-31,52,183,Rudoni,,0.79,0.344,0.0468,shot,assisted,left-foot,,h,sofascore,16363905
-9339328,,85,9,2026-10-31,78,183,Rudoni,,0.797,0.523,0.0598,shot,regular,right-foot,,h,sofascore,16363905
-9339816,,85,9,2026-10-31,90,183,Rudoni,,0.792,0.715,0.0459,shot,free-kick,left-foot,,h,sofascore,16363905
-9455398,,94,10,2026-11-06,21,183,Rudoni,,0.878,0.472,0.0451,shot,assisted,head,,a,sofascore,16363914
-9455822,,94,10,2026-11-06,41,183,Rudoni,,0.793,0.649,0.0311,shot,assisted,right-foot,,a,sofascore,16363914
-9456135,,94,10,2026-11-06,59,183,Rudoni,,0.858,0.67,0.0418,shot,fast-break,right-foot,,a,sofascore,16363914
-9687934,,105,11,2026-11-21,54,183,Rudoni,,0.97,0.671,0.0492,shot,regular,right-foot,,h,sofascore,16363658
-9855979,,125,13,2026-12-01,5,183,Rudoni,,0.788,0.472,0.0609,shot,assisted,left-foot,,h,sofascore,16363682
-9856179,,125,13,2026-12-01,13,183,Rudoni,,0.909,0.517,0.0661,shot,throw-in-set-piece,head,,h,sofascore,16363682
-9857982,,125,13,2026-12-01,88,183,Rudoni,,0.892,0.474,0.0415,shot,assisted,head,,h,sofascore,16363682
+9338135,,85,9,2026-10-31,45,183,Rudoni,,0.911,0.342,0.0358,shot,throw-in-set-piece,left-foot,,h,sofascore,16363905
+9338830,,85,9,2026-10-31,52,183,Rudoni,,0.79,0.656,0.0468,shot,assisted,left-foot,,h,sofascore,16363905
+9339328,,85,9,2026-10-31,78,183,Rudoni,,0.797,0.477,0.0598,shot,regular,right-foot,,h,sofascore,16363905
+9339816,,85,9,2026-10-31,90,183,Rudoni,,0.792,0.285,0.0459,shot,free-kick,left-foot,,h,sofascore,16363905
+9455398,,94,10,2026-11-06,21,183,Rudoni,,0.878,0.528,0.0451,shot,assisted,head,,a,sofascore,16363914
+9455822,,94,10,2026-11-06,41,183,Rudoni,,0.793,0.351,0.0311,shot,assisted,right-foot,,a,sofascore,16363914
+9456135,,94,10,2026-11-06,59,183,Rudoni,,0.858,0.33,0.0418,shot,fast-break,right-foot,,a,sofascore,16363914
+9687934,,105,11,2026-11-21,54,183,Rudoni,,0.97,0.329,0.0492,shot,regular,right-foot,,h,sofascore,16363658
+9855979,,125,13,2026-12-01,5,183,Rudoni,,0.788,0.528,0.0609,shot,assisted,left-foot,,h,sofascore,16363682
+9856179,,125,13,2026-12-01,13,183,Rudoni,,0.909,0.483,0.0661,shot,throw-in-set-piece,head,,h,sofascore,16363682
+9857982,,125,13,2026-12-01,88,183,Rudoni,,0.892,0.526,0.0415,shot,assisted,head,,h,sofascore,16363682
 9912972,,137,14,2026-12-05,53,183,Rudoni,,0.885,0.5,0.7884,shot,penalty,left-foot,,a,sofascore,16363705
-9913146,,137,14,2026-12-05,66,183,Rudoni,,0.866,0.634,0.1,shot,assisted,left-foot,,a,sofascore,16363705
+9913146,,137,14,2026-12-05,66,183,Rudoni,,0.866,0.366,0.1,shot,assisted,left-foot,,a,sofascore,16363705

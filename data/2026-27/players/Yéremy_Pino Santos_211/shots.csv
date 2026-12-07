@@ -8,13 +8,13 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697950,31236,55,6,2026-10-11 13:00:00,58,211,Yeremy,,0.921,0.563,0.4048,Goal,OpenPlay,RightFoot,Rebound,h,understat,31236
 699537,31245,63,7,2026-10-18 13:00:00,19,211,Yeremy,,0.751,0.627,0.0548,BlockedShot,DirectFreekick,RightFoot,Standard,a,understat,31245
 701317,31257,75,8,2026-10-25 14:00:00,90,211,Yeremy,Darío Osorio,0.766,0.542,0.0292,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31257
-9483798,,93,10,2026-11-08,18,211,Yeremy,,0.933,0.391,0.0395,shot,assisted,head,,h,sofascore,16363913
-9483802,,93,10,2026-11-08,18,211,Yeremy,,0.894,0.411,0.0826,shot,assisted,left-foot,,h,sofascore,16363913
-9484106,,93,10,2026-11-08,33,211,Yeremy,,0.886,0.315,0.058,shot,throw-in-set-piece,left-foot,,h,sofascore,16363913
-9484345,,93,10,2026-11-08,44,211,Yeremy,,0.828,0.303,0.0197,shot,corner,left-foot,,h,sofascore,16363913
-9485116,,93,10,2026-11-08,74,211,Yeremy,,0.765,0.372,0.0253,shot,assisted,right-foot,,h,sofascore,16363913
-9485169,,93,10,2026-11-08,77,211,Yeremy,,0.915,0.522,0.3957,shot,assisted,right-foot,,h,sofascore,16363913
-9686383,,105,11,2026-11-21,9,211,Yeremy,,0.899,0.521,0.2516,shot,regular,right-foot,,a,sofascore,16363658
-9686495,,105,11,2026-11-21,13,211,Yeremy,,0.903,0.542,0.2515,shot,throw-in-set-piece,left-foot,,a,sofascore,16363658
-9875665,,124,13,2026-12-02,49,211,Yeremy,,0.825,0.488,0.0739,shot,assisted,right-foot,,a,sofascore,16363680
-9910597,,131,14,2026-12-05,35,211,Yeremy,,0.937,0.674,0.0429,shot,assisted,right-foot,,a,sofascore,16363695
+9483798,,93,10,2026-11-08,18,211,Yeremy,,0.933,0.609,0.0395,shot,assisted,head,,h,sofascore,16363913
+9483802,,93,10,2026-11-08,18,211,Yeremy,,0.894,0.589,0.0826,shot,assisted,left-foot,,h,sofascore,16363913
+9484106,,93,10,2026-11-08,33,211,Yeremy,,0.886,0.685,0.058,shot,throw-in-set-piece,left-foot,,h,sofascore,16363913
+9484345,,93,10,2026-11-08,44,211,Yeremy,,0.828,0.697,0.0197,shot,corner,left-foot,,h,sofascore,16363913
+9485116,,93,10,2026-11-08,74,211,Yeremy,,0.765,0.628,0.0253,shot,assisted,right-foot,,h,sofascore,16363913
+9485169,,93,10,2026-11-08,77,211,Yeremy,,0.915,0.478,0.3957,shot,assisted,right-foot,,h,sofascore,16363913
+9686383,,105,11,2026-11-21,9,211,Yeremy,,0.899,0.479,0.2516,shot,regular,right-foot,,a,sofascore,16363658
+9686495,,105,11,2026-11-21,13,211,Yeremy,,0.903,0.458,0.2515,shot,throw-in-set-piece,left-foot,,a,sofascore,16363658
+9875665,,124,13,2026-12-02,49,211,Yeremy,,0.825,0.512,0.0739,shot,assisted,right-foot,,a,sofascore,16363680
+9910597,,131,14,2026-12-05,35,211,Yeremy,,0.937,0.326,0.0429,shot,assisted,right-foot,,a,sofascore,16363695

@@ -8,9 +8,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697638,31235,59,6,2026-10-10 16:30:00,71,418,Maguire,Diogo Dalot,0.754,0.301,0.0143,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31235
 697641,31235,59,6,2026-10-10 16:30:00,85,418,Maguire,Bruno Fernandes,0.917,0.481,0.0407,MissedShots,FromCorner,Head,Aerial,h,understat,31235
 697644,31235,59,6,2026-10-10 16:30:00,93,418,Maguire,Carlos Baleba,0.769,0.271,0.016,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31235
-9705258,,107,11,2026-11-22,90,418,Maguire,,0.899,0.523,0.0335,shot,corner,head,,a,sofascore,16363660
-9791879,,118,12,2026-11-28,8,418,Maguire,,0.979,0.403,0.1198,shot,corner,head,,h,sofascore,16363672
-9791894,,118,12,2026-11-28,9,418,Maguire,,0.916,0.44,0.039,shot,corner,head,,h,sofascore,16363672
-9793642,,118,12,2026-11-28,69,418,Maguire,,0.965,0.449,0.1964,shot,set-piece,head,,h,sofascore,16363672
-9793972,,118,12,2026-11-28,77,418,Maguire,,0.959,0.433,0.0935,shot,corner,head,,h,sofascore,16363672
-9912665,,137,14,2026-12-05,45,418,Maguire,,0.911,0.502,0.0557,shot,corner,head,,h,sofascore,16363705
+9705258,,107,11,2026-11-22,90,418,Maguire,,0.899,0.477,0.0335,shot,corner,head,,a,sofascore,16363660
+9791879,,118,12,2026-11-28,8,418,Maguire,,0.979,0.597,0.1198,shot,corner,head,,h,sofascore,16363672
+9791894,,118,12,2026-11-28,9,418,Maguire,,0.916,0.56,0.039,shot,corner,head,,h,sofascore,16363672
+9793642,,118,12,2026-11-28,69,418,Maguire,,0.965,0.551,0.1964,shot,set-piece,head,,h,sofascore,16363672
+9793972,,118,12,2026-11-28,77,418,Maguire,,0.959,0.567,0.0935,shot,corner,head,,h,sofascore,16363672
+9912665,,137,14,2026-12-05,45,418,Maguire,,0.911,0.498,0.0557,shot,corner,head,,h,sofascore,16363705

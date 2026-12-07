@@ -3,4 +3,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 690429,31193,12,2,2026-08-29 14:00:00,92,243,Alcaraz,,0.933,0.69,0.0796,MissedShots,OpenPlay,LeftFoot,TakeOn,a,understat,31193
 697982,31237,56,6,2026-10-11 13:00:00,88,243,Alcaraz,Kiernan Dewsbury-Hall,0.756,0.3,0.0152,MissedShots,OpenPlay,RightFoot,BallRecovery,a,understat,31237
 700679,31254,71,8,2026-10-24 14:00:00,97,243,Alcaraz,Tyler Dibling,0.868,0.415,0.0923,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31254
-9809262,,114,12,2026-11-29,90,243,Alcaraz,,0.808,0.468,0.0745,shot,assisted,right-foot,,h,sofascore,16363668
+9809262,,114,12,2026-11-29,90,243,Alcaraz,,0.808,0.532,0.0745,shot,assisted,right-foot,,h,sofascore,16363668

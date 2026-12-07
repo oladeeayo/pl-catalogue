@@ -12,9 +12,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700144,31249,70,7,2026-10-19 19:00:00,54,455,Tonali,,0.79,0.503,0.0388,MissedShots,OpenPlay,LeftFoot,None,h,understat,31249
 700833,31255,73,8,2026-10-24 16:30:00,37,455,Tonali,,0.769,0.487,0.0204,MissedShots,OpenPlay,RightFoot,Rebound,a,understat,31255
 700845,31255,73,8,2026-10-24 16:30:00,84,455,Tonali,,0.834,0.402,0.0576,MissedShots,OpenPlay,RightFoot,Rebound,a,understat,31255
-9342775,,90,9,2026-10-31,76,455,Tonali,,0.772,0.652,0.0342,shot,regular,right-foot,,h,sofascore,16363910
-9811011,,120,12,2026-11-29,54,455,Tonali,,0.954,0.495,0.5947,shot,assisted,head,,a,sofascore,16363675
-9893458,,130,13,2026-12-03,24,455,Tonali,,0.777,0.746,0.0215,shot,fast-break,right-foot,,h,sofascore,16363693
-9893699,,130,13,2026-12-03,53,455,Tonali,,0.945,0.609,0.0489,shot,corner,right-foot,,h,sofascore,16363693
-9894203,,130,13,2026-12-03,74,455,Tonali,,0.867,0.62,0.0966,shot,regular,right-foot,,h,sofascore,16363693
-9931661,,140,14,2026-12-06,36,455,Tonali,,0.912,0.626,0.215,shot,assisted,left-foot,,h,sofascore,16363708
+9342775,,90,9,2026-10-31,76,455,Tonali,,0.772,0.348,0.0342,shot,regular,right-foot,,h,sofascore,16363910
+9811011,,120,12,2026-11-29,54,455,Tonali,,0.954,0.505,0.5947,shot,assisted,head,,a,sofascore,16363675
+9893458,,130,13,2026-12-03,24,455,Tonali,,0.777,0.254,0.0215,shot,fast-break,right-foot,,h,sofascore,16363693
+9893699,,130,13,2026-12-03,53,455,Tonali,,0.945,0.391,0.0489,shot,corner,right-foot,,h,sofascore,16363693
+9894203,,130,13,2026-12-03,74,455,Tonali,,0.867,0.38,0.0966,shot,regular,right-foot,,h,sofascore,16363693
+9931661,,140,14,2026-12-06,36,455,Tonali,,0.912,0.374,0.215,shot,assisted,left-foot,,h,sofascore,16363708

@@ -12,18 +12,18 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697936,31236,55,6,2026-10-11 13:00:00,34,480,Gibbs-White,Daniel Muñoz,0.79,0.34,0.0284,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31236
 700335,31250,77,8,2026-10-23 19:00:00,24,480,Gibbs-White,Xaver Schlager,0.864,0.693,0.1115,MissedShots,OpenPlay,RightFoot,Chipped,a,understat,31250
 700338,31250,77,8,2026-10-23 19:00:00,30,480,Gibbs-White,Dan Ndoye,0.929,0.539,0.6621,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31250
-9337437,,83,9,2026-10-31,18,480,Gibbs-White,,0.718,0.532,0.0178,shot,assisted,right-foot,,a,sofascore,16363903
-9338115,,83,9,2026-10-31,44,480,Gibbs-White,,0.868,0.615,0.0547,shot,set-piece,right-foot,,a,sofascore,16363903
-9338634,,83,9,2026-10-31,47,480,Gibbs-White,,0.879,0.571,0.054,shot,assisted,right-foot,,a,sofascore,16363903
-9686839,,102,11,2026-11-21,28,480,Gibbs-White,,0.775,0.569,0.0629,shot,regular,right-foot,,a,sofascore,16363655
-9687891,,102,11,2026-11-21,56,480,Gibbs-White,,0.916,0.463,0.1686,shot,assisted,head,,a,sofascore,16363655
-9783701,,119,12,2026-11-27,9,480,Gibbs-White,,0.726,0.468,0.0397,shot,free-kick,right-foot,,h,sofascore,16363673
-9784018,,119,12,2026-11-27,41,480,Gibbs-White,,0.732,0.609,0.026,shot,assisted,right-foot,,h,sofascore,16363673
-9784023,,119,12,2026-11-27,41,480,Gibbs-White,,0.779,0.399,0.0211,shot,assisted,right-foot,,h,sofascore,16363673
+9337437,,83,9,2026-10-31,18,480,Gibbs-White,,0.718,0.468,0.0178,shot,assisted,right-foot,,a,sofascore,16363903
+9338115,,83,9,2026-10-31,44,480,Gibbs-White,,0.868,0.385,0.0547,shot,set-piece,right-foot,,a,sofascore,16363903
+9338634,,83,9,2026-10-31,47,480,Gibbs-White,,0.879,0.429,0.054,shot,assisted,right-foot,,a,sofascore,16363903
+9686839,,102,11,2026-11-21,28,480,Gibbs-White,,0.775,0.431,0.0629,shot,regular,right-foot,,a,sofascore,16363655
+9687891,,102,11,2026-11-21,56,480,Gibbs-White,,0.916,0.537,0.1686,shot,assisted,head,,a,sofascore,16363655
+9783701,,119,12,2026-11-27,9,480,Gibbs-White,,0.726,0.532,0.0397,shot,free-kick,right-foot,,h,sofascore,16363673
+9784018,,119,12,2026-11-27,41,480,Gibbs-White,,0.732,0.391,0.026,shot,assisted,right-foot,,h,sofascore,16363673
+9784023,,119,12,2026-11-27,41,480,Gibbs-White,,0.779,0.601,0.0211,shot,assisted,right-foot,,h,sofascore,16363673
 9784200,,119,12,2026-11-27,51,480,Gibbs-White,,0.885,0.5,0.7884,shot,penalty,right-foot,,h,sofascore,16363673
-9784331,,119,12,2026-11-27,73,480,Gibbs-White,,0.91,0.551,0.1319,shot,assisted,right-foot,,h,sofascore,16363673
-9874899,,126,13,2026-12-02,13,480,Gibbs-White,,0.889,0.46,0.478,shot,regular,right-foot,,a,sofascore,16363685
-9875433,,126,13,2026-12-02,45,480,Gibbs-White,,0.782,0.609,0.0564,shot,assisted,left-foot,,a,sofascore,16363685
-9912743,,139,14,2026-12-05,2,480,Gibbs-White,,0.853,0.297,0.0526,shot,assisted,right-foot,,h,sofascore,16363707
-9913090,,139,14,2026-12-05,25,480,Gibbs-White,,0.864,0.444,0.2601,shot,assisted,right-foot,,h,sofascore,16363707
-9913759,,139,14,2026-12-05,52,480,Gibbs-White,,0.905,0.336,0.2244,shot,fast-break,left-foot,,h,sofascore,16363707
+9784331,,119,12,2026-11-27,73,480,Gibbs-White,,0.91,0.449,0.1319,shot,assisted,right-foot,,h,sofascore,16363673
+9874899,,126,13,2026-12-02,13,480,Gibbs-White,,0.889,0.54,0.478,shot,regular,right-foot,,a,sofascore,16363685
+9875433,,126,13,2026-12-02,45,480,Gibbs-White,,0.782,0.391,0.0564,shot,assisted,left-foot,,a,sofascore,16363685
+9912743,,139,14,2026-12-05,2,480,Gibbs-White,,0.853,0.703,0.0526,shot,assisted,right-foot,,h,sofascore,16363707
+9913090,,139,14,2026-12-05,25,480,Gibbs-White,,0.864,0.556,0.2601,shot,assisted,right-foot,,h,sofascore,16363707
+9913759,,139,14,2026-12-05,52,480,Gibbs-White,,0.905,0.664,0.2244,shot,fast-break,left-foot,,h,sofascore,16363707

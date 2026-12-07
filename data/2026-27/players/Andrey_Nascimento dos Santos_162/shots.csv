@@ -1,5 +1,5 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 701163,31256,79,8,2026-10-25 14:00:00,84,162,Andrey Santos,,0.976,0.572,0.0943,BlockedShot,OpenPlay,Head,None,h,understat,31256
-9334668,,84,9,2026-10-31,9,162,Andrey Santos,,0.777,0.383,0.038,shot,assisted,left-foot,,a,sofascore,16363904
-9912196,,137,14,2026-12-05,32,162,Andrey Santos,,0.773,0.352,0.0223,shot,regular,left-foot,,h,sofascore,16363705
-9912908,,137,14,2026-12-05,47,162,Andrey Santos,,0.732,0.481,0.0325,shot,assisted,right-foot,,h,sofascore,16363705
+9334668,,84,9,2026-10-31,9,162,Andrey Santos,,0.777,0.617,0.038,shot,assisted,left-foot,,a,sofascore,16363904
+9912196,,137,14,2026-12-05,32,162,Andrey Santos,,0.773,0.648,0.0223,shot,regular,left-foot,,h,sofascore,16363705
+9912908,,137,14,2026-12-05,47,162,Andrey Santos,,0.732,0.519,0.0325,shot,assisted,right-foot,,h,sofascore,16363705

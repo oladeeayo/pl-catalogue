@@ -20,22 +20,22 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699533,31245,63,7,2026-10-18 13:00:00,6,127,Gomez,Olivier Boscagli,0.513,0.555,0.0158,Goal,OpenPlay,RightFoot,Pass,h,understat,31245
 701129,31252,78,8,2026-10-25 14:00:00,46,127,Gomez,Pascal Groß,0.868,0.388,0.0721,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31252
 701141,31252,78,8,2026-10-25 14:00:00,89,127,Gomez,Charalampos Kostoulas,0.821,0.34,0.0243,BlockedShot,OpenPlay,RightFoot,Chipped,a,understat,31252
-9337419,,88,9,2026-10-31,17,127,Gomez,,0.39,0.693,0.0099,shot,fast-break,right-foot,,a,sofascore,16363908
-9337888,,88,9,2026-10-31,34,127,Gomez,,0.955,0.699,0.0548,shot,assisted,right-foot,,a,sofascore,16363908
-9483771,,92,10,2026-11-08,15,127,Gomez,,0.752,0.544,0.0267,shot,regular,left-foot,,h,sofascore,16363912
-9484025,,92,10,2026-11-08,30,127,Gomez,,0.954,0.613,0.0383,shot,assisted,head,,h,sofascore,16363912
-9484152,,92,10,2026-11-08,37,127,Gomez,,0.85,0.544,0.064,shot,assisted,right-foot,,h,sofascore,16363912
-9701018,,106,11,2026-11-22,15,127,Gomez,,0.936,0.499,0.4515,shot,assisted,right-foot,,a,sofascore,16363659
-9701120,,106,11,2026-11-22,24,127,Gomez,,0.816,0.728,0.0228,shot,assisted,right-foot,,a,sofascore,16363659
-9701481,,106,11,2026-11-22,45,127,Gomez,,0.95,0.56,0.207,shot,assisted,right-foot,,a,sofascore,16363659
-9701737,,106,11,2026-11-22,52,127,Gomez,,0.952,0.655,0.1119,shot,assisted,right-foot,,a,sofascore,16363659
-9809668,,112,12,2026-11-29,2,127,Gomez,,0.794,0.691,0.0208,shot,regular,right-foot,,h,sofascore,16363666
-9810146,,112,12,2026-11-29,26,127,Gomez,,0.898,0.553,0.059,shot,corner,right-foot,,h,sofascore,16363666
-9810212,,112,12,2026-11-29,31,127,Gomez,,0.893,0.495,0.2302,shot,fast-break,right-foot,,h,sofascore,16363666
-9810908,,112,12,2026-11-29,47,127,Gomez,,0.785,0.703,0.0198,shot,assisted,right-foot,,h,sofascore,16363666
-9810996,,112,12,2026-11-29,53,127,Gomez,,0.899,0.736,0.0262,shot,fast-break,right-foot,,h,sofascore,16363666
-9875344,,122,13,2026-12-02,1,127,Gomez,,0.754,0.709,0.0339,shot,assisted,right-foot,,a,sofascore,16363678
-9876254,,122,13,2026-12-02,46,127,Gomez,,0.87,0.742,0.0222,shot,assisted,right-foot,,a,sofascore,16363678
-9876776,,122,13,2026-12-02,65,127,Gomez,,0.899,0.629,0.0192,shot,assisted,head,,a,sofascore,16363678
-9913138,,139,14,2026-12-05,31,127,Gomez,,0.926,0.43,0.1736,shot,regular,left-foot,,a,sofascore,16363707
-9913807,,139,14,2026-12-05,56,127,Gomez,,0.88,0.333,0.0296,shot,assisted,right-foot,,a,sofascore,16363707
+9337419,,88,9,2026-10-31,17,127,Gomez,,0.39,0.307,0.0099,shot,fast-break,right-foot,,a,sofascore,16363908
+9337888,,88,9,2026-10-31,34,127,Gomez,,0.955,0.301,0.0548,shot,assisted,right-foot,,a,sofascore,16363908
+9483771,,92,10,2026-11-08,15,127,Gomez,,0.752,0.456,0.0267,shot,regular,left-foot,,h,sofascore,16363912
+9484025,,92,10,2026-11-08,30,127,Gomez,,0.954,0.387,0.0383,shot,assisted,head,,h,sofascore,16363912
+9484152,,92,10,2026-11-08,37,127,Gomez,,0.85,0.456,0.064,shot,assisted,right-foot,,h,sofascore,16363912
+9701018,,106,11,2026-11-22,15,127,Gomez,,0.936,0.501,0.4515,shot,assisted,right-foot,,a,sofascore,16363659
+9701120,,106,11,2026-11-22,24,127,Gomez,,0.816,0.272,0.0228,shot,assisted,right-foot,,a,sofascore,16363659
+9701481,,106,11,2026-11-22,45,127,Gomez,,0.95,0.44,0.207,shot,assisted,right-foot,,a,sofascore,16363659
+9701737,,106,11,2026-11-22,52,127,Gomez,,0.952,0.345,0.1119,shot,assisted,right-foot,,a,sofascore,16363659
+9809668,,112,12,2026-11-29,2,127,Gomez,,0.794,0.309,0.0208,shot,regular,right-foot,,h,sofascore,16363666
+9810146,,112,12,2026-11-29,26,127,Gomez,,0.898,0.447,0.059,shot,corner,right-foot,,h,sofascore,16363666
+9810212,,112,12,2026-11-29,31,127,Gomez,,0.893,0.505,0.2302,shot,fast-break,right-foot,,h,sofascore,16363666
+9810908,,112,12,2026-11-29,47,127,Gomez,,0.785,0.297,0.0198,shot,assisted,right-foot,,h,sofascore,16363666
+9810996,,112,12,2026-11-29,53,127,Gomez,,0.899,0.264,0.0262,shot,fast-break,right-foot,,h,sofascore,16363666
+9875344,,122,13,2026-12-02,1,127,Gomez,,0.754,0.291,0.0339,shot,assisted,right-foot,,a,sofascore,16363678
+9876254,,122,13,2026-12-02,46,127,Gomez,,0.87,0.258,0.0222,shot,assisted,right-foot,,a,sofascore,16363678
+9876776,,122,13,2026-12-02,65,127,Gomez,,0.899,0.371,0.0192,shot,assisted,head,,a,sofascore,16363678
+9913138,,139,14,2026-12-05,31,127,Gomez,,0.926,0.57,0.1736,shot,regular,left-foot,,a,sofascore,16363707
+9913807,,139,14,2026-12-05,56,127,Gomez,,0.88,0.667,0.0296,shot,assisted,right-foot,,a,sofascore,16363707

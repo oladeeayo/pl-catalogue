@@ -17,11 +17,11 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697318,31231,52,6,2026-10-10 14:00:00,46,94,Schade,Thiago,0.887,0.688,0.0544,MissedShots,OpenPlay,LeftFoot,BallTouch,a,understat,31231
 697321,31231,52,6,2026-10-10 14:00:00,48,94,Schade,Thiago,0.858,0.592,0.1111,SavedShot,OpenPlay,RightFoot,HeadPass,a,understat,31231
 701179,31258,76,8,2026-10-25 14:00:00,43,94,Schade,Dango Ouattara,0.902,0.572,0.1011,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31258
-9485386,,92,10,2026-11-08,84,94,Schade,,0.903,0.577,0.3243,shot,fast-break,right-foot,,a,sofascore,16363912
-9724437,,103,11,2026-11-23,75,94,Schade,,0.87,0.67,0.035,shot,assisted,right-foot,,h,sofascore,16363656
-9724444,,103,11,2026-11-23,78,94,Schade,,0.853,0.479,0.0688,shot,assisted,right-foot,,h,sofascore,16363656
-9793916,,118,12,2026-11-28,73,94,Schade,,0.903,0.352,0.4135,shot,assisted,right-foot,,a,sofascore,16363672
-9794363,,118,12,2026-11-28,90,94,Schade,,0.91,0.632,0.4351,shot,assisted,right-foot,,a,sofascore,16363672
-9875891,,123,13,2026-12-02,42,94,Schade,,0.895,0.462,0.1611,shot,assisted,left-foot,,h,sofascore,16363679
-9876567,,123,13,2026-12-02,51,94,Schade,,0.942,0.683,0.1456,shot,assisted,right-foot,,h,sofascore,16363679
-9876936,,123,13,2026-12-02,73,94,Schade,,0.878,0.448,0.0276,shot,assisted,head,,h,sofascore,16363679
+9485386,,92,10,2026-11-08,84,94,Schade,,0.903,0.423,0.3243,shot,fast-break,right-foot,,a,sofascore,16363912
+9724437,,103,11,2026-11-23,75,94,Schade,,0.87,0.33,0.035,shot,assisted,right-foot,,h,sofascore,16363656
+9724444,,103,11,2026-11-23,78,94,Schade,,0.853,0.521,0.0688,shot,assisted,right-foot,,h,sofascore,16363656
+9793916,,118,12,2026-11-28,73,94,Schade,,0.903,0.648,0.4135,shot,assisted,right-foot,,a,sofascore,16363672
+9794363,,118,12,2026-11-28,90,94,Schade,,0.91,0.368,0.4351,shot,assisted,right-foot,,a,sofascore,16363672
+9875891,,123,13,2026-12-02,42,94,Schade,,0.895,0.538,0.1611,shot,assisted,left-foot,,h,sofascore,16363679
+9876567,,123,13,2026-12-02,51,94,Schade,,0.942,0.317,0.1456,shot,assisted,right-foot,,h,sofascore,16363679
+9876936,,123,13,2026-12-02,73,94,Schade,,0.878,0.552,0.0276,shot,assisted,head,,h,sofascore,16363679

@@ -3,8 +3,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 690081,31190,11,2,2026-08-28 19:00:00,21,387,O'Reilly,,0.684,0.514,0.0096,MissedShots,OpenPlay,LeftFoot,TakeOn,a,understat,31190
 696492,31222,45,5,2026-09-20 13:00:00,85,387,O'Reilly,Jéremy Doku,0.912,0.52,0.55,SavedShot,OpenPlay,LeftFoot,Throughball,h,understat,31222
 699039,31243,67,7,2026-10-17 14:00:00,55,387,O'Reilly,Phil Foden,0.958,0.558,0.3953,MissedShots,FromCorner,Head,Cross,h,understat,31243
-9339226,,88,9,2026-10-31,70,387,O'Reilly,,0.906,0.444,0.063,shot,corner,head,,h,sofascore,16363908
-9339732,,88,9,2026-10-31,89,387,O'Reilly,,0.905,0.479,0.1156,shot,regular,head,,h,sofascore,16363908
-9470012,,99,10,2026-11-07,49,387,O'Reilly,,0.953,0.562,0.2335,shot,assisted,head,,a,sofascore,16363919
-9684069,,108,11,2026-11-21,8,387,O'Reilly,,0.908,0.321,0.0563,shot,assisted,left-foot,,h,sofascore,16363661
-9915012,,133,14,2026-12-05,23,387,O'Reilly,,0.768,0.35,0.0365,shot,assisted,left-foot,,a,sofascore,16363700
+9339226,,88,9,2026-10-31,70,387,O'Reilly,,0.906,0.556,0.063,shot,corner,head,,h,sofascore,16363908
+9339732,,88,9,2026-10-31,89,387,O'Reilly,,0.905,0.521,0.1156,shot,regular,head,,h,sofascore,16363908
+9470012,,99,10,2026-11-07,49,387,O'Reilly,,0.953,0.438,0.2335,shot,assisted,head,,a,sofascore,16363919
+9684069,,108,11,2026-11-21,8,387,O'Reilly,,0.908,0.679,0.0563,shot,assisted,left-foot,,h,sofascore,16363661
+9915012,,133,14,2026-12-05,23,387,O'Reilly,,0.768,0.65,0.0365,shot,assisted,left-foot,,a,sofascore,16363700

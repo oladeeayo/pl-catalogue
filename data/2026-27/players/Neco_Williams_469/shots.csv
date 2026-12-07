@@ -11,7 +11,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699899,31248,69,7,2026-10-18 15:30:00,44,469,N.Williams,,0.769,0.519,0.0821,BlockedShot,DirectFreekick,RightFoot,Standard,h,understat,31248
 700333,31250,77,8,2026-10-23 19:00:00,12,469,N.Williams,Daniel Muñoz,0.931,0.526,0.4403,Goal,OpenPlay,RightFoot,Cross,a,understat,31250
 700341,31250,77,8,2026-10-23 19:00:00,59,469,N.Williams,,0.844,0.657,0.0319,BlockedShot,FromCorner,RightFoot,None,a,understat,31250
-9686255,,102,11,2026-11-21,2,469,N.Williams,,0.901,0.348,0.0226,shot,assisted,head,,a,sofascore,16363655
-9687294,,102,11,2026-11-21,43,469,N.Williams,,0.858,0.348,0.0391,shot,set-piece,right-foot,,a,sofascore,16363655
-9874903,,126,13,2026-12-02,14,469,N.Williams,,0.838,0.702,0.0244,shot,corner,right-foot,,a,sofascore,16363685
-9913834,,139,14,2026-12-05,60,469,N.Williams,,0.736,0.337,0.0208,shot,assisted,right-foot,,h,sofascore,16363707
+9686255,,102,11,2026-11-21,2,469,N.Williams,,0.901,0.652,0.0226,shot,assisted,head,,a,sofascore,16363655
+9687294,,102,11,2026-11-21,43,469,N.Williams,,0.858,0.652,0.0391,shot,set-piece,right-foot,,a,sofascore,16363655
+9874903,,126,13,2026-12-02,14,469,N.Williams,,0.838,0.298,0.0244,shot,corner,right-foot,,a,sofascore,16363685
+9913834,,139,14,2026-12-05,60,469,N.Williams,,0.736,0.663,0.0208,shot,assisted,right-foot,,h,sofascore,16363707

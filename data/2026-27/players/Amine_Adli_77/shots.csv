@@ -1,6 +1,6 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 699582,31246,61,7,2026-10-18 13:00:00,81,77,Adli,Rayan,0.925,0.423,0.1399,MissedShots,OpenPlay,RightFoot,Cross,h,understat,31246
-9339879,,82,9,2026-10-31,90,77,Adli,,0.905,0.538,0.427,shot,assisted,right-foot,,h,sofascore,16363902
-9875728,,122,13,2026-12-02,26,77,Adli,,0.879,0.538,0.0976,shot,assisted,left-foot,,h,sofascore,16363678
-9875763,,122,13,2026-12-02,32,77,Adli,,0.755,0.522,0.0751,shot,free-kick,left-foot,,h,sofascore,16363678
-9912024,,132,14,2026-12-05,90,77,Adli,,0.889,0.579,0.0823,shot,regular,right-foot,,h,sofascore,16363698
+9339879,,82,9,2026-10-31,90,77,Adli,,0.905,0.462,0.427,shot,assisted,right-foot,,h,sofascore,16363902
+9875728,,122,13,2026-12-02,26,77,Adli,,0.879,0.462,0.0976,shot,assisted,left-foot,,h,sofascore,16363678
+9875763,,122,13,2026-12-02,32,77,Adli,,0.755,0.478,0.0751,shot,free-kick,left-foot,,h,sofascore,16363678
+9912024,,132,14,2026-12-05,90,77,Adli,,0.889,0.421,0.0823,shot,regular,right-foot,,h,sofascore,16363698

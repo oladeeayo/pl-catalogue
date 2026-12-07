@@ -3,6 +3,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 694183,31215,37,4,2026-09-12 16:30:00,84,522,Gray,Sávio,0.928,0.432,0.0534,MissedShots,OpenPlay,Head,Aerial,h,understat,31215
 695665,31221,48,5,2026-09-19 11:30:00,20,522,Gray,Sávio,0.955,0.337,0.2615,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31221
 700135,31249,70,7,2026-10-19 19:00:00,15,522,Gray,James Maddison,0.848,0.411,0.1158,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31249
-9341094,,90,9,2026-10-31,25,522,Gray,,0.957,0.409,0.1319,shot,corner,head,,h,sofascore,16363910
-9465279,,97,10,2026-11-07,90,522,Gray,,0.898,0.509,0.071,shot,assisted,head,,a,sofascore,16363917
-9894363,,130,13,2026-12-03,82,522,Gray,,0.902,0.687,0.0486,shot,assisted,left-foot,,h,sofascore,16363693
+9341094,,90,9,2026-10-31,25,522,Gray,,0.957,0.591,0.1319,shot,corner,head,,h,sofascore,16363910
+9465279,,97,10,2026-11-07,90,522,Gray,,0.898,0.491,0.071,shot,assisted,head,,a,sofascore,16363917
+9894363,,130,13,2026-12-03,82,522,Gray,,0.902,0.313,0.0486,shot,assisted,left-foot,,h,sofascore,16363693

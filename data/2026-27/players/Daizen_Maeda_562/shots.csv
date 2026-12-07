@@ -3,6 +3,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 691317,31198,18,2,2026-08-30 15:30:00,22,562,Maeda,Leif Davis,0.866,0.693,0.1087,SavedShot,OpenPlay,LeftFoot,Throughball,a,understat,31198
 691984,31200,21,3,2026-09-04 19:00:00,34,562,Maeda,Leif Davis,0.959,0.686,0.0599,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31200
 699027,31243,67,7,2026-10-17 14:00:00,20,562,Maeda,Guemissongui Ouattara,0.892,0.389,0.1709,Goal,OpenPlay,LeftFoot,Pass,a,understat,31243
-9339303,,86,9,2026-10-31,74,562,Maeda,,0.854,0.718,0.0363,shot,assisted,right-foot,,a,sofascore,16363906
-9339766,,86,9,2026-10-31,90,562,Maeda,,0.923,0.581,0.0582,shot,assisted,head,,a,sofascore,16363906
-9911813,,136,14,2026-12-05,88,562,Maeda,,0.821,0.673,0.0381,shot,set-piece,right-foot,,a,sofascore,16363703
+9339303,,86,9,2026-10-31,74,562,Maeda,,0.854,0.282,0.0363,shot,assisted,right-foot,,a,sofascore,16363906
+9339766,,86,9,2026-10-31,90,562,Maeda,,0.923,0.419,0.0582,shot,assisted,head,,a,sofascore,16363906
+9911813,,136,14,2026-12-05,88,562,Maeda,,0.821,0.327,0.0381,shot,set-piece,right-foot,,a,sofascore,16363703

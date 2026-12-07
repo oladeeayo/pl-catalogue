@@ -12,13 +12,13 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699049,31243,67,7,2026-10-17 14:00:00,95,237,Ndiaye,Erling Haaland,0.846,0.454,0.0892,MissedShots,OpenPlay,LeftFoot,BallTouch,h,understat,31243
 700393,31251,72,8,2026-10-24 11:30:00,12,237,Ndiaye,Mathis Cherki,0.831,0.329,0.0365,SavedShot,FromCorner,LeftFoot,TakeOn,a,understat,31251
 700397,31251,72,8,2026-10-24 11:30:00,27,237,Ndiaye,Mathis Cherki,0.865,0.333,0.0527,ShotOnPost,OpenPlay,LeftFoot,Pass,a,understat,31251
-9337497,,88,9,2026-10-31,22,237,Ndiaye,,0.932,0.485,0.1315,shot,corner,head,,h,sofascore,16363908
-9337563,,88,9,2026-10-31,25,237,Ndiaye,,0.903,0.684,0.0487,shot,assisted,right-foot,,h,sofascore,16363908
-9338839,,88,9,2026-10-31,52,237,Ndiaye,,0.896,0.704,0.0458,shot,fast-break,right-foot,,h,sofascore,16363908
-9339334,,88,9,2026-10-31,76,237,Ndiaye,,0.968,0.613,0.1904,shot,assisted,right-foot,,h,sofascore,16363908
-9813754,,111,12,2026-11-29,54,237,Ndiaye,,0.843,0.686,0.0918,shot,fast-break,right-foot,,a,sofascore,16363664
-9875305,,128,13,2026-12-02,40,237,Ndiaye,,0.862,0.318,0.0387,shot,regular,left-foot,,h,sofascore,16363689
-9875339,,128,13,2026-12-02,45,237,Ndiaye,,0.91,0.652,0.0334,shot,set-piece,left-foot,,h,sofascore,16363689
-9875762,,128,13,2026-12-02,59,237,Ndiaye,,0.878,0.72,0.0202,shot,assisted,left-foot,,h,sofascore,16363689
-9914936,,133,14,2026-12-05,14,237,Ndiaye,,0.858,0.582,0.0955,shot,assisted,left-foot,,a,sofascore,16363700
-9915626,,133,14,2026-12-05,49,237,Ndiaye,,0.787,0.634,0.0657,shot,fast-break,left-foot,,a,sofascore,16363700
+9337497,,88,9,2026-10-31,22,237,Ndiaye,,0.932,0.515,0.1315,shot,corner,head,,h,sofascore,16363908
+9337563,,88,9,2026-10-31,25,237,Ndiaye,,0.903,0.316,0.0487,shot,assisted,right-foot,,h,sofascore,16363908
+9338839,,88,9,2026-10-31,52,237,Ndiaye,,0.896,0.296,0.0458,shot,fast-break,right-foot,,h,sofascore,16363908
+9339334,,88,9,2026-10-31,76,237,Ndiaye,,0.968,0.387,0.1904,shot,assisted,right-foot,,h,sofascore,16363908
+9813754,,111,12,2026-11-29,54,237,Ndiaye,,0.843,0.314,0.0918,shot,fast-break,right-foot,,a,sofascore,16363664
+9875305,,128,13,2026-12-02,40,237,Ndiaye,,0.862,0.682,0.0387,shot,regular,left-foot,,h,sofascore,16363689
+9875339,,128,13,2026-12-02,45,237,Ndiaye,,0.91,0.348,0.0334,shot,set-piece,left-foot,,h,sofascore,16363689
+9875762,,128,13,2026-12-02,59,237,Ndiaye,,0.878,0.28,0.0202,shot,assisted,left-foot,,h,sofascore,16363689
+9914936,,133,14,2026-12-05,14,237,Ndiaye,,0.858,0.418,0.0955,shot,assisted,left-foot,,a,sofascore,16363700
+9915626,,133,14,2026-12-05,49,237,Ndiaye,,0.787,0.366,0.0657,shot,fast-break,left-foot,,a,sofascore,16363700

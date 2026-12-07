@@ -5,6 +5,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 695909,31223,46,5,2026-09-19 14:00:00,6,449,Hall,Harvey Barnes,0.894,0.69,0.0959,Goal,OpenPlay,LeftFoot,Pass,h,understat,31223
 695913,31223,46,5,2026-09-19 14:00:00,32,449,Hall,Jacob Murphy,0.971,0.603,0.1247,MissedShots,OpenPlay,RightFoot,Cross,h,understat,31223
 698545,31239,54,6,2026-10-12 19:00:00,71,449,Hall,Nico González,0.764,0.661,0.021,SavedShot,FromCorner,LeftFoot,Pass,a,understat,31239
-9468163,,95,10,2026-11-07,88,449,Hall,,0.878,0.446,0.2433,shot,regular,right-foot,,a,sofascore,16363915
-9927899,,138,14,2026-12-06,57,449,Hall,,0.781,0.284,0.0172,shot,corner,left-foot,,h,sofascore,16363706
-9929032,,138,14,2026-12-06,90,449,Hall,,0.896,0.431,0.1324,shot,regular,right-foot,,h,sofascore,16363706
+9468163,,95,10,2026-11-07,88,449,Hall,,0.878,0.554,0.2433,shot,regular,right-foot,,a,sofascore,16363915
+9927899,,138,14,2026-12-06,57,449,Hall,,0.781,0.716,0.0172,shot,corner,left-foot,,h,sofascore,16363706
+9929032,,138,14,2026-12-06,90,449,Hall,,0.896,0.569,0.1324,shot,regular,right-foot,,h,sofascore,16363706

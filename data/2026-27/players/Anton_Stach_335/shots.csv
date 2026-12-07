@@ -10,6 +10,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697113,31230,51,6,2026-10-10 11:30:00,44,335,Stach,Ethan Ampadu,0.911,0.633,0.0205,MissedShots,OpenPlay,Head,Pass,a,understat,31230
 699524,31247,66,7,2026-10-18 13:00:00,71,335,Stach,,0.849,0.562,0.0667,MissedShots,OpenPlay,LeftFoot,None,h,understat,31247
 699530,31247,66,7,2026-10-18 13:00:00,90,335,Stach,,0.895,0.405,0.0836,BlockedShot,OpenPlay,LeftFoot,None,h,understat,31247
-9339753,,82,9,2026-10-31,88,335,Stach,,0.735,0.393,0.0673,shot,free-kick,right-foot,,a,sofascore,16363902
-9339799,,82,9,2026-10-31,90,335,Stach,,0.813,0.477,0.0626,shot,assisted,left-foot,,a,sofascore,16363902
-9875676,,128,13,2026-12-02,51,335,Stach,,0.815,0.352,0.038,shot,regular,left-foot,,a,sofascore,16363689
+9339753,,82,9,2026-10-31,88,335,Stach,,0.735,0.607,0.0673,shot,free-kick,right-foot,,a,sofascore,16363902
+9339799,,82,9,2026-10-31,90,335,Stach,,0.813,0.523,0.0626,shot,assisted,left-foot,,a,sofascore,16363902
+9875676,,128,13,2026-12-02,51,335,Stach,,0.815,0.648,0.038,shot,regular,left-foot,,a,sofascore,16363689

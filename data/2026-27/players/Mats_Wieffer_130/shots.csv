@@ -1,6 +1,6 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 689215,31186,7,1,2026-08-23 13:00:00,41,130,Wieffer,Maxim De Cuyper,0.833,0.393,0.0814,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31186
 691598,31196,16,2,2026-08-30 13:00:00,59,130,Wieffer,,0.856,0.342,0.0345,MissedShots,OpenPlay,RightFoot,None,a,understat,31196
-9484846,,92,10,2026-11-08,60,130,Wieffer,,0.797,0.53,0.0461,shot,assisted,right-foot,,h,sofascore,16363912
-9485142,,92,10,2026-11-08,75,130,Wieffer,,0.905,0.472,0.0403,shot,corner,head,,h,sofascore,16363912
-9810920,,112,12,2026-11-29,48,130,Wieffer,,0.759,0.611,0.0207,shot,assisted,right-foot,,h,sofascore,16363666
+9484846,,92,10,2026-11-08,60,130,Wieffer,,0.797,0.47,0.0461,shot,assisted,right-foot,,h,sofascore,16363912
+9485142,,92,10,2026-11-08,75,130,Wieffer,,0.905,0.528,0.0403,shot,corner,head,,h,sofascore,16363912
+9810920,,112,12,2026-11-29,48,130,Wieffer,,0.759,0.389,0.0207,shot,assisted,right-foot,,h,sofascore,16363666

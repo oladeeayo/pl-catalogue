@@ -13,20 +13,20 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699513,31247,66,7,2026-10-18 13:00:00,38,346,Calvert-Lewin,Jayden Bogle,0.875,0.458,0.0376,MissedShots,OpenPlay,Head,Chipped,h,understat,31247
 699515,31247,66,7,2026-10-18 13:00:00,49,346,Calvert-Lewin,James Justin,0.894,0.501,0.0413,MissedShots,OpenPlay,OtherBodyPart,Aerial,h,understat,31247
 699517,31247,66,7,2026-10-18 13:00:00,50,346,Calvert-Lewin,Tarik Muharemovic,0.939,0.522,0.5574,Goal,FromCorner,RightFoot,Rebound,h,understat,31247
-9337285,,82,9,2026-10-31,11,346,Calvert-Lewin,,0.951,0.498,0.2985,shot,assisted,right-foot,,a,sofascore,16363902
-9339798,,82,9,2026-10-31,83,346,Calvert-Lewin,,0.919,0.362,0.009,shot,corner,head,,a,sofascore,16363902
-9464524,,97,10,2026-11-07,50,346,Calvert-Lewin,,0.926,0.55,0.0655,shot,corner,head,,h,sofascore,16363917
-9464527,,97,10,2026-11-07,50,346,Calvert-Lewin,,0.949,0.538,0.2455,shot,corner,right-foot,,h,sofascore,16363917
-9464815,,97,10,2026-11-07,69,346,Calvert-Lewin,,0.809,0.483,0.0445,shot,regular,left-foot,,h,sofascore,16363917
-9686597,,104,11,2026-11-21,18,346,Calvert-Lewin,,0.892,0.501,0.0607,shot,assisted,head,,a,sofascore,16363657
-9686743,,104,11,2026-11-21,23,346,Calvert-Lewin,,0.896,0.487,0.0764,shot,assisted,head,,a,sofascore,16363657
-9687116,,104,11,2026-11-21,36,346,Calvert-Lewin,,0.906,0.503,0.0927,shot,regular,left-foot,,a,sofascore,16363657
-9687695,,104,11,2026-11-21,45,346,Calvert-Lewin,,0.929,0.507,0.3505,shot,throw-in-set-piece,head,,a,sofascore,16363657
+9337285,,82,9,2026-10-31,11,346,Calvert-Lewin,,0.951,0.502,0.2985,shot,assisted,right-foot,,a,sofascore,16363902
+9339798,,82,9,2026-10-31,83,346,Calvert-Lewin,,0.919,0.638,0.009,shot,corner,head,,a,sofascore,16363902
+9464524,,97,10,2026-11-07,50,346,Calvert-Lewin,,0.926,0.45,0.0655,shot,corner,head,,h,sofascore,16363917
+9464527,,97,10,2026-11-07,50,346,Calvert-Lewin,,0.949,0.462,0.2455,shot,corner,right-foot,,h,sofascore,16363917
+9464815,,97,10,2026-11-07,69,346,Calvert-Lewin,,0.809,0.517,0.0445,shot,regular,left-foot,,h,sofascore,16363917
+9686597,,104,11,2026-11-21,18,346,Calvert-Lewin,,0.892,0.499,0.0607,shot,assisted,head,,a,sofascore,16363657
+9686743,,104,11,2026-11-21,23,346,Calvert-Lewin,,0.896,0.513,0.0764,shot,assisted,head,,a,sofascore,16363657
+9687116,,104,11,2026-11-21,36,346,Calvert-Lewin,,0.906,0.497,0.0927,shot,regular,left-foot,,a,sofascore,16363657
+9687695,,104,11,2026-11-21,45,346,Calvert-Lewin,,0.929,0.493,0.3505,shot,throw-in-set-piece,head,,a,sofascore,16363657
 9687917,,104,11,2026-11-21,53,346,Calvert-Lewin,,0.885,0.5,0.7884,shot,penalty,right-foot,,a,sofascore,16363657
-9688083,,104,11,2026-11-21,61,346,Calvert-Lewin,,0.87,0.734,0.0338,shot,assisted,right-foot,,a,sofascore,16363657
-9792614,,117,12,2026-11-28,40,346,Calvert-Lewin,,0.927,0.486,0.3277,shot,set-piece,head,,h,sofascore,16363671
-9793279,,117,12,2026-11-28,52,346,Calvert-Lewin,,0.926,0.338,0.162,shot,assisted,right-foot,,h,sofascore,16363671
-9909856,,136,14,2026-12-05,4,346,Calvert-Lewin,,0.953,0.446,0.2057,shot,throw-in-set-piece,left-foot,,h,sofascore,16363703
-9911023,,136,14,2026-12-05,53,346,Calvert-Lewin,,0.912,0.351,0.2042,shot,assisted,left-foot,,h,sofascore,16363703
-9911573,,136,14,2026-12-05,76,346,Calvert-Lewin,,0.903,0.431,0.3836,shot,regular,right-foot,,h,sofascore,16363703
-9911850,,136,14,2026-12-05,90,346,Calvert-Lewin,,0.931,0.554,0.0928,shot,assisted,head,,h,sofascore,16363703
+9688083,,104,11,2026-11-21,61,346,Calvert-Lewin,,0.87,0.266,0.0338,shot,assisted,right-foot,,a,sofascore,16363657
+9792614,,117,12,2026-11-28,40,346,Calvert-Lewin,,0.927,0.514,0.3277,shot,set-piece,head,,h,sofascore,16363671
+9793279,,117,12,2026-11-28,52,346,Calvert-Lewin,,0.926,0.662,0.162,shot,assisted,right-foot,,h,sofascore,16363671
+9909856,,136,14,2026-12-05,4,346,Calvert-Lewin,,0.953,0.554,0.2057,shot,throw-in-set-piece,left-foot,,h,sofascore,16363703
+9911023,,136,14,2026-12-05,53,346,Calvert-Lewin,,0.912,0.649,0.2042,shot,assisted,left-foot,,h,sofascore,16363703
+9911573,,136,14,2026-12-05,76,346,Calvert-Lewin,,0.903,0.569,0.3836,shot,regular,right-foot,,h,sofascore,16363703
+9911850,,136,14,2026-12-05,90,346,Calvert-Lewin,,0.931,0.446,0.0928,shot,assisted,head,,h,sofascore,16363703

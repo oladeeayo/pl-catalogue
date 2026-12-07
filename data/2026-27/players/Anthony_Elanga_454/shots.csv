@@ -3,10 +3,10 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 689389,31188,9,1,2026-08-23 15:30:00,67,454,Elanga,Lewis Miley,0.772,0.276,0.0243,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31188
 690568,31194,15,2,2026-08-29 16:30:00,0,454,Elanga,Amar Dedic,0.948,0.325,0.0636,MissedShots,OpenPlay,RightFoot,HeadPass,a,understat,31194
 690586,31194,15,2,2026-08-29 16:30:00,61,454,Elanga,Amar Dedic,0.873,0.431,0.0776,Goal,OpenPlay,LeftFoot,HeadPass,a,understat,31194
-9389534,,89,9,2026-11-02,58,454,Elanga,,0.724,0.633,0.016,shot,assisted,left-foot,,h,sofascore,16363909
-9389607,,89,9,2026-11-02,66,454,Elanga,,0.99,0.551,0.3375,shot,regular,left-foot,,h,sofascore,16363909
-9809952,,112,12,2026-11-29,17,454,Elanga,,0.905,0.664,0.0799,shot,assisted,right-foot,,a,sofascore,16363666
-9811721,,112,12,2026-11-29,90,454,Elanga,,0.756,0.325,0.0431,shot,free-kick,right-foot,,a,sofascore,16363666
-9876562,,129,13,2026-12-02,50,454,Elanga,,0.899,0.448,0.0722,shot,corner,right-foot,,h,sofascore,16363691
-9927435,,138,14,2026-12-06,45,454,Elanga,,0.926,0.657,0.0318,shot,set-piece,right-foot,,h,sofascore,16363706
-9928279,,138,14,2026-12-06,70,454,Elanga,,0.945,0.581,0.217,shot,assisted,right-foot,,h,sofascore,16363706
+9389534,,89,9,2026-11-02,58,454,Elanga,,0.724,0.367,0.016,shot,assisted,left-foot,,h,sofascore,16363909
+9389607,,89,9,2026-11-02,66,454,Elanga,,0.99,0.449,0.3375,shot,regular,left-foot,,h,sofascore,16363909
+9809952,,112,12,2026-11-29,17,454,Elanga,,0.905,0.336,0.0799,shot,assisted,right-foot,,a,sofascore,16363666
+9811721,,112,12,2026-11-29,90,454,Elanga,,0.756,0.675,0.0431,shot,free-kick,right-foot,,a,sofascore,16363666
+9876562,,129,13,2026-12-02,50,454,Elanga,,0.899,0.552,0.0722,shot,corner,right-foot,,h,sofascore,16363691
+9927435,,138,14,2026-12-06,45,454,Elanga,,0.926,0.343,0.0318,shot,set-piece,right-foot,,h,sofascore,16363706
+9928279,,138,14,2026-12-06,70,454,Elanga,,0.945,0.419,0.217,shot,assisted,right-foot,,h,sofascore,16363706
