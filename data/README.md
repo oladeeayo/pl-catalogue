@@ -11,7 +11,7 @@ data/2026-27/
 │       ├── profile.csv         # identity + live snapshot + season + market (1 row)
 │       ├── gw.csv              # their per-GW performance rows (fixture context + result)
 │       ├── season_stats.csv    # FBref + Understat + Opta season metrics (long format)
-│       ├── shots.csv           # Understat shot events they took (x, y, xG, body part…)
+│       ├── shots.csv           # their shot events (x, y, xG, body part; see source)
 │       ├── history.csv         # prior-season FPL career history
 │       ├── market.csv          # Transfermarkt value/contract snapshots (time series)
 │       └── transfers.csv       # their transfer history (fees, loans, 5 seasons)
@@ -21,7 +21,7 @@ data/2026-27/
 │   ├── merged_gw.csv           # all GWs stacked
 │   └── xP1.csv                 # expected points: player × GW, xp vs actual vs err
 ├── players.csv                 # merged master: 667 rows, every source flattened
-├── shots.csv                   # all 1,398 shot events
+├── shots.csv                   # all 3,873 shot events (understat + sofascore)
 ├── market.csv                  # market-value snapshots by fetch_date (grows daily)
 ├── transfers.csv               # all 1,897 transfer rows (5 seasons)
 ├── gw_calendar.csv             # GW metadata: deadlines, averages, most-*
@@ -46,23 +46,26 @@ data/2026-27/
 - **`fee_type` / `fee_eur`** (transfers.csv) — permanent / loan / loan_fee / free /
   end_loan / unknown; euros (blank = undisclosed). `player_id` is filled only when
   the Transfermarkt person could be matched to an FPL player (839 of 1,897 rows).
-- **`x`, `y`, `xg`** (shots) — Understat normalized coordinates (0–1, attacker shoots
-  toward x=1) and expected-goal value.
+- **`x`, `y`, `xg`** (shots) — Understat rows are normalized 0–1 (attacker shoots
+  toward x=1); SofaScore rows are on a 0–100 grid in the same direction. `source`
+  says which provider a row came from (`understat` / `sofascore`) and
+  `provider_match_id` is that provider's match id. Each fixture appears from one
+  source only, Understat taking precedence.
 - Empty files are normal — header-only means "no rows yet" (didn't play / no history).
 
-## Coverage snapshot (exported 2026-10-05, GW1–5)
+## Coverage snapshot (exported 2026-12-07, GW1–14)
 
 | | |
 |---|---|
-| players / clubs / fixtures | 667 / 20 / 380 |
-| player-fixture rows | 3,216 |
-| shot events | 1,398 (99.4% player-resolved) |
-| season metric rows | 36,916 (476 players: 28,288 Opta, 6,545 FBref, 2,083 Understat) |
+| players / clubs / fixtures | 679 / 20 / 380 |
+| player-fixture rows | 9,267 |
+| shot events | 3,873 over 130 fixtures (80 understat, 50 sofascore; 99.4% player-resolved) |
+| season metric rows | 39,371 |
 | Opta team rows (club_stats.csv) | 2,440 metrics over 20 clubs |
-| market snapshots | 530 players, €13.1bn |
-| transfer rows | 1,897 (522 players with per-player files) |
-| expected-points rows | 25,346 (backtest MAE 1.19) |
-| prior-season history rows | 2,109 |
+| market snapshots | 532 players, €14.1bn |
+| transfer rows | 1,903 |
+| expected-points rows | 25,802 (backtest MAE 1.17) |
+| prior-season history rows | 2,116 |
 
 ## Coming categories
 
