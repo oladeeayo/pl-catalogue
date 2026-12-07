@@ -8,11 +8,11 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700151,31249,70,7,2026-10-19 19:00:00,79,512,Kudus,Archie Gray,0.849,0.276,0.0405,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31249
 700827,31255,73,8,2026-10-24 16:30:00,19,512,Kudus,Mathys Tel,0.929,0.286,0.0334,MissedShots,FromCorner,LeftFoot,Cross,a,understat,31255
 700829,31255,73,8,2026-10-24 16:30:00,30,512,Kudus,Mathys Tel,0.953,0.717,0.0492,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31255
-9341069,,90,9,2026-10-31,23,512,Kudus,,2.9,61.5,0.2039,shot,assisted,right-foot,,h,sofascore,16363910
-9341355,,90,9,2026-10-31,33,512,Kudus,,9.1,61.2,0.0055,shot,corner,other,,h,sofascore,16363910
-9342996,,90,9,2026-10-31,90,512,Kudus,,3.6,57.3,0.5505,shot,assisted,left-foot,,h,sofascore,16363910
-9463843,,97,10,2026-11-07,27,512,Kudus,,26.2,56.4,0.0362,shot,assisted,left-foot,,a,sofascore,16363917
-9686350,,110,11,2026-11-21,7,512,Kudus,,18.9,69.1,0.0318,shot,assisted,left-foot,,h,sofascore,16363663
-9686878,,110,11,2026-11-21,29,512,Kudus,,21.3,30.7,0.0497,shot,free-kick,left-foot,,h,sofascore,16363663
-9810412,,120,12,2026-11-29,39,512,Kudus,,11.3,74.0,0.0229,shot,assisted,left-foot,,a,sofascore,16363675
-9931691,,140,14,2026-12-06,37,512,Kudus,,8.8,51.7,0.158,shot,assisted,left-foot,,h,sofascore,16363708
+9341069,,90,9,2026-10-31,23,512,Kudus,,0.971,0.615,0.2039,shot,assisted,right-foot,,h,sofascore,16363910
+9341355,,90,9,2026-10-31,33,512,Kudus,,0.909,0.612,0.0055,shot,corner,other,,h,sofascore,16363910
+9342996,,90,9,2026-10-31,90,512,Kudus,,0.964,0.573,0.5505,shot,assisted,left-foot,,h,sofascore,16363910
+9463843,,97,10,2026-11-07,27,512,Kudus,,0.738,0.564,0.0362,shot,assisted,left-foot,,a,sofascore,16363917
+9686350,,110,11,2026-11-21,7,512,Kudus,,0.811,0.691,0.0318,shot,assisted,left-foot,,h,sofascore,16363663
+9686878,,110,11,2026-11-21,29,512,Kudus,,0.787,0.307,0.0497,shot,free-kick,left-foot,,h,sofascore,16363663
+9810412,,120,12,2026-11-29,39,512,Kudus,,0.887,0.74,0.0229,shot,assisted,left-foot,,a,sofascore,16363675
+9931691,,140,14,2026-12-06,37,512,Kudus,,0.912,0.517,0.158,shot,assisted,left-foot,,h,sofascore,16363708

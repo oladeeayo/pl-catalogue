@@ -6,9 +6,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 693968,31211,31,4,2026-09-12 14:00:00,7,36,Maatsen,Boubacar Kamara,0.862,0.688,0.0485,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31211
 700389,31251,72,8,2026-10-24 11:30:00,3,36,Maatsen,John McGinn,0.874,0.656,0.0215,MissedShots,FromCorner,LeftFoot,Chipped,h,understat,31251
 700401,31251,72,8,2026-10-24 11:30:00,46,36,Maatsen,John McGinn,0.883,0.679,0.0996,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31251
-9345171,,81,9,2026-10-31,62,36,Maatsen,,18.2,45.4,0.0392,shot,corner,left-foot,,h,sofascore,16363901
-9345356,,81,9,2026-10-31,78,36,Maatsen,,18.9,32.7,0.0134,shot,set-piece,left-foot,,h,sofascore,16363901
-9687719,,101,11,2026-11-21,49,36,Maatsen,,21.6,35.8,0.0329,shot,assisted,left-foot,,h,sofascore,16363654
-9687759,,101,11,2026-11-21,51,36,Maatsen,,10.4,28.0,0.0248,shot,set-piece,left-foot,,h,sofascore,16363654
-9796683,,116,12,2026-11-28,76,36,Maatsen,,6.0,31.9,0.0431,shot,assisted,left-foot,,a,sofascore,16363670
-9910779,,131,14,2026-12-05,45,36,Maatsen,,19.3,53.8,0.0357,shot,corner,left-foot,,h,sofascore,16363695
+9345171,,81,9,2026-10-31,62,36,Maatsen,,0.818,0.454,0.0392,shot,corner,left-foot,,h,sofascore,16363901
+9345356,,81,9,2026-10-31,78,36,Maatsen,,0.811,0.327,0.0134,shot,set-piece,left-foot,,h,sofascore,16363901
+9687719,,101,11,2026-11-21,49,36,Maatsen,,0.784,0.358,0.0329,shot,assisted,left-foot,,h,sofascore,16363654
+9687759,,101,11,2026-11-21,51,36,Maatsen,,0.896,0.28,0.0248,shot,set-piece,left-foot,,h,sofascore,16363654
+9796683,,116,12,2026-11-28,76,36,Maatsen,,0.94,0.319,0.0431,shot,assisted,left-foot,,a,sofascore,16363670
+9910779,,131,14,2026-12-05,45,36,Maatsen,,0.807,0.538,0.0357,shot,corner,left-foot,,h,sofascore,16363695

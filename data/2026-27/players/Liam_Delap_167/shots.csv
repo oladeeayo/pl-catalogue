@@ -20,12 +20,12 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700331,31250,77,8,2026-10-23 19:00:00,7,167,Delap,Morgan Gibbs-White,0.883,0.355,0.0816,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31250
 700347,31250,77,8,2026-10-23 19:00:00,72,167,Delap,,0.945,0.497,0.4744,MissedShots,OpenPlay,Head,None,a,understat,31250
 700348,31250,77,8,2026-10-23 19:00:00,73,167,Delap,Morgan Gibbs-White,0.786,0.428,0.0755,MissedShots,OpenPlay,RightFoot,BallRecovery,a,understat,31250
-9337229,,83,9,2026-10-31,10,167,Delap,,10.4,47.9,0.0865,shot,regular,left-foot,,a,sofascore,16363903
-9337476,,83,9,2026-10-31,21,167,Delap,,5.3,66.8,0.0628,shot,assisted,right-foot,,a,sofascore,16363903
-9337839,,83,9,2026-10-31,33,167,Delap,,25.1,51.9,0.0267,shot,assisted,right-foot,,a,sofascore,16363903
-9469197,,99,10,2026-11-07,18,167,Delap,,11.9,63.0,0.0963,shot,fast-break,right-foot,,h,sofascore,16363919
-9470226,,99,10,2026-11-07,61,167,Delap,,18.5,40.4,0.0574,shot,fast-break,right-foot,,h,sofascore,16363919
-9470571,,99,10,2026-11-07,73,167,Delap,,11.9,32.4,0.0851,shot,fast-break,left-foot,,h,sofascore,16363919
-9688552,,102,11,2026-11-21,81,167,Delap,,9.0,57.3,0.0491,shot,corner,right-foot,,a,sofascore,16363655
-9783647,,119,12,2026-11-27,2,167,Delap,,19.3,45.7,0.11,shot,regular,left-foot,,h,sofascore,16363673
-9875056,,126,13,2026-12-02,21,167,Delap,,8.9,52.5,0.0736,shot,assisted,head,,a,sofascore,16363685
+9337229,,83,9,2026-10-31,10,167,Delap,,0.896,0.479,0.0865,shot,regular,left-foot,,a,sofascore,16363903
+9337476,,83,9,2026-10-31,21,167,Delap,,0.947,0.668,0.0628,shot,assisted,right-foot,,a,sofascore,16363903
+9337839,,83,9,2026-10-31,33,167,Delap,,0.749,0.519,0.0267,shot,assisted,right-foot,,a,sofascore,16363903
+9469197,,99,10,2026-11-07,18,167,Delap,,0.881,0.63,0.0963,shot,fast-break,right-foot,,h,sofascore,16363919
+9470226,,99,10,2026-11-07,61,167,Delap,,0.815,0.404,0.0574,shot,fast-break,right-foot,,h,sofascore,16363919
+9470571,,99,10,2026-11-07,73,167,Delap,,0.881,0.324,0.0851,shot,fast-break,left-foot,,h,sofascore,16363919
+9688552,,102,11,2026-11-21,81,167,Delap,,0.91,0.573,0.0491,shot,corner,right-foot,,a,sofascore,16363655
+9783647,,119,12,2026-11-27,2,167,Delap,,0.807,0.457,0.11,shot,regular,left-foot,,h,sofascore,16363673
+9875056,,126,13,2026-12-02,21,167,Delap,,0.911,0.525,0.0736,shot,assisted,head,,a,sofascore,16363685

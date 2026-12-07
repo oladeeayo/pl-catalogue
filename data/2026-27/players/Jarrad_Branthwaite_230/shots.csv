@@ -4,8 +4,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 692876,31208,30,3,2026-09-06 13:00:00,81,230,Branthwaite,Hayden Hackney,0.908,0.562,0.0338,SavedShot,SetPiece,Head,Aerial,h,understat,31208
 697963,31237,56,6,2026-10-11 13:00:00,26,230,Branthwaite,,0.977,0.612,0.3095,MissedShots,FromCorner,LeftFoot,Rebound,a,understat,31237
 698810,31240,64,7,2026-10-17 11:30:00,87,230,Branthwaite,,0.901,0.596,0.042,MissedShots,OpenPlay,RightFoot,Aerial,h,understat,31240
-9389414,,89,9,2026-11-02,55,230,Branthwaite,,5.4,40.9,0.0659,shot,set-piece,head,,a,sofascore,16363909
-9808465,,114,12,2026-11-29,52,230,Branthwaite,,4.5,40.2,0.0425,shot,corner,head,,h,sofascore,16363668
-9875481,,121,13,2026-12-02,7,230,Branthwaite,,4.6,46.4,0.1532,shot,corner,head,,a,sofascore,16363676
-9875996,,121,13,2026-12-02,45,230,Branthwaite,,4.6,49.7,0.427,shot,set-piece,head,,a,sofascore,16363676
-9926798,,135,14,2026-12-06,19,230,Branthwaite,,4.6,49.3,0.2145,shot,corner,head,,h,sofascore,16363702
+9389414,,89,9,2026-11-02,55,230,Branthwaite,,0.946,0.409,0.0659,shot,set-piece,head,,a,sofascore,16363909
+9808465,,114,12,2026-11-29,52,230,Branthwaite,,0.955,0.402,0.0425,shot,corner,head,,h,sofascore,16363668
+9875481,,121,13,2026-12-02,7,230,Branthwaite,,0.954,0.464,0.1532,shot,corner,head,,a,sofascore,16363676
+9875996,,121,13,2026-12-02,45,230,Branthwaite,,0.954,0.497,0.427,shot,set-piece,head,,a,sofascore,16363676
+9926798,,135,14,2026-12-06,19,230,Branthwaite,,0.954,0.493,0.2145,shot,corner,head,,h,sofascore,16363702

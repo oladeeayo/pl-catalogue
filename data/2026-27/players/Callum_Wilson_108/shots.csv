@@ -2,8 +2,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 688763,31185,2,1,2026-08-22 16:30:00,90,108,Wilson,Mikkel Damsgaard,0.963,0.342,0.0847,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31185
 691125,31197,17,2,2026-08-30 13:00:00,90,108,Wilson,,0.844,0.461,0.0666,BlockedShot,OpenPlay,RightFoot,None,a,understat,31197
 701195,31258,76,8,2026-10-25 14:00:00,89,108,Wilson,Mikkel Damsgaard,0.862,0.671,0.0464,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31258
-9339767,,83,9,2026-10-31,90,108,Wilson,,13.0,39.5,0.0237,shot,set-piece,head,,h,sofascore,16363903
-9723301,,103,11,2026-11-23,31,108,Wilson,,14.4,52.3,0.0579,shot,regular,left-foot,,h,sofascore,16363656
-9724432,,103,11,2026-11-23,73,108,Wilson,,13.2,51.5,0.1523,shot,assisted,left-foot,,h,sofascore,16363656
-9792109,,118,12,2026-11-28,19,108,Wilson,,15.6,50.8,0.1091,shot,assisted,right-foot,,a,sofascore,16363672
-9792408,,118,12,2026-11-28,32,108,Wilson,,7.7,46.2,0.3736,shot,assisted,left-foot,,a,sofascore,16363672
+9339767,,83,9,2026-10-31,90,108,Wilson,,0.87,0.395,0.0237,shot,set-piece,head,,h,sofascore,16363903
+9723301,,103,11,2026-11-23,31,108,Wilson,,0.856,0.523,0.0579,shot,regular,left-foot,,h,sofascore,16363656
+9724432,,103,11,2026-11-23,73,108,Wilson,,0.868,0.515,0.1523,shot,assisted,left-foot,,h,sofascore,16363656
+9792109,,118,12,2026-11-28,19,108,Wilson,,0.844,0.508,0.1091,shot,assisted,right-foot,,a,sofascore,16363672
+9792408,,118,12,2026-11-28,32,108,Wilson,,0.923,0.462,0.3736,shot,assisted,left-foot,,a,sofascore,16363672

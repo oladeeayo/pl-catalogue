@@ -1,3 +1,3 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 700847,31255,73,8,2026-10-24 16:30:00,91,521,Kulusevski,Pedro Porro,0.869,0.253,0.0409,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31255
-9343000,,90,9,2026-10-31,90,521,Kulusevski,,15.4,65.2,0.0282,shot,assisted,left-foot,,h,sofascore,16363910
+9343000,,90,9,2026-10-31,90,521,Kulusevski,,0.846,0.652,0.0282,shot,assisted,left-foot,,h,sofascore,16363910

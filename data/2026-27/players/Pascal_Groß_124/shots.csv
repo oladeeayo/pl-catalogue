@@ -13,13 +13,13 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699536,31245,63,7,2026-10-18 13:00:00,15,124,Groß,Olivier Boscagli,0.898,0.545,0.1407,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31245
 699541,31245,63,7,2026-10-18 13:00:00,33,124,Groß,,0.846,0.643,0.0359,MissedShots,FromCorner,LeftFoot,None,h,understat,31245
 701116,31252,78,8,2026-10-25 14:00:00,16,124,Groß,,0.108,0.589,0.0,OwnGoal,OpenPlay,LeftFoot,None,a,understat,31252
-9484134,,92,10,2026-11-08,36,124,Groß,,13.9,46.8,0.078,shot,assisted,right-foot,,h,sofascore,16363912
-9484327,,92,10,2026-11-08,42,124,Groß,,11.5,50.0,0.7884,shot,penalty,right-foot,,h,sofascore,16363912
-9701729,,106,11,2026-11-22,51,124,Groß,,15.4,66.7,0.0439,shot,assisted,left-foot,,a,sofascore,16363659
-9810191,,112,12,2026-11-29,28,124,Groß,,10.4,52.1,0.3159,shot,regular,left-foot,,h,sofascore,16363666
-9810199,,112,12,2026-11-29,28,124,Groß,,9.4,52.1,0.1556,shot,regular,left-foot,,h,sofascore,16363666
-9811518,,112,12,2026-11-29,76,124,Groß,,23.4,69.5,0.0182,shot,assisted,right-foot,,h,sofascore,16363666
-9811526,,112,12,2026-11-29,77,124,Groß,,19.4,35.4,0.0178,shot,corner,right-foot,,h,sofascore,16363666
-9875864,,122,13,2026-12-02,38,124,Groß,,13.9,42.1,0.0899,shot,throw-in-set-piece,left-foot,,a,sofascore,16363678
-9913139,,139,14,2026-12-05,31,124,Groß,,23.4,53.8,0.0536,shot,assisted,right-foot,,a,sofascore,16363707
-9914331,,139,14,2026-12-05,89,124,Groß,,24.1,54.2,0.0288,shot,assisted,right-foot,,a,sofascore,16363707
+9484134,,92,10,2026-11-08,36,124,Groß,,0.861,0.468,0.078,shot,assisted,right-foot,,h,sofascore,16363912
+9484327,,92,10,2026-11-08,42,124,Groß,,0.885,0.5,0.7884,shot,penalty,right-foot,,h,sofascore,16363912
+9701729,,106,11,2026-11-22,51,124,Groß,,0.846,0.667,0.0439,shot,assisted,left-foot,,a,sofascore,16363659
+9810191,,112,12,2026-11-29,28,124,Groß,,0.896,0.521,0.3159,shot,regular,left-foot,,h,sofascore,16363666
+9810199,,112,12,2026-11-29,28,124,Groß,,0.906,0.521,0.1556,shot,regular,left-foot,,h,sofascore,16363666
+9811518,,112,12,2026-11-29,76,124,Groß,,0.766,0.695,0.0182,shot,assisted,right-foot,,h,sofascore,16363666
+9811526,,112,12,2026-11-29,77,124,Groß,,0.806,0.354,0.0178,shot,corner,right-foot,,h,sofascore,16363666
+9875864,,122,13,2026-12-02,38,124,Groß,,0.861,0.421,0.0899,shot,throw-in-set-piece,left-foot,,a,sofascore,16363678
+9913139,,139,14,2026-12-05,31,124,Groß,,0.766,0.538,0.0536,shot,assisted,right-foot,,a,sofascore,16363707
+9914331,,139,14,2026-12-05,89,124,Groß,,0.759,0.542,0.0288,shot,assisted,right-foot,,a,sofascore,16363707

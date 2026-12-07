@@ -1,3 +1,3 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 699073,31241,65,7,2026-10-17 14:00:00,92,266,Cairney,César Palacios,0.761,0.498,0.0703,SavedShot,OpenPlay,LeftFoot,TakeOn,h,understat,31241
-9928126,,135,14,2026-12-06,67,266,Cairney,,22.9,34.0,0.0218,shot,assisted,left-foot,,a,sofascore,16363702
+9928126,,135,14,2026-12-06,67,266,Cairney,,0.771,0.34,0.0218,shot,assisted,left-foot,,a,sofascore,16363702

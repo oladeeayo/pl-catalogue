@@ -3,4 +3,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 692373,31204,24,3,2026-09-05 14:00:00,23,254,Robinson,Shea Charles,0.793,0.691,0.0311,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31204
 692380,31204,24,3,2026-09-05 14:00:00,37,254,Robinson,Shea Charles,0.828,0.648,0.0458,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31204
 694052,31214,35,4,2026-09-12 14:00:00,36,254,Robinson,Oscar Bobb,0.914,0.555,0.0465,MissedShots,OpenPlay,Head,Chipped,a,understat,31214
-9345570,,81,9,2026-10-31,80,254,Robinson,,10.1,39.9,0.1505,shot,regular,left-foot,,a,sofascore,16363901
+9345570,,81,9,2026-10-31,80,254,Robinson,,0.899,0.399,0.1505,shot,regular,left-foot,,a,sofascore,16363901

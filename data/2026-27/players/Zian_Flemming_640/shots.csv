@@ -6,8 +6,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 696025,31226,43,5,2026-09-19 14:00:00,93,640,Flemming,,0.878,0.63,0.0564,MissedShots,OpenPlay,RightFoot,None,a,understat,31226
 699044,31243,67,7,2026-10-17 14:00:00,79,640,Flemming,Jacob Greaves,0.865,0.614,0.0247,SavedShot,OpenPlay,LeftFoot,HeadPass,a,understat,31243
 699048,31243,67,7,2026-10-17 14:00:00,89,640,Flemming,,0.885,0.5,0.7612,Goal,Penalty,RightFoot,Standard,a,understat,31243
-9485015,,96,10,2026-11-08,75,640,Flemming,,7.3,43.2,0.1838,shot,assisted,head,,h,sofascore,16363916
-9686302,,110,11,2026-11-21,5,640,Flemming,,14.4,52.8,0.0244,shot,assisted,head,,a,sofascore,16363663
-9687957,,110,11,2026-11-21,58,640,Flemming,,21.9,38.3,0.0713,shot,free-kick,right-foot,,a,sofascore,16363663
-9796797,,116,12,2026-11-28,89,640,Flemming,,9.8,35.8,0.084,shot,assisted,right-foot,,h,sofascore,16363670
-9858032,,125,13,2026-12-01,90,640,Flemming,,11.4,45.2,0.0196,shot,corner,head,,a,sofascore,16363682
+9485015,,96,10,2026-11-08,75,640,Flemming,,0.927,0.432,0.1838,shot,assisted,head,,h,sofascore,16363916
+9686302,,110,11,2026-11-21,5,640,Flemming,,0.856,0.528,0.0244,shot,assisted,head,,a,sofascore,16363663
+9687957,,110,11,2026-11-21,58,640,Flemming,,0.781,0.383,0.0713,shot,free-kick,right-foot,,a,sofascore,16363663
+9796797,,116,12,2026-11-28,89,640,Flemming,,0.902,0.358,0.084,shot,assisted,right-foot,,h,sofascore,16363670
+9858032,,125,13,2026-12-01,90,640,Flemming,,0.886,0.452,0.0196,shot,corner,head,,a,sofascore,16363682

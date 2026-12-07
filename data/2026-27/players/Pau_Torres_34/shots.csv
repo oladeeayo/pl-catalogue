@@ -1,9 +1,9 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
-9345593,,81,9,2026-10-31,84,34,Pau,,8.4,52.2,0.155,shot,corner,head,,h,sofascore,16363901
-9345684,,81,9,2026-10-31,90,34,Pau,,8.3,54.6,0.1074,shot,set-piece,head,,h,sofascore,16363901
-9487097,,98,10,2026-11-08,40,34,Pau,,8.3,49.5,0.0847,shot,set-piece,head,,a,sofascore,16363918
-9686384,,101,11,2026-11-21,9,34,Pau,,9.0,41.4,0.0378,shot,set-piece,head,,h,sofascore,16363654
-9795781,,116,12,2026-11-28,30,34,Pau,,6.6,44.4,0.3136,shot,assisted,head,,a,sofascore,16363670
-9796568,,116,12,2026-11-28,67,34,Pau,,8.8,44.2,0.0983,shot,corner,head,,a,sofascore,16363670
-9877278,,121,13,2026-12-02,90,34,Pau,,8.3,61.2,0.033,shot,corner,left-foot,,h,sofascore,16363676
-9910409,,131,14,2026-12-05,26,34,Pau,,8.6,48.7,0.3904,shot,set-piece,left-foot,,h,sofascore,16363695
+9345593,,81,9,2026-10-31,84,34,Pau,,0.916,0.522,0.155,shot,corner,head,,h,sofascore,16363901
+9345684,,81,9,2026-10-31,90,34,Pau,,0.917,0.546,0.1074,shot,set-piece,head,,h,sofascore,16363901
+9487097,,98,10,2026-11-08,40,34,Pau,,0.917,0.495,0.0847,shot,set-piece,head,,a,sofascore,16363918
+9686384,,101,11,2026-11-21,9,34,Pau,,0.91,0.414,0.0378,shot,set-piece,head,,h,sofascore,16363654
+9795781,,116,12,2026-11-28,30,34,Pau,,0.934,0.444,0.3136,shot,assisted,head,,a,sofascore,16363670
+9796568,,116,12,2026-11-28,67,34,Pau,,0.912,0.442,0.0983,shot,corner,head,,a,sofascore,16363670
+9877278,,121,13,2026-12-02,90,34,Pau,,0.917,0.612,0.033,shot,corner,left-foot,,h,sofascore,16363676
+9910409,,131,14,2026-12-05,26,34,Pau,,0.914,0.487,0.3904,shot,set-piece,left-foot,,h,sofascore,16363695

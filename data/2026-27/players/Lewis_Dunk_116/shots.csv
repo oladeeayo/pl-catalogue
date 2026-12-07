@@ -1,3 +1,3 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 694512,31217,38,4,2026-09-13 13:00:00,82,116,Dunk,Chema Andres,0.732,0.443,0.0203,Goal,OpenPlay,RightFoot,Pass,a,understat,31217
-9701835,,106,11,2026-11-22,55,116,Dunk,,25.7,52.3,0.0193,shot,regular,right-foot,,a,sofascore,16363659
+9701835,,106,11,2026-11-22,55,116,Dunk,,0.743,0.523,0.0193,shot,regular,right-foot,,a,sofascore,16363659

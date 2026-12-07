@@ -18,7 +18,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699907,31248,69,7,2026-10-18 15:30:00,62,483,Ndoye,Murillo,0.908,0.319,0.0847,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31248
 700339,31250,77,8,2026-10-23 19:00:00,32,483,Ndoye,Neco Williams,0.945,0.528,0.0729,MissedShots,FromCorner,Head,Aerial,a,understat,31250
 700345,31250,77,8,2026-10-23 19:00:00,63,483,Ndoye,,0.936,0.655,0.067,MissedShots,OpenPlay,LeftFoot,None,a,understat,31250
-9338899,,83,9,2026-10-31,57,483,Ndoye,,15.2,25.0,0.0144,shot,regular,right-foot,,a,sofascore,16363903
-9686321,,102,11,2026-11-21,6,483,Ndoye,,23.7,67.3,0.0299,shot,assisted,left-foot,,a,sofascore,16363655
-9913004,,139,14,2026-12-05,24,483,Ndoye,,9.1,30.9,0.0505,shot,assisted,left-foot,,h,sofascore,16363707
-9913762,,139,14,2026-12-05,52,483,Ndoye,,9.4,52.6,0.2727,shot,fast-break,right-foot,,h,sofascore,16363707
+9338899,,83,9,2026-10-31,57,483,Ndoye,,0.848,0.25,0.0144,shot,regular,right-foot,,a,sofascore,16363903
+9686321,,102,11,2026-11-21,6,483,Ndoye,,0.763,0.673,0.0299,shot,assisted,left-foot,,a,sofascore,16363655
+9913004,,139,14,2026-12-05,24,483,Ndoye,,0.909,0.309,0.0505,shot,assisted,left-foot,,h,sofascore,16363707
+9913762,,139,14,2026-12-05,52,483,Ndoye,,0.906,0.526,0.2727,shot,fast-break,right-foot,,h,sofascore,16363707

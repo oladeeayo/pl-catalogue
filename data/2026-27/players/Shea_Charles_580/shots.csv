@@ -4,6 +4,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697364,31233,57,6,2026-10-10 14:00:00,27,580,Charles,,0.813,0.535,0.0436,MissedShots,SetPiece,RightFoot,None,a,understat,31233
 699067,31241,65,7,2026-10-17 14:00:00,72,580,Charles,Joshua King,0.739,0.373,0.0253,BlockedShot,FromCorner,RightFoot,Pass,h,understat,31241
 700632,31253,74,8,2026-10-24 14:00:00,13,580,Charles,Oscar Bobb,0.849,0.684,0.0443,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31253
-9345149,,81,9,2026-10-31,54,580,Charles,,3.0,50.9,0.4602,shot,corner,right-foot,,a,sofascore,16363901
-9345161,,81,9,2026-10-31,61,580,Charles,,18.2,62.1,0.0486,shot,regular,left-foot,,a,sofascore,16363901
-9928317,,135,14,2026-12-06,81,580,Charles,,10.0,50.8,0.0713,shot,corner,right-foot,,a,sofascore,16363702
+9345149,,81,9,2026-10-31,54,580,Charles,,0.97,0.509,0.4602,shot,corner,right-foot,,a,sofascore,16363901
+9345161,,81,9,2026-10-31,61,580,Charles,,0.818,0.621,0.0486,shot,regular,left-foot,,a,sofascore,16363901
+9928317,,135,14,2026-12-06,81,580,Charles,,0.9,0.508,0.0713,shot,corner,right-foot,,a,sofascore,16363702

@@ -8,4 +8,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 696691,31229,50,5,2026-09-20 15:30:00,92,419,Martinez,,0.924,0.334,0.0455,BlockedShot,FromCorner,RightFoot,TakeOn,a,understat,31229
 699507,31247,66,7,2026-10-18 13:00:00,11,419,Martinez,,0.762,0.579,0.0234,BlockedShot,OpenPlay,RightFoot,None,a,understat,31247
 701158,31256,79,8,2026-10-25 14:00:00,67,419,Martinez,Matheus Cunha,0.722,0.621,0.0111,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31256
-9792649,,118,12,2026-11-28,43,419,Martinez,,19.4,41.3,0.0479,shot,assisted,left-foot,,h,sofascore,16363672
+9792649,,118,12,2026-11-28,43,419,Martinez,,0.806,0.413,0.0479,shot,assisted,left-foot,,h,sofascore,16363672

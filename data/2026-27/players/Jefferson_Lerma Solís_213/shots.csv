@@ -4,5 +4,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697941,31236,55,6,2026-10-11 13:00:00,48,213,Lerma,Adam Wharton,0.957,0.53,0.4752,Goal,FromCorner,Head,Cross,h,understat,31236
 697948,31236,55,6,2026-10-11 13:00:00,55,213,Lerma,Yeremi Pino,0.923,0.448,0.0872,SavedShot,FromCorner,Head,Cross,h,understat,31236
 699551,31245,63,7,2026-10-18 13:00:00,73,213,Lerma,Adam Wharton,0.955,0.539,0.1274,ShotOnPost,FromCorner,Head,Cross,a,understat,31245
-9485174,,93,10,2026-11-08,77,213,Lerma,,22.3,42.8,0.0612,shot,regular,right-foot,,h,sofascore,16363913
-9688884,,105,11,2026-11-21,90,213,Lerma,,29.1,49.9,0.0159,shot,assisted,right-foot,,a,sofascore,16363658
+9485174,,93,10,2026-11-08,77,213,Lerma,,0.777,0.428,0.0612,shot,regular,right-foot,,h,sofascore,16363913
+9688884,,105,11,2026-11-21,90,213,Lerma,,0.709,0.499,0.0159,shot,assisted,right-foot,,a,sofascore,16363658

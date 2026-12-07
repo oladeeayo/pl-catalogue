@@ -20,17 +20,17 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 701148,31256,79,8,2026-10-25 14:00:00,28,79,Evanilson,Justin Kluivert,0.924,0.526,0.1264,MissedShots,OpenPlay,Head,Cross,a,understat,31256
 701154,31256,79,8,2026-10-25 14:00:00,53,79,Evanilson,Tyler Adams,0.922,0.696,0.0952,MissedShots,OpenPlay,LeftFoot,Chipped,a,understat,31256
 701159,31256,79,8,2026-10-25 14:00:00,70,79,Evanilson,Lewis Cook,0.923,0.188,0.3942,Goal,OpenPlay,RightFoot,TakeOn,a,understat,31256
-9337818,,82,9,2026-10-31,31,79,Evanilson,,8.3,50.4,0.489,shot,assisted,right-foot,,h,sofascore,16363902
-9483571,,96,10,2026-11-08,5,79,Evanilson,,3.7,57.3,0.6359,shot,regular,right-foot,,a,sofascore,16363916
-9484143,,96,10,2026-11-08,37,79,Evanilson,,19.5,52.3,0.0316,shot,assisted,right-foot,,a,sofascore,16363916
-9484727,,96,10,2026-11-08,56,79,Evanilson,,21.1,49.2,0.0342,shot,regular,right-foot,,a,sofascore,16363916
-9484767,,96,10,2026-11-08,59,79,Evanilson,,5.1,37.3,0.1491,shot,set-piece,right-foot,,a,sofascore,16363916
-9686273,,102,11,2026-11-21,3,79,Evanilson,,7.9,67.8,0.0444,shot,assisted,right-foot,,h,sofascore,16363655
-9686377,,102,11,2026-11-21,9,79,Evanilson,,4.2,60.9,0.1348,shot,regular,right-foot,,h,sofascore,16363655
-9686520,,102,11,2026-11-21,10,79,Evanilson,,9.5,58.3,0.2586,shot,fast-break,right-foot,,h,sofascore,16363655
-9686606,,102,11,2026-11-21,19,79,Evanilson,,11.3,41.1,0.5154,shot,assisted,left-foot,,h,sofascore,16363655
-9687247,,102,11,2026-11-21,41,79,Evanilson,,7.1,49.5,0.1659,shot,throw-in-set-piece,left-foot,,h,sofascore,16363655
-9810970,,115,12,2026-11-29,48,79,Evanilson,,13.3,41.1,0.0383,shot,throw-in-set-piece,right-foot,,a,sofascore,16363669
-9876935,,122,13,2026-12-02,78,79,Evanilson,,8.7,51.4,0.1041,shot,throw-in-set-piece,right-foot,,h,sofascore,16363678
-9910983,,132,14,2026-12-05,51,79,Evanilson,,9.7,73.8,0.0403,shot,assisted,right-foot,,h,sofascore,16363698
-9911577,,132,14,2026-12-05,76,79,Evanilson,,14.6,57.4,0.1949,shot,assisted,right-foot,,h,sofascore,16363698
+9337818,,82,9,2026-10-31,31,79,Evanilson,,0.917,0.504,0.489,shot,assisted,right-foot,,h,sofascore,16363902
+9483571,,96,10,2026-11-08,5,79,Evanilson,,0.963,0.573,0.6359,shot,regular,right-foot,,a,sofascore,16363916
+9484143,,96,10,2026-11-08,37,79,Evanilson,,0.805,0.523,0.0316,shot,assisted,right-foot,,a,sofascore,16363916
+9484727,,96,10,2026-11-08,56,79,Evanilson,,0.789,0.492,0.0342,shot,regular,right-foot,,a,sofascore,16363916
+9484767,,96,10,2026-11-08,59,79,Evanilson,,0.949,0.373,0.1491,shot,set-piece,right-foot,,a,sofascore,16363916
+9686273,,102,11,2026-11-21,3,79,Evanilson,,0.921,0.678,0.0444,shot,assisted,right-foot,,h,sofascore,16363655
+9686377,,102,11,2026-11-21,9,79,Evanilson,,0.958,0.609,0.1348,shot,regular,right-foot,,h,sofascore,16363655
+9686520,,102,11,2026-11-21,10,79,Evanilson,,0.905,0.583,0.2586,shot,fast-break,right-foot,,h,sofascore,16363655
+9686606,,102,11,2026-11-21,19,79,Evanilson,,0.887,0.411,0.5154,shot,assisted,left-foot,,h,sofascore,16363655
+9687247,,102,11,2026-11-21,41,79,Evanilson,,0.929,0.495,0.1659,shot,throw-in-set-piece,left-foot,,h,sofascore,16363655
+9810970,,115,12,2026-11-29,48,79,Evanilson,,0.867,0.411,0.0383,shot,throw-in-set-piece,right-foot,,a,sofascore,16363669
+9876935,,122,13,2026-12-02,78,79,Evanilson,,0.913,0.514,0.1041,shot,throw-in-set-piece,right-foot,,h,sofascore,16363678
+9910983,,132,14,2026-12-05,51,79,Evanilson,,0.903,0.738,0.0403,shot,assisted,right-foot,,h,sofascore,16363698
+9911577,,132,14,2026-12-05,76,79,Evanilson,,0.854,0.574,0.1949,shot,assisted,right-foot,,h,sofascore,16363698

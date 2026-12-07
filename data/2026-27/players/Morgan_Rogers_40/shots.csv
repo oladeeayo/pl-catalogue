@@ -19,19 +19,19 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 698801,31240,64,7,2026-10-17 11:30:00,55,40,Rogers,Pedro Neto,0.897,0.529,0.1373,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31240
 698802,31240,64,7,2026-10-17 11:30:00,55,40,Rogers,Moisés Caicedo,0.765,0.703,0.0201,MissedShots,FromCorner,RightFoot,Pass,a,understat,31240
 700830,31255,73,8,2026-10-24 16:30:00,32,40,Rogers,Cole Palmer,0.917,0.667,0.1213,BlockedShot,OpenPlay,LeftFoot,Throughball,h,understat,31255
-9335624,,84,9,2026-10-31,50,40,Rogers,,8.1,43.9,0.6525,shot,assisted,left-foot,,h,sofascore,16363904
-9483985,,100,10,2026-11-08,25,40,Rogers,,7.4,48.1,0.2265,shot,assisted,head,,a,sofascore,16363920
-9484547,,100,10,2026-11-08,45,40,Rogers,,36.1,89.3,0.0362,shot,free-kick,right-foot,,a,sofascore,16363920
-9686496,,104,11,2026-11-21,13,40,Rogers,,17.8,33.8,0.0375,shot,assisted,right-foot,,h,sofascore,16363657
-9687950,,104,11,2026-11-21,55,40,Rogers,,25.0,47.2,0.0422,shot,assisted,right-foot,,h,sofascore,16363657
-9688483,,104,11,2026-11-21,75,40,Rogers,,4.4,68.6,0.0771,shot,regular,right-foot,,h,sofascore,16363657
-9688695,,104,11,2026-11-21,85,40,Rogers,,13.9,17.2,0.0394,shot,free-kick,right-foot,,h,sofascore,16363657
-9688816,,104,11,2026-11-21,90,40,Rogers,,17.4,30.1,0.0184,shot,assisted,right-foot,,h,sofascore,16363657
-9783854,,119,12,2026-11-27,22,40,Rogers,,25.8,40.2,0.0188,shot,set-piece,right-foot,,a,sofascore,16363673
-9784255,,119,12,2026-11-27,65,40,Rogers,,9.3,57.4,0.1003,shot,corner,right-foot,,a,sofascore,16363673
-9875193,,124,13,2026-12-02,34,40,Rogers,,27.2,29.5,0.0165,shot,corner,right-foot,,h,sofascore,16363680
-9875743,,124,13,2026-12-02,56,40,Rogers,,7.0,49.9,0.1505,shot,assisted,head,,h,sofascore,16363680
-9908266,,134,14,2026-12-05,40,40,Rogers,,27.4,49.9,0.0268,shot,assisted,right-foot,,h,sofascore,16363701
-9908532,,134,14,2026-12-05,45,40,Rogers,,7.6,41.5,0.0825,shot,regular,right-foot,,h,sofascore,16363701
-9908842,,134,14,2026-12-05,62,40,Rogers,,22.0,20.1,0.0365,shot,free-kick,right-foot,,h,sofascore,16363701
-9908999,,134,14,2026-12-05,73,40,Rogers,,11.9,60.7,0.1067,shot,fast-break,right-foot,,h,sofascore,16363701
+9335624,,84,9,2026-10-31,50,40,Rogers,,0.919,0.439,0.6525,shot,assisted,left-foot,,h,sofascore,16363904
+9483985,,100,10,2026-11-08,25,40,Rogers,,0.926,0.481,0.2265,shot,assisted,head,,a,sofascore,16363920
+9484547,,100,10,2026-11-08,45,40,Rogers,,0.639,0.893,0.0362,shot,free-kick,right-foot,,a,sofascore,16363920
+9686496,,104,11,2026-11-21,13,40,Rogers,,0.822,0.338,0.0375,shot,assisted,right-foot,,h,sofascore,16363657
+9687950,,104,11,2026-11-21,55,40,Rogers,,0.75,0.472,0.0422,shot,assisted,right-foot,,h,sofascore,16363657
+9688483,,104,11,2026-11-21,75,40,Rogers,,0.956,0.686,0.0771,shot,regular,right-foot,,h,sofascore,16363657
+9688695,,104,11,2026-11-21,85,40,Rogers,,0.861,0.172,0.0394,shot,free-kick,right-foot,,h,sofascore,16363657
+9688816,,104,11,2026-11-21,90,40,Rogers,,0.826,0.301,0.0184,shot,assisted,right-foot,,h,sofascore,16363657
+9783854,,119,12,2026-11-27,22,40,Rogers,,0.742,0.402,0.0188,shot,set-piece,right-foot,,a,sofascore,16363673
+9784255,,119,12,2026-11-27,65,40,Rogers,,0.907,0.574,0.1003,shot,corner,right-foot,,a,sofascore,16363673
+9875193,,124,13,2026-12-02,34,40,Rogers,,0.728,0.295,0.0165,shot,corner,right-foot,,h,sofascore,16363680
+9875743,,124,13,2026-12-02,56,40,Rogers,,0.93,0.499,0.1505,shot,assisted,head,,h,sofascore,16363680
+9908266,,134,14,2026-12-05,40,40,Rogers,,0.726,0.499,0.0268,shot,assisted,right-foot,,h,sofascore,16363701
+9908532,,134,14,2026-12-05,45,40,Rogers,,0.924,0.415,0.0825,shot,regular,right-foot,,h,sofascore,16363701
+9908842,,134,14,2026-12-05,62,40,Rogers,,0.78,0.201,0.0365,shot,free-kick,right-foot,,h,sofascore,16363701
+9908999,,134,14,2026-12-05,73,40,Rogers,,0.881,0.607,0.1067,shot,fast-break,right-foot,,h,sofascore,16363701

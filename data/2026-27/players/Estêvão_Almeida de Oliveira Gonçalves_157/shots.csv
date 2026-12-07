@@ -2,15 +2,15 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 693082,31209,29,3,2026-09-06 15:30:00,88,157,Estêvão,Cole Palmer,0.843,0.278,0.0297,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31209
 694017,31212,33,4,2026-09-12 14:00:00,90,157,Estêvão,Danny Welbeck,0.965,0.331,0.0734,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31212
 700840,31255,73,8,2026-10-24 16:30:00,73,157,Estêvão,Jordan Henderson,0.96,0.327,0.0744,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31255
-9334660,,84,9,2026-10-31,8,157,Estêvão,,23.7,68.5,0.0291,shot,assisted,left-foot,,h,sofascore,16363904
-9335316,,84,9,2026-10-31,45,157,Estêvão,,9.0,70.2,0.0388,shot,fast-break,right-foot,,h,sofascore,16363904
-9335962,,84,9,2026-10-31,67,157,Estêvão,,16.4,71.2,0.017,shot,assisted,left-foot,,h,sofascore,16363904
-9336102,,84,9,2026-10-31,79,157,Estêvão,,15.0,56.6,0.0533,shot,regular,left-foot,,h,sofascore,16363904
-9336142,,84,9,2026-10-31,84,157,Estêvão,,17.7,71.7,0.0243,shot,assisted,left-foot,,h,sofascore,16363904
-9336164,,84,9,2026-10-31,85,157,Estêvão,,20.4,57.6,0.0573,shot,assisted,left-foot,,h,sofascore,16363904
-9686548,,104,11,2026-11-21,16,157,Estêvão,,9.5,74.0,0.0247,shot,assisted,left-foot,,h,sofascore,16363657
-9686869,,104,11,2026-11-21,29,157,Estêvão,,25.0,74.4,0.019,shot,assisted,left-foot,,h,sofascore,16363657
-9875870,,124,13,2026-12-02,66,157,Estêvão,,19.3,64.8,0.0267,shot,assisted,left-foot,,h,sofascore,16363680
-9876244,,124,13,2026-12-02,89,157,Estêvão,,18.1,56.6,0.0667,shot,assisted,left-foot,,h,sofascore,16363680
-9876573,,124,13,2026-12-02,90,157,Estêvão,,3.9,69.9,0.042,shot,assisted,right-foot,,h,sofascore,16363680
-9909153,,134,14,2026-12-05,87,157,Estêvão,,10.0,64.8,0.0871,shot,assisted,left-foot,,h,sofascore,16363701
+9334660,,84,9,2026-10-31,8,157,Estêvão,,0.763,0.685,0.0291,shot,assisted,left-foot,,h,sofascore,16363904
+9335316,,84,9,2026-10-31,45,157,Estêvão,,0.91,0.702,0.0388,shot,fast-break,right-foot,,h,sofascore,16363904
+9335962,,84,9,2026-10-31,67,157,Estêvão,,0.836,0.712,0.017,shot,assisted,left-foot,,h,sofascore,16363904
+9336102,,84,9,2026-10-31,79,157,Estêvão,,0.85,0.566,0.0533,shot,regular,left-foot,,h,sofascore,16363904
+9336142,,84,9,2026-10-31,84,157,Estêvão,,0.823,0.717,0.0243,shot,assisted,left-foot,,h,sofascore,16363904
+9336164,,84,9,2026-10-31,85,157,Estêvão,,0.796,0.576,0.0573,shot,assisted,left-foot,,h,sofascore,16363904
+9686548,,104,11,2026-11-21,16,157,Estêvão,,0.905,0.74,0.0247,shot,assisted,left-foot,,h,sofascore,16363657
+9686869,,104,11,2026-11-21,29,157,Estêvão,,0.75,0.744,0.019,shot,assisted,left-foot,,h,sofascore,16363657
+9875870,,124,13,2026-12-02,66,157,Estêvão,,0.807,0.648,0.0267,shot,assisted,left-foot,,h,sofascore,16363680
+9876244,,124,13,2026-12-02,89,157,Estêvão,,0.819,0.566,0.0667,shot,assisted,left-foot,,h,sofascore,16363680
+9876573,,124,13,2026-12-02,90,157,Estêvão,,0.961,0.699,0.042,shot,assisted,right-foot,,h,sofascore,16363680
+9909153,,134,14,2026-12-05,87,157,Estêvão,,0.9,0.648,0.0871,shot,assisted,left-foot,,h,sofascore,16363701

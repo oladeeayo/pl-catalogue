@@ -1,9 +1,9 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 701126,31252,78,8,2026-10-25 14:00:00,42,579,Araujo,Alexis Mac Allister,0.914,0.264,0.0577,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31252
-9361875,,87,9,2026-11-01,28,579,Araujo,,12.5,59.3,0.0095,shot,corner,head,,h,sofascore,16363907
-9363255,,87,9,2026-11-01,77,579,Araujo,,4.8,43.8,0.1763,shot,assisted,right-foot,,h,sofascore,16363907
-9484410,,93,10,2026-11-08,45,579,Araujo,,3.0,47.9,0.7573,shot,corner,left-foot,,a,sofascore,16363913
-9484828,,93,10,2026-11-08,59,579,Araujo,,8.9,49.7,0.0474,shot,corner,head,,a,sofascore,16363913
-9809014,,114,12,2026-11-29,80,579,Araujo,,13.0,53.6,0.0374,shot,corner,right-foot,,a,sofascore,16363668
-9875667,,127,13,2026-12-02,47,579,Araujo,,20.4,70.7,0.0198,shot,assisted,left-foot,,h,sofascore,16363687
-9875760,,127,13,2026-12-02,57,579,Araujo,,14.7,62.2,0.0501,shot,fast-break,right-foot,,h,sofascore,16363687
+9361875,,87,9,2026-11-01,28,579,Araujo,,0.875,0.593,0.0095,shot,corner,head,,h,sofascore,16363907
+9363255,,87,9,2026-11-01,77,579,Araujo,,0.952,0.438,0.1763,shot,assisted,right-foot,,h,sofascore,16363907
+9484410,,93,10,2026-11-08,45,579,Araujo,,0.97,0.479,0.7573,shot,corner,left-foot,,a,sofascore,16363913
+9484828,,93,10,2026-11-08,59,579,Araujo,,0.911,0.497,0.0474,shot,corner,head,,a,sofascore,16363913
+9809014,,114,12,2026-11-29,80,579,Araujo,,0.87,0.536,0.0374,shot,corner,right-foot,,a,sofascore,16363668
+9875667,,127,13,2026-12-02,47,579,Araujo,,0.796,0.707,0.0198,shot,assisted,left-foot,,h,sofascore,16363687
+9875760,,127,13,2026-12-02,57,579,Araujo,,0.853,0.622,0.0501,shot,fast-break,right-foot,,h,sofascore,16363687

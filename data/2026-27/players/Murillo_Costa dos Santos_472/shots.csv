@@ -13,9 +13,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699915,31248,69,7,2026-10-18 15:30:00,91,472,Murillo,Neco Williams,0.876,0.646,0.0413,MissedShots,OpenPlay,RightFoot,TakeOn,h,understat,31248
 700342,31250,77,8,2026-10-23 19:00:00,59,472,Murillo,,0.855,0.539,0.0684,SavedShot,FromCorner,LeftFoot,Rebound,a,understat,31250
 700344,31250,77,8,2026-10-23 19:00:00,62,472,Murillo,Neco Williams,0.927,0.466,0.1049,MissedShots,FromCorner,Head,Cross,a,understat,31250
-9337291,,83,9,2026-10-31,13,472,Murillo,,19.4,45.0,0.0351,shot,throw-in-set-piece,left-foot,,a,sofascore,16363903
-9469277,,99,10,2026-11-07,23,472,Murillo,,17.8,49.3,0.0285,shot,corner,left-foot,,h,sofascore,16363919
-9470493,,99,10,2026-11-07,70,472,Murillo,,63.2,17.2,0.0713,shot,fast-break,left-foot,,h,sofascore,16363919
-9686555,,102,11,2026-11-21,16,472,Murillo,,30.5,47.7,0.0253,shot,free-kick,left-foot,,a,sofascore,16363655
-9784248,,119,12,2026-11-27,62,472,Murillo,,24.1,35.1,0.0106,shot,set-piece,left-foot,,h,sofascore,16363673
-9875871,,126,13,2026-12-02,56,472,Murillo,,20.9,46.4,0.1101,shot,free-kick,left-foot,,a,sofascore,16363685
+9337291,,83,9,2026-10-31,13,472,Murillo,,0.806,0.45,0.0351,shot,throw-in-set-piece,left-foot,,a,sofascore,16363903
+9469277,,99,10,2026-11-07,23,472,Murillo,,0.822,0.493,0.0285,shot,corner,left-foot,,h,sofascore,16363919
+9470493,,99,10,2026-11-07,70,472,Murillo,,0.368,0.172,0.0713,shot,fast-break,left-foot,,h,sofascore,16363919
+9686555,,102,11,2026-11-21,16,472,Murillo,,0.695,0.477,0.0253,shot,free-kick,left-foot,,a,sofascore,16363655
+9784248,,119,12,2026-11-27,62,472,Murillo,,0.759,0.351,0.0106,shot,set-piece,left-foot,,h,sofascore,16363673
+9875871,,126,13,2026-12-02,56,472,Murillo,,0.791,0.464,0.1101,shot,free-kick,left-foot,,a,sofascore,16363685

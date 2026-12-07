@@ -8,10 +8,10 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 701184,31258,76,8,2026-10-25 14:00:00,62,95,O.Dango,Thiago,0.981,0.474,0.9351,Goal,OpenPlay,RightFoot,Pass,a,understat,31258
 701191,31258,76,8,2026-10-25 14:00:00,74,95,O.Dango,Mikkel Damsgaard,0.802,0.301,0.0256,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31258
 701192,31258,76,8,2026-10-25 14:00:00,74,95,O.Dango,Mathias Jensen,0.919,0.627,0.1554,SavedShot,FromCorner,Head,Cross,a,understat,31258
-9723641,,103,11,2026-11-23,45,95,O.Dango,,24.5,58.2,0.0652,shot,free-kick,left-foot,,h,sofascore,16363656
-9723655,,103,11,2026-11-23,45,95,O.Dango,,15.2,37.8,0.1069,shot,assisted,left-foot,,h,sofascore,16363656
-9792326,,118,12,2026-11-28,28,95,O.Dango,,13.7,57.7,0.2084,shot,fast-break,left-foot,,a,sofascore,16363672
-9875450,,123,13,2026-12-02,9,95,O.Dango,,6.7,53.6,0.4817,shot,assisted,right-foot,,h,sofascore,16363679
-9876584,,123,13,2026-12-02,54,95,O.Dango,,14.7,69.5,0.0453,shot,fast-break,left-foot,,h,sofascore,16363679
-9877274,,123,13,2026-12-02,88,95,O.Dango,,10.7,33.8,0.0721,shot,assisted,left-foot,,h,sofascore,16363679
-9915874,,133,14,2026-12-05,90,95,O.Dango,,13.9,61.8,0.1134,shot,fast-break,left-foot,,h,sofascore,16363700
+9723641,,103,11,2026-11-23,45,95,O.Dango,,0.755,0.582,0.0652,shot,free-kick,left-foot,,h,sofascore,16363656
+9723655,,103,11,2026-11-23,45,95,O.Dango,,0.848,0.378,0.1069,shot,assisted,left-foot,,h,sofascore,16363656
+9792326,,118,12,2026-11-28,28,95,O.Dango,,0.863,0.577,0.2084,shot,fast-break,left-foot,,a,sofascore,16363672
+9875450,,123,13,2026-12-02,9,95,O.Dango,,0.933,0.536,0.4817,shot,assisted,right-foot,,h,sofascore,16363679
+9876584,,123,13,2026-12-02,54,95,O.Dango,,0.853,0.695,0.0453,shot,fast-break,left-foot,,h,sofascore,16363679
+9877274,,123,13,2026-12-02,88,95,O.Dango,,0.893,0.338,0.0721,shot,assisted,left-foot,,h,sofascore,16363679
+9915874,,133,14,2026-12-05,90,95,O.Dango,,0.861,0.618,0.1134,shot,fast-break,left-foot,,h,sofascore,16363700

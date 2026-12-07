@@ -8,9 +8,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699512,31247,66,7,2026-10-18 13:00:00,36,345,Tanaka,Dominic Calvert-Lewin,0.769,0.434,0.0117,SavedShot,OpenPlay,RightFoot,Aerial,h,understat,31247
 699518,31247,66,7,2026-10-18 13:00:00,55,345,Tanaka,,0.811,0.617,0.0402,MissedShots,OpenPlay,RightFoot,None,h,understat,31247
 701537,31259,80,8,2026-10-25 16:30:00,75,345,Tanaka,Jayden Bogle,0.807,0.56,0.0507,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31259
-9463652,,97,10,2026-11-07,5,345,Tanaka,,25.9,43.4,0.0129,shot,set-piece,right-foot,,h,sofascore,16363917
-9464558,,97,10,2026-11-07,53,345,Tanaka,,11.3,46.4,0.3166,shot,fast-break,right-foot,,h,sofascore,16363917
-9687237,,104,11,2026-11-21,40,345,Tanaka,,25.6,53.7,0.0383,shot,assisted,right-foot,,a,sofascore,16363657
-9687450,,104,11,2026-11-21,45,345,Tanaka,,23.4,41.5,0.0451,shot,assisted,right-foot,,a,sofascore,16363657
-9687775,,104,11,2026-11-21,48,345,Tanaka,,4.8,45.6,0.4572,shot,set-piece,left-foot,,a,sofascore,16363657
-9793444,,117,12,2026-11-28,60,345,Tanaka,,19.1,48.4,0.0621,shot,assisted,right-foot,,h,sofascore,16363671
+9463652,,97,10,2026-11-07,5,345,Tanaka,,0.741,0.434,0.0129,shot,set-piece,right-foot,,h,sofascore,16363917
+9464558,,97,10,2026-11-07,53,345,Tanaka,,0.887,0.464,0.3166,shot,fast-break,right-foot,,h,sofascore,16363917
+9687237,,104,11,2026-11-21,40,345,Tanaka,,0.744,0.537,0.0383,shot,assisted,right-foot,,a,sofascore,16363657
+9687450,,104,11,2026-11-21,45,345,Tanaka,,0.766,0.415,0.0451,shot,assisted,right-foot,,a,sofascore,16363657
+9687775,,104,11,2026-11-21,48,345,Tanaka,,0.952,0.456,0.4572,shot,set-piece,left-foot,,a,sofascore,16363657
+9793444,,117,12,2026-11-28,60,345,Tanaka,,0.809,0.484,0.0621,shot,assisted,right-foot,,h,sofascore,16363671

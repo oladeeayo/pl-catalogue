@@ -1,5 +1,5 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
-9791778,,117,12,2026-11-28,2,584,Hamer,,25.6,51.1,0.0182,shot,throw-in-set-piece,right-foot,,a,sofascore,16363671
-9792425,,117,12,2026-11-28,34,584,Hamer,,20.6,43.2,0.0156,shot,corner,right-foot,,a,sofascore,16363671
-9793528,,117,12,2026-11-28,65,584,Hamer,,20.6,40.7,0.0298,shot,regular,right-foot,,a,sofascore,16363671
-9857883,,125,13,2026-12-01,88,584,Hamer,,25.2,40.6,0.0528,shot,fast-break,right-foot,,h,sofascore,16363682
+9791778,,117,12,2026-11-28,2,584,Hamer,,0.744,0.511,0.0182,shot,throw-in-set-piece,right-foot,,a,sofascore,16363671
+9792425,,117,12,2026-11-28,34,584,Hamer,,0.794,0.432,0.0156,shot,corner,right-foot,,a,sofascore,16363671
+9793528,,117,12,2026-11-28,65,584,Hamer,,0.794,0.407,0.0298,shot,regular,right-foot,,a,sofascore,16363671
+9857883,,125,13,2026-12-01,88,584,Hamer,,0.748,0.406,0.0528,shot,fast-break,right-foot,,h,sofascore,16363682

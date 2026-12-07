@@ -9,13 +9,13 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699514,31247,66,7,2026-10-18 13:00:00,41,330,Bogle,Ethan Ampadu,0.86,0.373,0.0613,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31247
 701518,31259,80,8,2026-10-25 16:30:00,2,330,Bogle,Ao Tanaka,0.799,0.415,0.0535,MissedShots,OpenPlay,RightFoot,TakeOn,a,understat,31259
 701531,31259,80,8,2026-10-25 16:30:00,59,330,Bogle,Brenden Aaronson,0.862,0.363,0.0633,BlockedShot,OpenPlay,RightFoot,BallRecovery,a,understat,31259
-9464823,,97,10,2026-11-07,71,330,Bogle,,15.3,55.0,0.0266,shot,corner,right-foot,,h,sofascore,16363917
-9464826,,97,10,2026-11-07,71,330,Bogle,,14.4,55.4,0.0299,shot,corner,right-foot,,h,sofascore,16363917
-9464828,,97,10,2026-11-07,71,330,Bogle,,15.4,54.8,0.0526,shot,corner,left-foot,,h,sofascore,16363917
-9687820,,104,11,2026-11-21,49,330,Bogle,,21.8,66.4,0.014,shot,throw-in-set-piece,right-foot,,a,sofascore,16363657
-9688205,,104,11,2026-11-21,62,330,Bogle,,17.3,68.9,0.0328,shot,assisted,right-foot,,a,sofascore,16363657
-9688529,,104,11,2026-11-21,77,330,Bogle,,23.1,69.1,0.0096,shot,throw-in-set-piece,right-foot,,a,sofascore,16363657
-9791996,,117,12,2026-11-28,12,330,Bogle,,18.0,68.5,0.0198,shot,corner,right-foot,,h,sofascore,16363671
-9792248,,117,12,2026-11-28,24,330,Bogle,,10.9,71.8,0.0241,shot,corner,right-foot,,h,sofascore,16363671
-9793616,,117,12,2026-11-28,70,330,Bogle,,12.5,49.5,0.5474,shot,assisted,left-foot,,h,sofascore,16363671
-9910405,,136,14,2026-12-05,25,330,Bogle,,19.5,54.1,0.017,shot,corner,left-foot,,h,sofascore,16363703
+9464823,,97,10,2026-11-07,71,330,Bogle,,0.847,0.55,0.0266,shot,corner,right-foot,,h,sofascore,16363917
+9464826,,97,10,2026-11-07,71,330,Bogle,,0.856,0.554,0.0299,shot,corner,right-foot,,h,sofascore,16363917
+9464828,,97,10,2026-11-07,71,330,Bogle,,0.846,0.548,0.0526,shot,corner,left-foot,,h,sofascore,16363917
+9687820,,104,11,2026-11-21,49,330,Bogle,,0.782,0.664,0.014,shot,throw-in-set-piece,right-foot,,a,sofascore,16363657
+9688205,,104,11,2026-11-21,62,330,Bogle,,0.827,0.689,0.0328,shot,assisted,right-foot,,a,sofascore,16363657
+9688529,,104,11,2026-11-21,77,330,Bogle,,0.769,0.691,0.0096,shot,throw-in-set-piece,right-foot,,a,sofascore,16363657
+9791996,,117,12,2026-11-28,12,330,Bogle,,0.82,0.685,0.0198,shot,corner,right-foot,,h,sofascore,16363671
+9792248,,117,12,2026-11-28,24,330,Bogle,,0.891,0.718,0.0241,shot,corner,right-foot,,h,sofascore,16363671
+9793616,,117,12,2026-11-28,70,330,Bogle,,0.875,0.495,0.5474,shot,assisted,left-foot,,h,sofascore,16363671
+9910405,,136,14,2026-12-05,25,330,Bogle,,0.805,0.541,0.017,shot,corner,left-foot,,h,sofascore,16363703

@@ -7,8 +7,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 692585,31207,25,3,2026-09-05 16:30:00,80,46,Barkley,,0.895,0.537,0.0212,MissedShots,FromCorner,Head,Aerial,a,understat,31207
 693972,31211,31,4,2026-09-12 14:00:00,31,46,Barkley,George Hemmings,0.778,0.697,0.0182,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31211
 699279,31244,68,7,2026-10-17 16:30:00,73,46,Barkley,,0.813,0.542,0.0977,SavedShot,OpenPlay,RightFoot,Rebound,a,understat,31244
-9345703,,81,9,2026-10-31,90,46,Barkley,,14.2,59.7,0.0206,shot,set-piece,right-foot,,h,sofascore,16363901
-9488538,,98,10,2026-11-08,82,46,Barkley,,9.5,53.8,0.0566,shot,set-piece,head,,a,sofascore,16363918
-9488528,,98,10,2026-11-08,87,46,Barkley,,23.1,43.4,0.036,shot,assisted,left-foot,,a,sofascore,16363918
-9688562,,101,11,2026-11-21,83,46,Barkley,,26.3,44.8,0.0348,shot,assisted,right-foot,,h,sofascore,16363654
-9688795,,101,11,2026-11-21,90,46,Barkley,,27.4,55.8,0.0193,shot,assisted,right-foot,,h,sofascore,16363654
+9345703,,81,9,2026-10-31,90,46,Barkley,,0.858,0.597,0.0206,shot,set-piece,right-foot,,h,sofascore,16363901
+9488538,,98,10,2026-11-08,82,46,Barkley,,0.905,0.538,0.0566,shot,set-piece,head,,a,sofascore,16363918
+9488528,,98,10,2026-11-08,87,46,Barkley,,0.769,0.434,0.036,shot,assisted,left-foot,,a,sofascore,16363918
+9688562,,101,11,2026-11-21,83,46,Barkley,,0.737,0.448,0.0348,shot,assisted,right-foot,,h,sofascore,16363654
+9688795,,101,11,2026-11-21,90,46,Barkley,,0.726,0.558,0.0193,shot,assisted,right-foot,,h,sofascore,16363654

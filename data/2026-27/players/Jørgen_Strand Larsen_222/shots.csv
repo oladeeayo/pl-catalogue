@@ -8,12 +8,12 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697924,31236,55,6,2026-10-11 13:00:00,7,222,Strand Larsen,Anan Khalaili,0.933,0.5,0.111,SavedShot,OpenPlay,LeftFoot,Cross,h,understat,31236
 697925,31236,55,6,2026-10-11 13:00:00,7,222,Strand Larsen,,0.981,0.397,0.0744,BlockedShot,OpenPlay,RightFoot,Rebound,h,understat,31236
 697949,31236,55,6,2026-10-11 13:00:00,58,222,Strand Larsen,,0.904,0.539,0.4376,SavedShot,OpenPlay,LeftFoot,None,h,understat,31236
-9484089,,93,10,2026-11-08,32,222,Strand Larsen,,21.4,53.1,0.0724,shot,fast-break,right-foot,,h,sofascore,16363913
-9686557,,105,11,2026-11-21,13,222,Strand Larsen,,9.9,45.2,0.1558,shot,throw-in-set-piece,right-foot,,a,sofascore,16363658
-9687467,,105,11,2026-11-21,45,222,Strand Larsen,,7.4,47.6,0.3505,shot,assisted,head,,a,sofascore,16363658
-9688211,,105,11,2026-11-21,62,222,Strand Larsen,,2.6,64.9,0.0247,shot,throw-in-set-piece,right-foot,,a,sofascore,16363658
-9688317,,105,11,2026-11-21,68,222,Strand Larsen,,4.9,52.1,0.3267,shot,assisted,right-foot,,a,sofascore,16363658
-9810388,,113,12,2026-11-29,37,222,Strand Larsen,,9.5,31.7,0.034,shot,assisted,left-foot,,h,sofascore,16363667
-9811709,,113,12,2026-11-29,90,222,Strand Larsen,,19.7,52.3,0.0955,shot,assisted,right-foot,,h,sofascore,16363667
-9876026,,124,13,2026-12-02,78,222,Strand Larsen,,2.0,59.7,0.0976,shot,corner,right-foot,,a,sofascore,16363680
-9876240,,124,13,2026-12-02,88,222,Strand Larsen,,21.2,34.2,0.0316,shot,assisted,right-foot,,a,sofascore,16363680
+9484089,,93,10,2026-11-08,32,222,Strand Larsen,,0.786,0.531,0.0724,shot,fast-break,right-foot,,h,sofascore,16363913
+9686557,,105,11,2026-11-21,13,222,Strand Larsen,,0.901,0.452,0.1558,shot,throw-in-set-piece,right-foot,,a,sofascore,16363658
+9687467,,105,11,2026-11-21,45,222,Strand Larsen,,0.926,0.476,0.3505,shot,assisted,head,,a,sofascore,16363658
+9688211,,105,11,2026-11-21,62,222,Strand Larsen,,0.974,0.649,0.0247,shot,throw-in-set-piece,right-foot,,a,sofascore,16363658
+9688317,,105,11,2026-11-21,68,222,Strand Larsen,,0.951,0.521,0.3267,shot,assisted,right-foot,,a,sofascore,16363658
+9810388,,113,12,2026-11-29,37,222,Strand Larsen,,0.905,0.317,0.034,shot,assisted,left-foot,,h,sofascore,16363667
+9811709,,113,12,2026-11-29,90,222,Strand Larsen,,0.803,0.523,0.0955,shot,assisted,right-foot,,h,sofascore,16363667
+9876026,,124,13,2026-12-02,78,222,Strand Larsen,,0.98,0.597,0.0976,shot,corner,right-foot,,a,sofascore,16363680
+9876240,,124,13,2026-12-02,88,222,Strand Larsen,,0.788,0.342,0.0316,shot,assisted,right-foot,,a,sofascore,16363680

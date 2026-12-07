@@ -3,4 +3,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 692051,31201,27,3,2026-09-05 11:30:00,7,593,Dedić,Anthony Elanga,0.95,0.343,0.1145,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31201
 692075,31201,27,3,2026-09-05 11:30:00,95,593,Dedić,,0.722,0.425,0.045,MissedShots,DirectFreekick,RightFoot,Standard,h,understat,31201
 698554,31239,54,6,2026-10-12 19:00:00,91,593,Dedić,Harvey Barnes,0.758,0.388,0.0188,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31239
-9389639,,89,9,2026-11-02,67,593,Dedić,,33.2,58.6,0.0158,shot,corner,right-foot,,h,sofascore,16363909
+9389639,,89,9,2026-11-02,67,593,Dedić,,0.668,0.586,0.0158,shot,corner,right-foot,,h,sofascore,16363909

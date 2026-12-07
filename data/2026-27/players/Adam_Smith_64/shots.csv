@@ -1,5 +1,5 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 692059,31201,27,3,2026-09-05 11:30:00,30,64,Smith,,0.728,0.411,0.0195,BlockedShot,OpenPlay,LeftFoot,None,a,understat,31201
 699563,31246,61,7,2026-10-18 13:00:00,31,64,Smith,,0.939,0.44,0.4977,MissedShots,OpenPlay,RightFoot,Rebound,h,understat,31246
-9483724,,96,10,2026-11-08,13,64,Smith,,23.5,68.1,0.0304,shot,fast-break,right-foot,,a,sofascore,16363916
-9875438,,122,13,2026-12-02,6,64,Smith,,11.6,59.7,0.0495,shot,assisted,right-foot,,h,sofascore,16363678
+9483724,,96,10,2026-11-08,13,64,Smith,,0.765,0.681,0.0304,shot,fast-break,right-foot,,a,sofascore,16363916
+9875438,,122,13,2026-12-02,6,64,Smith,,0.884,0.597,0.0495,shot,assisted,right-foot,,h,sofascore,16363678

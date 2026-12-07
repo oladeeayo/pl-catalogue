@@ -2,5 +2,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 688731,31185,2,1,2026-08-22 16:30:00,2,97,Jensen,,0.89,0.849,0.0487,BlockedShot,DirectFreekick,RightFoot,Standard,h,understat,31185
 688739,31185,2,1,2026-08-22 16:30:00,32,97,Jensen,,0.793,0.344,0.0387,SavedShot,OpenPlay,RightFoot,BallRecovery,h,understat,31185
 701182,31258,76,8,2026-10-25 14:00:00,57,97,Jensen,,0.845,0.766,0.0197,BlockedShot,OpenPlay,RightFoot,Tackle,a,understat,31258
-9337974,,83,9,2026-10-31,38,97,Jensen,,18.9,27.4,0.0447,shot,free-kick,right-foot,,h,sofascore,16363903
-9485700,,92,10,2026-11-08,90,97,Jensen,,19.1,30.7,0.053,shot,free-kick,right-foot,,a,sofascore,16363912
+9337974,,83,9,2026-10-31,38,97,Jensen,,0.811,0.274,0.0447,shot,free-kick,right-foot,,h,sofascore,16363903
+9485700,,92,10,2026-11-08,90,97,Jensen,,0.809,0.307,0.053,shot,free-kick,right-foot,,a,sofascore,16363912

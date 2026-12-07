@@ -12,14 +12,14 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700828,31255,73,8,2026-10-24 16:30:00,28,401,Marmoush,Andrew Robertson,0.888,0.543,0.3883,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31255
 700832,31255,73,8,2026-10-24 16:30:00,37,401,Marmoush,Sandro Tonali,0.805,0.521,0.0517,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31255
 700834,31255,73,8,2026-10-24 16:30:00,41,401,Marmoush,Mateus Fernandes,0.843,0.463,0.0245,MissedShots,OpenPlay,Head,Chipped,a,understat,31255
-9341378,,90,9,2026-10-31,41,401,Marmoush,,24.8,48.1,0.0299,shot,assisted,right-foot,,h,sofascore,16363910
-9342096,,90,9,2026-10-31,50,401,Marmoush,,10.5,44.0,0.0612,shot,assisted,head,,h,sofascore,16363910
-9342176,,90,9,2026-10-31,58,401,Marmoush,,25.1,55.8,0.0188,shot,assisted,right-foot,,h,sofascore,16363910
-9342466,,90,9,2026-10-31,68,401,Marmoush,,3.1,64.7,0.0296,shot,assisted,right-foot,,h,sofascore,16363910
-9463832,,97,10,2026-11-07,25,401,Marmoush,,15.3,47.4,0.1356,shot,fast-break,right-foot,,a,sofascore,16363917
-9464013,,97,10,2026-11-07,33,401,Marmoush,,6.4,39.1,0.0266,shot,corner,head,,a,sofascore,16363917
-9688324,,110,11,2026-11-21,72,401,Marmoush,,13.2,37.0,0.0428,shot,assisted,right-foot,,h,sofascore,16363663
-9810027,,120,12,2026-11-29,22,401,Marmoush,,19.7,28.0,0.0191,shot,assisted,right-foot,,a,sofascore,16363675
-9893354,,130,13,2026-12-03,14,401,Marmoush,,12.8,55.8,0.0538,shot,assisted,right-foot,,h,sofascore,16363693
-9893469,,130,13,2026-12-03,27,401,Marmoush,,20.7,68.9,0.014,shot,assisted,right-foot,,h,sofascore,16363693
-9893533,,130,13,2026-12-03,34,401,Marmoush,,4.8,67.7,0.0157,shot,corner,right-foot,,h,sofascore,16363693
+9341378,,90,9,2026-10-31,41,401,Marmoush,,0.752,0.481,0.0299,shot,assisted,right-foot,,h,sofascore,16363910
+9342096,,90,9,2026-10-31,50,401,Marmoush,,0.895,0.44,0.0612,shot,assisted,head,,h,sofascore,16363910
+9342176,,90,9,2026-10-31,58,401,Marmoush,,0.749,0.558,0.0188,shot,assisted,right-foot,,h,sofascore,16363910
+9342466,,90,9,2026-10-31,68,401,Marmoush,,0.969,0.647,0.0296,shot,assisted,right-foot,,h,sofascore,16363910
+9463832,,97,10,2026-11-07,25,401,Marmoush,,0.847,0.474,0.1356,shot,fast-break,right-foot,,a,sofascore,16363917
+9464013,,97,10,2026-11-07,33,401,Marmoush,,0.936,0.391,0.0266,shot,corner,head,,a,sofascore,16363917
+9688324,,110,11,2026-11-21,72,401,Marmoush,,0.868,0.37,0.0428,shot,assisted,right-foot,,h,sofascore,16363663
+9810027,,120,12,2026-11-29,22,401,Marmoush,,0.803,0.28,0.0191,shot,assisted,right-foot,,a,sofascore,16363675
+9893354,,130,13,2026-12-03,14,401,Marmoush,,0.872,0.558,0.0538,shot,assisted,right-foot,,h,sofascore,16363693
+9893469,,130,13,2026-12-03,27,401,Marmoush,,0.793,0.689,0.014,shot,assisted,right-foot,,h,sofascore,16363693
+9893533,,130,13,2026-12-03,34,401,Marmoush,,0.952,0.677,0.0157,shot,corner,right-foot,,h,sofascore,16363693

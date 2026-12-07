@@ -5,6 +5,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 696441,31225,44,5,2026-09-20 13:00:00,5,644,Timber,Takehiro Tomiyasu,0.78,0.252,0.0187,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31225
 696449,31225,44,5,2026-09-20 13:00:00,31,644,Timber,,0.87,0.528,0.0932,BlockedShot,OpenPlay,RightFoot,Dispossessed,a,understat,31225
 697927,31236,55,6,2026-10-11 13:00:00,10,644,Timber,Daichi Kamada,0.819,0.528,0.0985,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31236
-9484315,,93,10,2026-11-08,41,644,Timber,,13.1,35.2,0.0525,shot,assisted,right-foot,,h,sofascore,16363913
-9484323,,93,10,2026-11-08,42,644,Timber,,24.0,41.5,0.0415,shot,assisted,right-foot,,h,sofascore,16363913
-9484657,,93,10,2026-11-08,46,644,Timber,,30.9,51.3,0.0165,shot,assisted,right-foot,,h,sofascore,16363913
+9484315,,93,10,2026-11-08,41,644,Timber,,0.869,0.352,0.0525,shot,assisted,right-foot,,h,sofascore,16363913
+9484323,,93,10,2026-11-08,42,644,Timber,,0.76,0.415,0.0415,shot,assisted,right-foot,,h,sofascore,16363913
+9484657,,93,10,2026-11-08,46,644,Timber,,0.691,0.513,0.0165,shot,assisted,right-foot,,h,sofascore,16363913

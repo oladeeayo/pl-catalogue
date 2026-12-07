@@ -4,5 +4,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699024,31243,67,7,2026-10-17 14:00:00,5,390,Rúben,Phil Foden,0.944,0.529,0.0807,MissedShots,SetPiece,Head,Aerial,h,understat,31243
 699025,31243,67,7,2026-10-17 14:00:00,16,390,Rúben,Mateo Kovacic,0.727,0.486,0.0151,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31243
 699035,31243,67,7,2026-10-17 14:00:00,42,390,Rúben,Marc Guehi,0.737,0.557,0.0232,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31243
-9684070,,108,11,2026-11-21,9,390,Rúben,,10.1,57.7,0.0157,shot,corner,head,,h,sofascore,16363661
-9684475,,108,11,2026-11-21,42,390,Rúben,,2.9,49.9,0.3933,shot,corner,head,,h,sofascore,16363661
+9684070,,108,11,2026-11-21,9,390,Rúben,,0.899,0.577,0.0157,shot,corner,head,,h,sofascore,16363661
+9684475,,108,11,2026-11-21,42,390,Rúben,,0.971,0.499,0.3933,shot,corner,head,,h,sofascore,16363661

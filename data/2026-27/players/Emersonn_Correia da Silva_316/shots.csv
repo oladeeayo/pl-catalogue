@@ -13,11 +13,11 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699029,31243,67,7,2026-10-17 14:00:00,28,316,Emersonn,Christian Walton,0.726,0.51,0.0141,MissedShots,OpenPlay,RightFoot,Aerial,a,understat,31243
 699038,31243,67,7,2026-10-17 14:00:00,54,316,Emersonn,Leif Davis,0.966,0.584,0.2384,MissedShots,FromCorner,Head,Cross,a,understat,31243
 699042,31243,67,7,2026-10-17 14:00:00,66,316,Emersonn,Exequiel Palacios,0.893,0.311,0.0901,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31243
-9337812,,86,9,2026-10-31,21,316,Emersonn,,5.7,42.7,0.0687,shot,corner,head,,a,sofascore,16363906
-9338914,,86,9,2026-10-31,55,316,Emersonn,,10.2,37.7,0.126,shot,assisted,left-foot,,a,sofascore,16363906
-9483699,,96,10,2026-11-08,11,316,Emersonn,,23.1,48.5,0.0314,shot,assisted,right-foot,,h,sofascore,16363916
-9483750,,96,10,2026-11-08,15,316,Emersonn,,13.9,39.1,0.0079,shot,set-piece,head,,h,sofascore,16363916
-9795462,,116,12,2026-11-28,18,316,Emersonn,,8.0,43.9,0.1569,shot,corner,left-foot,,h,sofascore,16363670
-9795862,,116,12,2026-11-28,31,316,Emersonn,,10.8,55.8,0.1013,shot,regular,right-foot,,h,sofascore,16363670
-9856206,,125,13,2026-12-01,15,316,Emersonn,,5.7,47.2,0.4744,shot,assisted,head,,a,sofascore,16363682
-9911411,,136,14,2026-12-05,72,316,Emersonn,,13.0,42.4,0.0342,shot,assisted,head,,a,sofascore,16363703
+9337812,,86,9,2026-10-31,21,316,Emersonn,,0.943,0.427,0.0687,shot,corner,head,,a,sofascore,16363906
+9338914,,86,9,2026-10-31,55,316,Emersonn,,0.898,0.377,0.126,shot,assisted,left-foot,,a,sofascore,16363906
+9483699,,96,10,2026-11-08,11,316,Emersonn,,0.769,0.485,0.0314,shot,assisted,right-foot,,h,sofascore,16363916
+9483750,,96,10,2026-11-08,15,316,Emersonn,,0.861,0.391,0.0079,shot,set-piece,head,,h,sofascore,16363916
+9795462,,116,12,2026-11-28,18,316,Emersonn,,0.92,0.439,0.1569,shot,corner,left-foot,,h,sofascore,16363670
+9795862,,116,12,2026-11-28,31,316,Emersonn,,0.892,0.558,0.1013,shot,regular,right-foot,,h,sofascore,16363670
+9856206,,125,13,2026-12-01,15,316,Emersonn,,0.943,0.472,0.4744,shot,assisted,head,,a,sofascore,16363682
+9911411,,136,14,2026-12-05,72,316,Emersonn,,0.87,0.424,0.0342,shot,assisted,head,,a,sofascore,16363703

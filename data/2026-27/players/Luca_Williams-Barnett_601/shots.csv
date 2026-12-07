@@ -1,7 +1,7 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
-9686556,,110,11,2026-11-21,15,601,Williams-Barnett,,6.6,45.8,0.3517,shot,assisted,left-foot,,h,sofascore,16363663
-9687451,,110,11,2026-11-21,45,601,Williams-Barnett,,3.6,41.4,0.2229,shot,assisted,head,,h,sofascore,16363663
-9687455,,110,11,2026-11-21,45,601,Williams-Barnett,,3.6,46.2,0.237,shot,assisted,right-foot,,h,sofascore,16363663
-9894219,,130,13,2026-12-03,79,601,Williams-Barnett,,14.2,24.7,0.0348,shot,assisted,right-foot,,h,sofascore,16363693
-9932875,,140,14,2026-12-06,53,601,Williams-Barnett,,8.0,49.5,0.1196,shot,assisted,right-foot,,h,sofascore,16363708
-9933481,,140,14,2026-12-06,67,601,Williams-Barnett,,7.5,50.9,0.1709,shot,regular,right-foot,,h,sofascore,16363708
+9686556,,110,11,2026-11-21,15,601,Williams-Barnett,,0.934,0.458,0.3517,shot,assisted,left-foot,,h,sofascore,16363663
+9687451,,110,11,2026-11-21,45,601,Williams-Barnett,,0.964,0.414,0.2229,shot,assisted,head,,h,sofascore,16363663
+9687455,,110,11,2026-11-21,45,601,Williams-Barnett,,0.964,0.462,0.237,shot,assisted,right-foot,,h,sofascore,16363663
+9894219,,130,13,2026-12-03,79,601,Williams-Barnett,,0.858,0.247,0.0348,shot,assisted,right-foot,,h,sofascore,16363693
+9932875,,140,14,2026-12-06,53,601,Williams-Barnett,,0.92,0.495,0.1196,shot,assisted,right-foot,,h,sofascore,16363708
+9933481,,140,14,2026-12-06,67,601,Williams-Barnett,,0.925,0.509,0.1709,shot,regular,right-foot,,h,sofascore,16363708

@@ -1,5 +1,5 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 692870,31208,30,3,2026-09-06 13:00:00,65,423,Shaw,Bruno Fernandes,0.808,0.531,0.0382,MissedShots,FromCorner,RightFoot,Pass,a,understat,31208
 696667,31229,50,5,2026-09-20 15:30:00,30,423,Shaw,,0.734,0.584,0.0147,BlockedShot,FromCorner,LeftFoot,None,a,understat,31229
-9875766,,129,13,2026-12-02,33,423,Shaw,,14.8,35.6,0.0692,shot,assisted,left-foot,,a,sofascore,16363691
-9877272,,129,13,2026-12-02,88,423,Shaw,,5.0,47.6,0.5261,shot,assisted,head,,a,sofascore,16363691
+9875766,,129,13,2026-12-02,33,423,Shaw,,0.852,0.356,0.0692,shot,assisted,left-foot,,a,sofascore,16363691
+9877272,,129,13,2026-12-02,88,423,Shaw,,0.95,0.476,0.5261,shot,assisted,head,,a,sofascore,16363691

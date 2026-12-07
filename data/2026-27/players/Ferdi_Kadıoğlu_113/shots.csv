@@ -4,5 +4,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 692300,31206,23,3,2026-09-05 14:00:00,64,113,F.Kadıoğlu,,0.845,0.458,0.0616,SavedShot,SetPiece,RightFoot,Rebound,h,understat,31206
 695939,31224,42,5,2026-09-19 14:00:00,2,113,F.Kadıoğlu,,0.76,0.398,0.0203,MissedShots,OpenPlay,LeftFoot,None,h,understat,31224
 699542,31245,63,7,2026-10-18 13:00:00,37,113,F.Kadıoğlu,Pascal Groß,0.773,0.344,0.0213,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31245
-9875662,,122,13,2026-12-02,20,113,F.Kadıoğlu,,18.3,50.8,0.0627,shot,regular,right-foot,,a,sofascore,16363678
-9913434,,139,14,2026-12-05,44,113,F.Kadıoğlu,,26.0,67.5,0.0159,shot,assisted,right-foot,,a,sofascore,16363707
+9875662,,122,13,2026-12-02,20,113,F.Kadıoğlu,,0.817,0.508,0.0627,shot,regular,right-foot,,a,sofascore,16363678
+9913434,,139,14,2026-12-05,44,113,F.Kadıoğlu,,0.74,0.675,0.0159,shot,assisted,right-foot,,a,sofascore,16363707

@@ -10,8 +10,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699069,31241,65,7,2026-10-17 14:00:00,73,264,Bobb,,0.905,0.654,0.0733,MissedShots,OpenPlay,LeftFoot,Rebound,h,understat,31241
 699070,31241,65,7,2026-10-17 14:00:00,77,264,Bobb,Antonee Robinson,0.759,0.406,0.0189,MissedShots,OpenPlay,LeftFoot,HeadPass,h,understat,31241
 700648,31253,74,8,2026-10-24 14:00:00,79,264,Bobb,Joshua King,0.917,0.336,0.0491,Goal,FromCorner,LeftFoot,TakeOn,a,understat,31253
-9344360,,81,9,2026-10-31,32,264,Bobb,,10.2,53.2,0.3706,shot,fast-break,right-foot,,a,sofascore,16363901
-9345159,,81,9,2026-10-31,61,264,Bobb,,10.2,68.5,0.0281,shot,assisted,left-foot,,a,sofascore,16363901
-9466215,,95,10,2026-11-07,14,264,Bobb,,9.8,66.4,0.0685,shot,regular,left-foot,,h,sofascore,16363915
-9466377,,95,10,2026-11-07,24,264,Bobb,,13.6,67.3,0.0246,shot,assisted,left-foot,,h,sofascore,16363915
-9684497,,108,11,2026-11-21,44,264,Bobb,,4.4,62.2,0.2957,shot,regular,left-foot,,a,sofascore,16363661
+9344360,,81,9,2026-10-31,32,264,Bobb,,0.898,0.532,0.3706,shot,fast-break,right-foot,,a,sofascore,16363901
+9345159,,81,9,2026-10-31,61,264,Bobb,,0.898,0.685,0.0281,shot,assisted,left-foot,,a,sofascore,16363901
+9466215,,95,10,2026-11-07,14,264,Bobb,,0.902,0.664,0.0685,shot,regular,left-foot,,h,sofascore,16363915
+9466377,,95,10,2026-11-07,24,264,Bobb,,0.864,0.673,0.0246,shot,assisted,left-foot,,h,sofascore,16363915
+9684497,,108,11,2026-11-21,44,264,Bobb,,0.956,0.622,0.2957,shot,regular,left-foot,,a,sofascore,16363661

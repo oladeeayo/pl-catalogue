@@ -10,4 +10,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697955,31236,55,6,2026-10-11 13:00:00,73,588,Khalaili,Adam Wharton,0.949,0.507,0.0792,MissedShots,FromCorner,Head,Aerial,h,understat,31236
 699535,31245,63,7,2026-10-18 13:00:00,11,588,Khalaili,Jaydee Canvot,0.883,0.256,0.0306,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31245
 699543,31245,63,7,2026-10-18 13:00:00,43,588,Khalaili,Chris Richards,0.937,0.35,0.0175,MissedShots,OpenPlay,Head,Pass,a,understat,31245
-9687504,,105,11,2026-11-21,45,588,Khalaili,,9.9,67.1,0.0383,shot,regular,right-foot,,a,sofascore,16363658
+9687504,,105,11,2026-11-21,45,588,Khalaili,,0.901,0.671,0.0383,shot,regular,right-foot,,a,sofascore,16363658

@@ -3,9 +3,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 688623,31183,5,1,2026-08-22 14:00:00,46,534,Hume,Reinildo,0.918,0.384,0.0338,MissedShots,OpenPlay,Head,Cross,a,understat,31183
 696495,31222,45,5,2026-09-20 13:00:00,90,534,Hume,Enzo Le Fée,0.937,0.564,0.0973,MissedShots,FromCorner,Head,Cross,a,understat,31222
 699581,31246,61,7,2026-10-18 13:00:00,79,534,Hume,,0.855,0.342,0.0427,MissedShots,SetPiece,RightFoot,None,a,understat,31246
-9337399,,85,9,2026-10-31,16,534,Hume,,14.3,57.9,0.1195,shot,corner,right-foot,,a,sofascore,16363905
-9483741,,100,10,2026-11-08,13,534,Hume,,12.6,54.0,0.0785,shot,assisted,left-foot,,h,sofascore,16363920
-9484144,,100,10,2026-11-08,32,534,Hume,,9.2,59.5,0.1764,shot,throw-in-set-piece,left-foot,,h,sofascore,16363920
-9688491,,101,11,2026-11-21,80,534,Hume,,21.7,58.4,0.0365,shot,set-piece,left-foot,,a,sofascore,16363654
-9810542,,120,12,2026-11-29,44,534,Hume,,12.8,67.1,0.0369,shot,set-piece,right-foot,,h,sofascore,16363675
-9927388,,138,14,2026-12-06,45,534,Hume,,11.5,50.0,0.7884,shot,penalty,right-foot,,a,sofascore,16363706
+9337399,,85,9,2026-10-31,16,534,Hume,,0.857,0.579,0.1195,shot,corner,right-foot,,a,sofascore,16363905
+9483741,,100,10,2026-11-08,13,534,Hume,,0.874,0.54,0.0785,shot,assisted,left-foot,,h,sofascore,16363920
+9484144,,100,10,2026-11-08,32,534,Hume,,0.908,0.595,0.1764,shot,throw-in-set-piece,left-foot,,h,sofascore,16363920
+9688491,,101,11,2026-11-21,80,534,Hume,,0.783,0.584,0.0365,shot,set-piece,left-foot,,a,sofascore,16363654
+9810542,,120,12,2026-11-29,44,534,Hume,,0.872,0.671,0.0369,shot,set-piece,right-foot,,h,sofascore,16363675
+9927388,,138,14,2026-12-06,45,534,Hume,,0.885,0.5,0.7884,shot,penalty,right-foot,,a,sofascore,16363706

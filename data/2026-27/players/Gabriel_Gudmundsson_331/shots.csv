@@ -2,6 +2,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697112,31230,51,6,2026-10-10 11:30:00,43,331,Gudmundsson,Jayden Bogle,0.974,0.654,0.0254,SavedShot,OpenPlay,LeftFoot,Cross,a,understat,31230
 697120,31230,51,6,2026-10-10 11:30:00,63,331,Gudmundsson,,0.716,0.482,0.0103,MissedShots,OpenPlay,LeftFoot,Aerial,a,understat,31230
 701526,31259,80,8,2026-10-25 16:30:00,50,331,Gudmundsson,,0.874,0.675,0.0496,MissedShots,OpenPlay,RightFoot,None,a,understat,31259
-9687410,,104,11,2026-11-21,44,331,Gudmundsson,,14.8,33.5,0.04,shot,assisted,right-foot,,a,sofascore,16363657
-9687751,,104,11,2026-11-21,46,331,Gudmundsson,,17.8,34.6,0.0377,shot,regular,left-foot,,a,sofascore,16363657
-9909743,,136,14,2026-12-05,2,331,Gudmundsson,,18.4,34.8,0.0397,shot,assisted,left-foot,,h,sofascore,16363703
+9687410,,104,11,2026-11-21,44,331,Gudmundsson,,0.852,0.335,0.04,shot,assisted,right-foot,,a,sofascore,16363657
+9687751,,104,11,2026-11-21,46,331,Gudmundsson,,0.822,0.346,0.0377,shot,regular,left-foot,,a,sofascore,16363657
+9909743,,136,14,2026-12-05,2,331,Gudmundsson,,0.816,0.348,0.0397,shot,assisted,left-foot,,h,sofascore,16363703

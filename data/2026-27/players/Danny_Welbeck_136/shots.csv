@@ -1,6 +1,6 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
-9484994,,100,10,2026-11-08,65,136,Welbeck,,11.0,51.1,0.0577,shot,set-piece,head,,a,sofascore,16363920
-9485703,,100,10,2026-11-08,90,136,Welbeck,,8.5,50.7,0.0843,shot,set-piece,head,,a,sofascore,16363920
-9688500,,104,11,2026-11-21,76,136,Welbeck,,3.9,40.3,0.0686,shot,corner,head,,h,sofascore,16363657
-9876223,,124,13,2026-12-02,83,136,Welbeck,,2.6,59.2,0.0857,shot,corner,head,,h,sofascore,16363680
-9908078,,134,14,2026-12-05,20,136,Welbeck,,4.9,62.4,0.0754,shot,regular,right-foot,,h,sofascore,16363701
+9484994,,100,10,2026-11-08,65,136,Welbeck,,0.89,0.511,0.0577,shot,set-piece,head,,a,sofascore,16363920
+9485703,,100,10,2026-11-08,90,136,Welbeck,,0.915,0.507,0.0843,shot,set-piece,head,,a,sofascore,16363920
+9688500,,104,11,2026-11-21,76,136,Welbeck,,0.961,0.403,0.0686,shot,corner,head,,h,sofascore,16363657
+9876223,,124,13,2026-12-02,83,136,Welbeck,,0.974,0.592,0.0857,shot,corner,head,,h,sofascore,16363680
+9908078,,134,14,2026-12-05,20,136,Welbeck,,0.951,0.624,0.0754,shot,regular,right-foot,,h,sofascore,16363701

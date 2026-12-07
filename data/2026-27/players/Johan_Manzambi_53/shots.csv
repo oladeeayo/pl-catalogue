@@ -14,17 +14,17 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699269,31244,68,7,2026-10-17 16:30:00,35,53,Manzambi,João Gomes,0.943,0.546,0.4279,Goal,OpenPlay,Head,Cross,a,understat,31244
 699272,31244,68,7,2026-10-17 16:30:00,53,53,Manzambi,,0.877,0.309,0.0607,BlockedShot,OpenPlay,LeftFoot,None,a,understat,31244
 700398,31251,72,8,2026-10-24 11:30:00,33,53,Manzambi,,0.811,0.669,0.0873,MissedShots,DirectFreekick,RightFoot,Standard,h,understat,31251
-9343911,,81,9,2026-10-31,7,53,Manzambi,,15.7,39.9,0.0779,shot,regular,right-foot,,h,sofascore,16363901
-9344381,,81,9,2026-10-31,35,53,Manzambi,,23.5,32.7,0.021,shot,assisted,right-foot,,h,sofascore,16363901
-9488187,,98,10,2026-11-08,60,53,Manzambi,,17.3,43.6,0.072,shot,fast-break,right-foot,,a,sofascore,16363918
-9686316,,101,11,2026-11-21,5,53,Manzambi,,4.9,57.3,0.0926,shot,corner,head,,h,sofascore,16363654
-9686620,,101,11,2026-11-21,19,53,Manzambi,,24.7,57.7,0.0434,shot,fast-break,right-foot,,h,sofascore,16363654
-9795416,,116,12,2026-11-28,14,53,Manzambi,,8.8,31.3,0.0402,shot,corner,left-foot,,a,sofascore,16363670
-9795736,,116,12,2026-11-28,25,53,Manzambi,,27.9,55.8,0.0189,shot,assisted,right-foot,,a,sofascore,16363670
-9796603,,116,12,2026-11-28,72,53,Manzambi,,23.2,43.6,0.0595,shot,assisted,left-foot,,a,sofascore,16363670
-9796707,,116,12,2026-11-28,79,53,Manzambi,,22.2,35.0,0.0218,shot,assisted,right-foot,,a,sofascore,16363670
-9796772,,116,12,2026-11-28,87,53,Manzambi,,18.8,49.8,0.0459,shot,assisted,right-foot,,a,sofascore,16363670
-9875358,,121,13,2026-12-02,4,53,Manzambi,,11.3,66.9,0.1401,shot,regular,right-foot,,h,sofascore,16363676
-9875649,,121,13,2026-12-02,18,53,Manzambi,,7.7,45.0,0.1307,shot,corner,right-foot,,h,sofascore,16363676
-9876921,,121,13,2026-12-02,68,53,Manzambi,,19.4,48.1,0.0965,shot,fast-break,right-foot,,h,sofascore,16363676
-9910416,,131,14,2026-12-05,26,53,Manzambi,,17.0,69.5,0.0317,shot,assisted,right-foot,,h,sofascore,16363695
+9343911,,81,9,2026-10-31,7,53,Manzambi,,0.843,0.399,0.0779,shot,regular,right-foot,,h,sofascore,16363901
+9344381,,81,9,2026-10-31,35,53,Manzambi,,0.765,0.327,0.021,shot,assisted,right-foot,,h,sofascore,16363901
+9488187,,98,10,2026-11-08,60,53,Manzambi,,0.827,0.436,0.072,shot,fast-break,right-foot,,a,sofascore,16363918
+9686316,,101,11,2026-11-21,5,53,Manzambi,,0.951,0.573,0.0926,shot,corner,head,,h,sofascore,16363654
+9686620,,101,11,2026-11-21,19,53,Manzambi,,0.753,0.577,0.0434,shot,fast-break,right-foot,,h,sofascore,16363654
+9795416,,116,12,2026-11-28,14,53,Manzambi,,0.912,0.313,0.0402,shot,corner,left-foot,,a,sofascore,16363670
+9795736,,116,12,2026-11-28,25,53,Manzambi,,0.721,0.558,0.0189,shot,assisted,right-foot,,a,sofascore,16363670
+9796603,,116,12,2026-11-28,72,53,Manzambi,,0.768,0.436,0.0595,shot,assisted,left-foot,,a,sofascore,16363670
+9796707,,116,12,2026-11-28,79,53,Manzambi,,0.778,0.35,0.0218,shot,assisted,right-foot,,a,sofascore,16363670
+9796772,,116,12,2026-11-28,87,53,Manzambi,,0.812,0.498,0.0459,shot,assisted,right-foot,,a,sofascore,16363670
+9875358,,121,13,2026-12-02,4,53,Manzambi,,0.887,0.669,0.1401,shot,regular,right-foot,,h,sofascore,16363676
+9875649,,121,13,2026-12-02,18,53,Manzambi,,0.923,0.45,0.1307,shot,corner,right-foot,,h,sofascore,16363676
+9876921,,121,13,2026-12-02,68,53,Manzambi,,0.806,0.481,0.0965,shot,fast-break,right-foot,,h,sofascore,16363676
+9910416,,131,14,2026-12-05,26,53,Manzambi,,0.83,0.695,0.0317,shot,assisted,right-foot,,h,sofascore,16363695

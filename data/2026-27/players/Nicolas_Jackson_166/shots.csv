@@ -18,17 +18,17 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700391,31251,72,8,2026-10-24 11:30:00,5,166,N.Jackson,John McGinn,0.939,0.658,0.1233,Goal,OpenPlay,RightFoot,TakeOn,h,understat,31251
 700394,31251,72,8,2026-10-24 11:30:00,18,166,N.Jackson,,0.771,0.372,0.0652,MissedShots,OpenPlay,RightFoot,None,h,understat,31251
 700405,31251,72,8,2026-10-24 11:30:00,59,166,N.Jackson,Ibrahim Mbaye,0.845,0.457,0.0817,Goal,OpenPlay,RightFoot,Pass,h,understat,31251
-9344612,,81,9,2026-10-31,39,166,N.Jackson,,8.6,43.4,0.2889,shot,assisted,right-foot,,h,sofascore,16363901
-9345011,,81,9,2026-10-31,49,166,N.Jackson,,15.6,32.7,0.0375,shot,assisted,right-foot,,h,sofascore,16363901
-9486410,,98,10,2026-11-08,4,166,N.Jackson,,2.7,51.3,0.8831,shot,set-piece,right-foot,,a,sofascore,16363918
-9488006,,98,10,2026-11-08,53,166,N.Jackson,,2.7,49.2,0.4125,shot,set-piece,left-foot,,a,sofascore,16363918
-9687953,,101,11,2026-11-21,59,166,N.Jackson,,15.0,42.7,0.099,shot,regular,right-foot,,h,sofascore,16363654
-9795263,,116,12,2026-11-28,6,166,N.Jackson,,19.2,65.4,0.0374,shot,assisted,right-foot,,a,sofascore,16363670
-9796042,,116,12,2026-11-28,45,166,N.Jackson,,14.4,40.9,0.2348,shot,fast-break,left-foot,,a,sofascore,16363670
-9796338,,116,12,2026-11-28,47,166,N.Jackson,,20.1,51.1,0.0351,shot,assisted,right-foot,,a,sofascore,16363670
-9875659,,121,13,2026-12-02,19,166,N.Jackson,,13.6,62.2,0.0845,shot,assisted,right-foot,,h,sofascore,16363676
-9875878,,121,13,2026-12-02,37,166,N.Jackson,,13.4,51.4,0.0549,shot,assisted,right-foot,,h,sofascore,16363676
-9876770,,121,13,2026-12-02,60,166,N.Jackson,,19.2,65.4,0.0365,shot,assisted,left-foot,,h,sofascore,16363676
-9910059,,131,14,2026-12-05,19,166,N.Jackson,,24.6,46.3,0.022,shot,assisted,right-foot,,h,sofascore,16363695
-9910119,,131,14,2026-12-05,23,166,N.Jackson,,11.6,64.0,0.0384,shot,throw-in-set-piece,right-foot,,h,sofascore,16363695
-9910991,,131,14,2026-12-05,51,166,N.Jackson,,7.4,44.0,0.1099,shot,regular,left-foot,,h,sofascore,16363695
+9344612,,81,9,2026-10-31,39,166,N.Jackson,,0.914,0.434,0.2889,shot,assisted,right-foot,,h,sofascore,16363901
+9345011,,81,9,2026-10-31,49,166,N.Jackson,,0.844,0.327,0.0375,shot,assisted,right-foot,,h,sofascore,16363901
+9486410,,98,10,2026-11-08,4,166,N.Jackson,,0.973,0.513,0.8831,shot,set-piece,right-foot,,a,sofascore,16363918
+9488006,,98,10,2026-11-08,53,166,N.Jackson,,0.973,0.492,0.4125,shot,set-piece,left-foot,,a,sofascore,16363918
+9687953,,101,11,2026-11-21,59,166,N.Jackson,,0.85,0.427,0.099,shot,regular,right-foot,,h,sofascore,16363654
+9795263,,116,12,2026-11-28,6,166,N.Jackson,,0.808,0.654,0.0374,shot,assisted,right-foot,,a,sofascore,16363670
+9796042,,116,12,2026-11-28,45,166,N.Jackson,,0.856,0.409,0.2348,shot,fast-break,left-foot,,a,sofascore,16363670
+9796338,,116,12,2026-11-28,47,166,N.Jackson,,0.799,0.511,0.0351,shot,assisted,right-foot,,a,sofascore,16363670
+9875659,,121,13,2026-12-02,19,166,N.Jackson,,0.864,0.622,0.0845,shot,assisted,right-foot,,h,sofascore,16363676
+9875878,,121,13,2026-12-02,37,166,N.Jackson,,0.866,0.514,0.0549,shot,assisted,right-foot,,h,sofascore,16363676
+9876770,,121,13,2026-12-02,60,166,N.Jackson,,0.808,0.654,0.0365,shot,assisted,left-foot,,h,sofascore,16363676
+9910059,,131,14,2026-12-05,19,166,N.Jackson,,0.754,0.463,0.022,shot,assisted,right-foot,,h,sofascore,16363695
+9910119,,131,14,2026-12-05,23,166,N.Jackson,,0.884,0.64,0.0384,shot,throw-in-set-piece,right-foot,,h,sofascore,16363695
+9910991,,131,14,2026-12-05,51,166,N.Jackson,,0.926,0.44,0.1099,shot,regular,left-foot,,h,sofascore,16363695

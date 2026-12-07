@@ -11,9 +11,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699064,31241,65,7,2026-10-17 14:00:00,57,261,Iwobi,Gonzalo García,0.891,0.505,0.3699,SavedShot,OpenPlay,RightFoot,HeadPass,h,understat,31241
 699066,31241,65,7,2026-10-17 14:00:00,69,261,Iwobi,Oscar Bobb,0.784,0.741,0.0192,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31241
 700634,31253,74,8,2026-10-24 14:00:00,17,261,Iwobi,,0.896,0.619,0.0732,MissedShots,OpenPlay,RightFoot,Rebound,a,understat,31253
-9343890,,81,9,2026-10-31,5,261,Iwobi,,12.8,51.9,0.2822,shot,fast-break,right-foot,,a,sofascore,16363901
-9345177,,81,9,2026-10-31,63,261,Iwobi,,6.7,48.5,0.2437,shot,regular,head,,a,sofascore,16363901
-9345277,,81,9,2026-10-31,75,261,Iwobi,,11.9,40.5,0.1027,shot,fast-break,right-foot,,a,sofascore,16363901
-9893619,,130,13,2026-12-03,47,261,Iwobi,,8.8,51.7,0.1307,shot,assisted,head,,a,sofascore,16363693
-9893621,,130,13,2026-12-03,48,261,Iwobi,,25.9,35.2,0.0262,shot,assisted,right-foot,,a,sofascore,16363693
-9928319,,135,14,2026-12-06,80,261,Iwobi,,13.7,42.1,0.178,shot,assisted,left-foot,,a,sofascore,16363702
+9343890,,81,9,2026-10-31,5,261,Iwobi,,0.872,0.519,0.2822,shot,fast-break,right-foot,,a,sofascore,16363901
+9345177,,81,9,2026-10-31,63,261,Iwobi,,0.933,0.485,0.2437,shot,regular,head,,a,sofascore,16363901
+9345277,,81,9,2026-10-31,75,261,Iwobi,,0.881,0.405,0.1027,shot,fast-break,right-foot,,a,sofascore,16363901
+9893619,,130,13,2026-12-03,47,261,Iwobi,,0.912,0.517,0.1307,shot,assisted,head,,a,sofascore,16363693
+9893621,,130,13,2026-12-03,48,261,Iwobi,,0.741,0.352,0.0262,shot,assisted,right-foot,,a,sofascore,16363693
+9928319,,135,14,2026-12-06,80,261,Iwobi,,0.863,0.421,0.178,shot,assisted,left-foot,,a,sofascore,16363702

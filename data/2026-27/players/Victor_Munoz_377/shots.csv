@@ -11,9 +11,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699013,31242,62,7,2026-10-17 14:00:00,61,377,Munoz,Florian Wirtz,0.88,0.343,0.184,Goal,OpenPlay,LeftFoot,TakeOn,a,understat,31242
 699014,31242,62,7,2026-10-17 14:00:00,64,377,Munoz,,0.893,0.385,0.0549,MissedShots,FromCorner,LeftFoot,BallTouch,a,understat,31242
 699018,31242,62,7,2026-10-17 14:00:00,71,377,Munoz,Treymaurice Nyoni,0.78,0.61,0.0244,SavedShot,SetPiece,RightFoot,Pass,a,understat,31242
-9363324,,87,9,2026-11-01,90,377,Munoz,,10.2,70.1,0.0202,shot,assisted,right-foot,,h,sofascore,16363907
-9704923,,107,11,2026-11-22,82,377,Munoz,,9.2,41.9,0.532,shot,assisted,right-foot,,h,sofascore,16363660
-9874687,,127,13,2026-12-02,8,377,Munoz,,9.8,65.4,0.0896,shot,assisted,left-foot,,h,sofascore,16363687
-9875070,,127,13,2026-12-02,25,377,Munoz,,9.9,59.5,0.0839,shot,assisted,left-foot,,h,sofascore,16363687
-9875203,,127,13,2026-12-02,37,377,Munoz,,8.6,64.0,0.1169,shot,assisted,right-foot,,h,sofascore,16363687
-9908286,,134,14,2026-12-05,42,377,Munoz,,6.9,40.9,0.0982,shot,assisted,left-foot,,a,sofascore,16363701
+9363324,,87,9,2026-11-01,90,377,Munoz,,0.898,0.701,0.0202,shot,assisted,right-foot,,h,sofascore,16363907
+9704923,,107,11,2026-11-22,82,377,Munoz,,0.908,0.419,0.532,shot,assisted,right-foot,,h,sofascore,16363660
+9874687,,127,13,2026-12-02,8,377,Munoz,,0.902,0.654,0.0896,shot,assisted,left-foot,,h,sofascore,16363687
+9875070,,127,13,2026-12-02,25,377,Munoz,,0.901,0.595,0.0839,shot,assisted,left-foot,,h,sofascore,16363687
+9875203,,127,13,2026-12-02,37,377,Munoz,,0.914,0.64,0.1169,shot,assisted,right-foot,,h,sofascore,16363687
+9908286,,134,14,2026-12-05,42,377,Munoz,,0.931,0.409,0.0982,shot,assisted,left-foot,,a,sofascore,16363701

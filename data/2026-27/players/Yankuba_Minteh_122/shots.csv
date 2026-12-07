@@ -1,3 +1,3 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
-9811514,,112,12,2026-11-29,76,122,Minteh,,20.1,44.2,0.0579,shot,assisted,left-foot,,h,sofascore,16363666
-9913972,,139,14,2026-12-05,69,122,Minteh,,8.8,30.9,0.0847,shot,fast-break,right-foot,,a,sofascore,16363707
+9811514,,112,12,2026-11-29,76,122,Minteh,,0.799,0.442,0.0579,shot,assisted,left-foot,,h,sofascore,16363666
+9913972,,139,14,2026-12-05,69,122,Minteh,,0.912,0.309,0.0847,shot,fast-break,right-foot,,a,sofascore,16363707

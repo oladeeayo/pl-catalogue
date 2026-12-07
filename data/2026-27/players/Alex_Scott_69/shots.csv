@@ -6,7 +6,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 693950,31210,32,4,2026-09-12 14:00:00,50,69,Scott,Evanilson,0.902,0.345,0.2926,MissedShots,OpenPlay,RightFoot,Chipped,h,understat,31210
 696436,31228,49,5,2026-09-20 13:00:00,86,69,Scott,David Brooks,0.809,0.6,0.0261,BlockedShot,OpenPlay,RightFoot,TakeOn,h,understat,31228
 696437,31228,49,5,2026-09-20 13:00:00,89,69,Scott,,0.73,0.493,0.0517,MissedShots,DirectFreekick,RightFoot,Standard,h,understat,31228
-9688783,,102,11,2026-11-21,90,69,Scott,,14.2,54.4,0.0706,shot,assisted,right-foot,,h,sofascore,16363655
-9811726,,115,12,2026-11-29,90,69,Scott,,15.0,43.6,0.1074,shot,assisted,right-foot,,a,sofascore,16363669
-9910084,,132,14,2026-12-05,21,69,Scott,,4.1,57.7,0.0891,shot,corner,head,,h,sofascore,16363698
-9910784,,132,14,2026-12-05,45,69,Scott,,10.4,73.8,0.0214,shot,corner,left-foot,,h,sofascore,16363698
+9688783,,102,11,2026-11-21,90,69,Scott,,0.858,0.544,0.0706,shot,assisted,right-foot,,h,sofascore,16363655
+9811726,,115,12,2026-11-29,90,69,Scott,,0.85,0.436,0.1074,shot,assisted,right-foot,,a,sofascore,16363669
+9910084,,132,14,2026-12-05,21,69,Scott,,0.959,0.577,0.0891,shot,corner,head,,h,sofascore,16363698
+9910784,,132,14,2026-12-05,45,69,Scott,,0.896,0.738,0.0214,shot,corner,left-foot,,h,sofascore,16363698

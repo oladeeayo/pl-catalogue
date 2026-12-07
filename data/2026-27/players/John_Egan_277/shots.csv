@@ -3,6 +3,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 695916,31223,46,5,2026-09-19 14:00:00,45,277,Egan,,0.502,0.499,0.0053,SavedShot,OpenPlay,RightFoot,Start,a,understat,31223
 697979,31237,56,6,2026-10-11 13:00:00,70,277,Egan,,0.871,0.639,0.0526,MissedShots,OpenPlay,RightFoot,None,h,understat,31237
 701176,31258,76,8,2026-10-25 14:00:00,21,277,Egan,Regan Slater,0.962,0.603,0.0479,MissedShots,FromCorner,Head,Cross,h,understat,31258
-9338045,,86,9,2026-10-31,37,277,Egan,,3.9,57.3,0.122,shot,corner,head,,h,sofascore,16363906
-9465914,,91,10,2026-11-07,2,277,Egan,,3.1,60.4,0.0608,shot,corner,head,,a,sofascore,16363911
-9810374,,113,12,2026-11-29,36,277,Egan,,17.8,40.9,0.0344,shot,corner,right-foot,,a,sofascore,16363667
+9338045,,86,9,2026-10-31,37,277,Egan,,0.961,0.573,0.122,shot,corner,head,,h,sofascore,16363906
+9465914,,91,10,2026-11-07,2,277,Egan,,0.969,0.604,0.0608,shot,corner,head,,a,sofascore,16363911
+9810374,,113,12,2026-11-29,36,277,Egan,,0.822,0.409,0.0344,shot,corner,right-foot,,a,sofascore,16363667

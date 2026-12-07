@@ -1,3 +1,3 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
-9877138,,121,13,2026-12-02,75,582,Madjo,,2.6,48.4,0.7462,shot,corner,left-foot,,h,sofascore,16363676
-9911705,,131,14,2026-12-05,84,582,Madjo,,5.5,50.3,0.4086,shot,assisted,head,,h,sofascore,16363695
+9877138,,121,13,2026-12-02,75,582,Madjo,,0.974,0.484,0.7462,shot,corner,left-foot,,h,sofascore,16363676
+9911705,,131,14,2026-12-05,84,582,Madjo,,0.945,0.503,0.4086,shot,assisted,head,,h,sofascore,16363695

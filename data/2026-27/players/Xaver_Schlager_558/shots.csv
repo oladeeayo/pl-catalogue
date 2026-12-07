@@ -10,7 +10,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697942,31236,55,6,2026-10-11 13:00:00,50,558,Schlager,,0.759,0.399,0.021,MissedShots,OpenPlay,RightFoot,None,a,understat,31236
 699900,31248,69,7,2026-10-18 15:30:00,47,558,Schlager,,0.728,0.573,0.0144,MissedShots,FromCorner,LeftFoot,None,h,understat,31248
 700343,31250,77,8,2026-10-23 19:00:00,59,558,Schlager,,0.852,0.322,0.0414,MissedShots,FromCorner,LeftFoot,Rebound,a,understat,31250
-9337151,,83,9,2026-10-31,7,558,Schlager,,27.0,52.3,0.016,shot,assisted,left-foot,,a,sofascore,16363903
-9687696,,102,11,2026-11-21,47,558,Schlager,,18.2,51.2,0.0724,shot,assisted,left-foot,,a,sofascore,16363655
-9688536,,102,11,2026-11-21,81,558,Schlager,,17.6,62.8,0.0247,shot,corner,right-foot,,a,sofascore,16363655
-9876049,,126,13,2026-12-02,73,558,Schlager,,23.1,44.6,0.0229,shot,assisted,left-foot,,a,sofascore,16363685
+9337151,,83,9,2026-10-31,7,558,Schlager,,0.73,0.523,0.016,shot,assisted,left-foot,,a,sofascore,16363903
+9687696,,102,11,2026-11-21,47,558,Schlager,,0.818,0.512,0.0724,shot,assisted,left-foot,,a,sofascore,16363655
+9688536,,102,11,2026-11-21,81,558,Schlager,,0.824,0.628,0.0247,shot,corner,right-foot,,a,sofascore,16363655
+9876049,,126,13,2026-12-02,73,558,Schlager,,0.769,0.446,0.0229,shot,assisted,left-foot,,a,sofascore,16363685

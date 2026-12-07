@@ -12,12 +12,12 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699902,31248,69,7,2026-10-18 15:30:00,47,486,McAtee,,0.753,0.527,0.0234,MissedShots,OpenPlay,LeftFoot,BallTouch,h,understat,31248
 699903,31248,69,7,2026-10-18 15:30:00,48,486,McAtee,,0.757,0.531,0.0699,MissedShots,DirectFreekick,LeftFoot,Standard,h,understat,31248
 700349,31250,77,8,2026-10-23 19:00:00,75,486,McAtee,Xaver Schlager,0.696,0.38,0.0122,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31250
-9337312,,83,9,2026-10-31,10,486,McAtee,,23.4,26.8,0.0235,shot,regular,left-foot,,a,sofascore,16363903
-9337539,,83,9,2026-10-31,24,486,McAtee,,14.9,63.5,0.094,shot,throw-in-set-piece,left-foot,,a,sofascore,16363903
-9339342,,83,9,2026-10-31,79,486,McAtee,,24.0,58.3,0.0277,shot,assisted,left-foot,,a,sofascore,16363903
-9469235,,99,10,2026-11-07,20,486,McAtee,,15.3,48.2,0.2062,shot,fast-break,left-foot,,h,sofascore,16363919
-9686258,,102,11,2026-11-21,2,486,McAtee,,3.6,58.3,0.2424,shot,regular,right-foot,,a,sofascore,16363655
-9687080,,102,11,2026-11-21,35,486,McAtee,,28.2,41.1,0.017,shot,assisted,left-foot,,a,sofascore,16363655
-9688023,,102,11,2026-11-21,61,486,McAtee,,12.5,47.0,0.1018,shot,assisted,right-foot,,a,sofascore,16363655
-9784216,,119,12,2026-11-27,53,486,McAtee,,20.7,51.3,0.0579,shot,assisted,left-foot,,h,sofascore,16363673
-9784240,,119,12,2026-11-27,59,486,McAtee,,12.2,54.2,0.0958,shot,assisted,left-foot,,h,sofascore,16363673
+9337312,,83,9,2026-10-31,10,486,McAtee,,0.766,0.268,0.0235,shot,regular,left-foot,,a,sofascore,16363903
+9337539,,83,9,2026-10-31,24,486,McAtee,,0.851,0.635,0.094,shot,throw-in-set-piece,left-foot,,a,sofascore,16363903
+9339342,,83,9,2026-10-31,79,486,McAtee,,0.76,0.583,0.0277,shot,assisted,left-foot,,a,sofascore,16363903
+9469235,,99,10,2026-11-07,20,486,McAtee,,0.847,0.482,0.2062,shot,fast-break,left-foot,,h,sofascore,16363919
+9686258,,102,11,2026-11-21,2,486,McAtee,,0.964,0.583,0.2424,shot,regular,right-foot,,a,sofascore,16363655
+9687080,,102,11,2026-11-21,35,486,McAtee,,0.718,0.411,0.017,shot,assisted,left-foot,,a,sofascore,16363655
+9688023,,102,11,2026-11-21,61,486,McAtee,,0.875,0.47,0.1018,shot,assisted,right-foot,,a,sofascore,16363655
+9784216,,119,12,2026-11-27,53,486,McAtee,,0.793,0.513,0.0579,shot,assisted,left-foot,,h,sofascore,16363673
+9784240,,119,12,2026-11-27,59,486,McAtee,,0.878,0.542,0.0958,shot,assisted,left-foot,,h,sofascore,16363673

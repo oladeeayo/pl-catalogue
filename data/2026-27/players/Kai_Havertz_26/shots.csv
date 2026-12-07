@@ -13,8 +13,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697111,31230,51,6,2026-10-10 11:30:00,41,26,Havertz,Noni Madueke,0.917,0.568,0.0927,MissedShots,OpenPlay,Head,Cross,h,understat,31230
 699897,31248,69,7,2026-10-18 15:30:00,36,26,Havertz,Declan Rice,0.929,0.482,0.067,MissedShots,SetPiece,Head,Aerial,a,understat,31248
 699898,31248,69,7,2026-10-18 15:30:00,40,26,Havertz,Martin Odegaard,0.958,0.342,0.0768,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31248
-9361187,,87,9,2026-11-01,16,26,Havertz,,3.7,44.5,0.6401,shot,assisted,left-foot,,a,sofascore,16363907
-9689661,,109,11,2026-11-21,22,26,Havertz,,14.5,36.0,0.058,shot,assisted,left-foot,,a,sofascore,16363662
-9812971,,111,12,2026-11-29,37,26,Havertz,,8.2,64.6,0.0811,shot,assisted,right-foot,,h,sofascore,16363664
-9813070,,111,12,2026-11-29,40,26,Havertz,,5.1,48.7,0.4284,shot,assisted,head,,h,sofascore,16363664
-9813971,,111,12,2026-11-29,66,26,Havertz,,8.6,65.0,0.1011,shot,assisted,right-foot,,h,sofascore,16363664
+9361187,,87,9,2026-11-01,16,26,Havertz,,0.963,0.445,0.6401,shot,assisted,left-foot,,a,sofascore,16363907
+9689661,,109,11,2026-11-21,22,26,Havertz,,0.855,0.36,0.058,shot,assisted,left-foot,,a,sofascore,16363662
+9812971,,111,12,2026-11-29,37,26,Havertz,,0.918,0.646,0.0811,shot,assisted,right-foot,,h,sofascore,16363664
+9813070,,111,12,2026-11-29,40,26,Havertz,,0.949,0.487,0.4284,shot,assisted,head,,h,sofascore,16363664
+9813971,,111,12,2026-11-29,66,26,Havertz,,0.914,0.65,0.1011,shot,assisted,right-foot,,h,sofascore,16363664

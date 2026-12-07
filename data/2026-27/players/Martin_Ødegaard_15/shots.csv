@@ -13,10 +13,10 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700668,31254,71,8,2026-10-24 14:00:00,50,15,Ødegaard,,0.675,0.513,0.0118,SavedShot,FromCorner,LeftFoot,None,h,understat,31254
 700676,31254,71,8,2026-10-24 14:00:00,90,15,Ødegaard,Bruno Guimarães,0.705,0.555,0.0148,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31254
 700678,31254,71,8,2026-10-24 14:00:00,94,15,Ødegaard,Ben White,0.795,0.243,0.0161,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31254
-9466780,,91,10,2026-11-07,38,15,Ødegaard,,27.9,62.4,0.0199,shot,assisted,left-foot,,h,sofascore,16363911
-9467858,,91,10,2026-11-07,72,15,Ødegaard,,3.6,56.4,0.2196,shot,regular,right-foot,,h,sofascore,16363911
-9875430,,123,13,2026-12-02,6,15,Ødegaard,,17.9,34.4,0.0444,shot,assisted,left-foot,,a,sofascore,16363679
-9875730,,123,13,2026-12-02,26,15,Ødegaard,,18.4,39.5,0.0557,shot,regular,left-foot,,a,sofascore,16363679
-9876557,,123,13,2026-12-02,49,15,Ødegaard,,18.7,47.9,0.0597,shot,assisted,left-foot,,a,sofascore,16363679
-9930441,,140,14,2026-12-06,12,15,Ødegaard,,13.4,43.8,0.0195,shot,assisted,head,,a,sofascore,16363708
-9932864,,140,14,2026-12-06,52,15,Ødegaard,,15.3,37.4,0.0701,shot,assisted,left-foot,,a,sofascore,16363708
+9466780,,91,10,2026-11-07,38,15,Ødegaard,,0.721,0.624,0.0199,shot,assisted,left-foot,,h,sofascore,16363911
+9467858,,91,10,2026-11-07,72,15,Ødegaard,,0.964,0.564,0.2196,shot,regular,right-foot,,h,sofascore,16363911
+9875430,,123,13,2026-12-02,6,15,Ødegaard,,0.821,0.344,0.0444,shot,assisted,left-foot,,a,sofascore,16363679
+9875730,,123,13,2026-12-02,26,15,Ødegaard,,0.816,0.395,0.0557,shot,regular,left-foot,,a,sofascore,16363679
+9876557,,123,13,2026-12-02,49,15,Ødegaard,,0.813,0.479,0.0597,shot,assisted,left-foot,,a,sofascore,16363679
+9930441,,140,14,2026-12-06,12,15,Ødegaard,,0.866,0.438,0.0195,shot,assisted,head,,a,sofascore,16363708
+9932864,,140,14,2026-12-06,52,15,Ødegaard,,0.847,0.374,0.0701,shot,assisted,left-foot,,a,sofascore,16363708

@@ -17,7 +17,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699277,31244,68,7,2026-10-17 16:30:00,68,464,Wissa,,0.902,0.551,0.0818,BlockedShot,OpenPlay,RightFoot,None,h,understat,31244
 699281,31244,68,7,2026-10-17 16:30:00,79,464,Wissa,Joelinton,0.906,0.363,0.0765,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31244
 699285,31244,68,7,2026-10-17 16:30:00,84,464,Wissa,Harvey Barnes,0.88,0.378,0.12,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31244
-9389764,,89,9,2026-11-02,85,464,Wissa,,24.6,49.7,0.0511,shot,assisted,right-foot,,h,sofascore,16363909
-9389799,,89,9,2026-11-02,90,464,Wissa,,9.4,46.4,0.3468,shot,assisted,right-foot,,h,sofascore,16363909
-9467515,,95,10,2026-11-07,58,464,Wissa,,2.9,66.4,0.0434,shot,assisted,right-foot,,a,sofascore,16363915
-9876931,,129,13,2026-12-02,74,464,Wissa,,14.4,53.1,0.0706,shot,assisted,right-foot,,h,sofascore,16363691
+9389764,,89,9,2026-11-02,85,464,Wissa,,0.754,0.497,0.0511,shot,assisted,right-foot,,h,sofascore,16363909
+9389799,,89,9,2026-11-02,90,464,Wissa,,0.906,0.464,0.3468,shot,assisted,right-foot,,h,sofascore,16363909
+9467515,,95,10,2026-11-07,58,464,Wissa,,0.971,0.664,0.0434,shot,assisted,right-foot,,a,sofascore,16363915
+9876931,,129,13,2026-12-02,74,464,Wissa,,0.856,0.531,0.0706,shot,assisted,right-foot,,h,sofascore,16363691

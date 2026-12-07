@@ -19,18 +19,18 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 696018,31226,43,5,2026-09-19 14:00:00,75,236,Dewsbury-Hall,Tyler Dibling,0.953,0.573,0.3731,MissedShots,OpenPlay,Head,Cross,h,understat,31226
 697977,31237,56,6,2026-10-11 13:00:00,54,236,Dewsbury-Hall,Ainsley Maitland-Niles,0.951,0.458,0.3377,Goal,FromCorner,Head,Chipped,a,understat,31237
 700674,31254,71,8,2026-10-24 14:00:00,82,236,Dewsbury-Hall,James Garner,0.895,0.528,0.0811,MissedShots,OpenPlay,Head,Cross,a,understat,31254
-9387799,,89,9,2026-11-02,8,236,Dewsbury-Hall,,26.0,43.0,0.0269,shot,assisted,left-foot,,a,sofascore,16363909
-9388862,,89,9,2026-11-02,44,236,Dewsbury-Hall,,14.8,58.1,0.0854,shot,assisted,right-foot,,a,sofascore,16363909
-9389559,,89,9,2026-11-02,62,236,Dewsbury-Hall,,25.7,61.7,0.0412,shot,fast-break,left-foot,,a,sofascore,16363909
-9456145,,94,10,2026-11-06,60,236,Dewsbury-Hall,,14.5,61.8,0.0395,shot,regular,left-foot,,h,sofascore,16363914
-9456263,,94,10,2026-11-06,81,236,Dewsbury-Hall,,4.6,32.0,0.1398,shot,assisted,left-foot,,h,sofascore,16363914
-9723286,,103,11,2026-11-23,28,236,Dewsbury-Hall,,26.3,59.7,0.0162,shot,set-piece,left-foot,,a,sofascore,16363656
-9808600,,114,12,2026-11-29,64,236,Dewsbury-Hall,,9.2,49.5,0.1461,shot,regular,right-foot,,h,sofascore,16363668
-9808732,,114,12,2026-11-29,72,236,Dewsbury-Hall,,9.8,48.9,0.0681,shot,corner,left-foot,,h,sofascore,16363668
-9875643,,121,13,2026-12-02,15,236,Dewsbury-Hall,,13.3,37.1,0.1069,shot,assisted,left-foot,,a,sofascore,16363676
-9876591,,121,13,2026-12-02,52,236,Dewsbury-Hall,,19.4,68.9,0.0088,shot,corner,left-foot,,a,sofascore,16363676
-9876791,,121,13,2026-12-02,64,236,Dewsbury-Hall,,9.7,27.4,0.0211,shot,set-piece,left-foot,,a,sofascore,16363676
-9926477,,135,14,2026-12-06,11,236,Dewsbury-Hall,,25.9,66.4,0.0331,shot,set-piece,left-foot,,h,sofascore,16363702
-9927603,,135,14,2026-12-06,52,236,Dewsbury-Hall,,10.5,45.8,0.0653,shot,assisted,head,,h,sofascore,16363702
-9927883,,135,14,2026-12-06,62,236,Dewsbury-Hall,,8.1,38.5,0.075,shot,assisted,left-foot,,h,sofascore,16363702
-9928146,,135,14,2026-12-06,68,236,Dewsbury-Hall,,4.1,49.3,0.8277,shot,regular,right-foot,,h,sofascore,16363702
+9387799,,89,9,2026-11-02,8,236,Dewsbury-Hall,,0.74,0.43,0.0269,shot,assisted,left-foot,,a,sofascore,16363909
+9388862,,89,9,2026-11-02,44,236,Dewsbury-Hall,,0.852,0.581,0.0854,shot,assisted,right-foot,,a,sofascore,16363909
+9389559,,89,9,2026-11-02,62,236,Dewsbury-Hall,,0.743,0.617,0.0412,shot,fast-break,left-foot,,a,sofascore,16363909
+9456145,,94,10,2026-11-06,60,236,Dewsbury-Hall,,0.855,0.618,0.0395,shot,regular,left-foot,,h,sofascore,16363914
+9456263,,94,10,2026-11-06,81,236,Dewsbury-Hall,,0.954,0.32,0.1398,shot,assisted,left-foot,,h,sofascore,16363914
+9723286,,103,11,2026-11-23,28,236,Dewsbury-Hall,,0.737,0.597,0.0162,shot,set-piece,left-foot,,a,sofascore,16363656
+9808600,,114,12,2026-11-29,64,236,Dewsbury-Hall,,0.908,0.495,0.1461,shot,regular,right-foot,,h,sofascore,16363668
+9808732,,114,12,2026-11-29,72,236,Dewsbury-Hall,,0.902,0.489,0.0681,shot,corner,left-foot,,h,sofascore,16363668
+9875643,,121,13,2026-12-02,15,236,Dewsbury-Hall,,0.867,0.371,0.1069,shot,assisted,left-foot,,a,sofascore,16363676
+9876591,,121,13,2026-12-02,52,236,Dewsbury-Hall,,0.806,0.689,0.0088,shot,corner,left-foot,,a,sofascore,16363676
+9876791,,121,13,2026-12-02,64,236,Dewsbury-Hall,,0.903,0.274,0.0211,shot,set-piece,left-foot,,a,sofascore,16363676
+9926477,,135,14,2026-12-06,11,236,Dewsbury-Hall,,0.741,0.664,0.0331,shot,set-piece,left-foot,,h,sofascore,16363702
+9927603,,135,14,2026-12-06,52,236,Dewsbury-Hall,,0.895,0.458,0.0653,shot,assisted,head,,h,sofascore,16363702
+9927883,,135,14,2026-12-06,62,236,Dewsbury-Hall,,0.919,0.385,0.075,shot,assisted,left-foot,,h,sofascore,16363702
+9928146,,135,14,2026-12-06,68,236,Dewsbury-Hall,,0.959,0.493,0.8277,shot,regular,right-foot,,h,sofascore,16363702

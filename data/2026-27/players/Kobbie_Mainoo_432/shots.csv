@@ -5,8 +5,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 691340,31198,18,2,2026-08-30 15:30:00,67,432,Mainoo,,0.774,0.636,0.0226,BlockedShot,OpenPlay,RightFoot,None,h,understat,31198
 694682,31218,39,4,2026-09-13 15:30:00,50,432,Mainoo,Bruno Fernandes,0.766,0.579,0.0227,ShotOnPost,OpenPlay,RightFoot,Pass,h,understat,31218
 696668,31229,50,5,2026-09-20 15:30:00,30,432,Mainoo,,0.834,0.501,0.0586,BlockedShot,FromCorner,RightFoot,Rebound,a,understat,31229
-9486890,,98,10,2026-11-08,27,432,Mainoo,,18.9,53.4,0.1195,shot,regular,right-foot,,h,sofascore,16363918
-9703341,,107,11,2026-11-22,12,432,Mainoo,,23.8,40.0,0.012,shot,throw-in-set-piece,right-foot,,a,sofascore,16363660
-9792577,,118,12,2026-11-28,40,432,Mainoo,,21.2,59.3,0.0228,shot,set-piece,right-foot,,h,sofascore,16363672
-9794008,,118,12,2026-11-28,79,432,Mainoo,,23.7,47.9,0.0331,shot,assisted,left-foot,,h,sofascore,16363672
-9876918,,129,13,2026-12-02,70,432,Mainoo,,20.1,40.0,0.0184,shot,corner,right-foot,,a,sofascore,16363691
+9486890,,98,10,2026-11-08,27,432,Mainoo,,0.811,0.534,0.1195,shot,regular,right-foot,,h,sofascore,16363918
+9703341,,107,11,2026-11-22,12,432,Mainoo,,0.762,0.4,0.012,shot,throw-in-set-piece,right-foot,,a,sofascore,16363660
+9792577,,118,12,2026-11-28,40,432,Mainoo,,0.788,0.593,0.0228,shot,set-piece,right-foot,,h,sofascore,16363672
+9794008,,118,12,2026-11-28,79,432,Mainoo,,0.763,0.479,0.0331,shot,assisted,left-foot,,h,sofascore,16363672
+9876918,,129,13,2026-12-02,70,432,Mainoo,,0.799,0.4,0.0184,shot,corner,right-foot,,a,sofascore,16363691

@@ -4,7 +4,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 694015,31212,33,4,2026-09-12 14:00:00,86,617,Cho,Ryan John Giles,0.921,0.442,0.3374,SavedShot,OpenPlay,RightFoot,Cross,a,understat,31212
 695923,31223,46,5,2026-09-19 14:00:00,66,617,Cho,Mohamed Belloumi,0.874,0.373,0.0866,Goal,OpenPlay,LeftFoot,Pass,a,understat,31223
 701188,31258,76,8,2026-10-25 14:00:00,70,617,Cho,Elliot Stroud,0.907,0.619,0.0977,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31258
-9467496,,91,10,2026-11-07,55,617,Cho,,14.5,28.5,0.0398,shot,fast-break,left-foot,,a,sofascore,16363911
-9700642,,106,11,2026-11-22,3,617,Cho,,5.1,26.2,0.0192,shot,assisted,left-foot,,h,sofascore,16363659
-9876250,,126,13,2026-12-02,80,617,Cho,,15.4,57.5,0.1202,shot,fast-break,left-foot,,h,sofascore,16363685
-9911214,,132,14,2026-12-05,62,617,Cho,,6.6,41.2,0.0925,shot,assisted,left-foot,,a,sofascore,16363698
+9467496,,91,10,2026-11-07,55,617,Cho,,0.855,0.285,0.0398,shot,fast-break,left-foot,,a,sofascore,16363911
+9700642,,106,11,2026-11-22,3,617,Cho,,0.949,0.262,0.0192,shot,assisted,left-foot,,h,sofascore,16363659
+9876250,,126,13,2026-12-02,80,617,Cho,,0.846,0.575,0.1202,shot,fast-break,left-foot,,h,sofascore,16363685
+9911214,,132,14,2026-12-05,62,617,Cho,,0.934,0.412,0.0925,shot,assisted,left-foot,,a,sofascore,16363698

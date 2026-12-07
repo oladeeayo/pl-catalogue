@@ -2,12 +2,12 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 689382,31188,9,1,2026-08-23 15:30:00,56,369,Ngumoha,Jeremie Frimpong,0.851,0.328,0.0507,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31188
 694071,31214,35,4,2026-09-12 14:00:00,93,369,Ngumoha,Jeremie Frimpong,0.926,0.566,0.3357,MissedShots,OpenPlay,RightFoot,Cross,h,understat,31214
 699016,31242,62,7,2026-10-17 14:00:00,68,369,Ngumoha,Florian Wirtz,0.859,0.291,0.0248,BlockedShot,FromCorner,LeftFoot,Pass,a,understat,31242
-9363285,,87,9,2026-11-01,87,369,Ngumoha,,13.5,73.0,0.0275,shot,assisted,left-foot,,h,sofascore,16363907
-9363325,,87,9,2026-11-01,90,369,Ngumoha,,14.1,62.8,0.0533,shot,assisted,right-foot,,h,sofascore,16363907
-9485448,,93,10,2026-11-08,88,369,Ngumoha,,11.0,27.9,0.0314,shot,assisted,right-foot,,a,sofascore,16363913
-9703951,,107,11,2026-11-22,34,369,Ngumoha,,27.3,52.6,0.026,shot,assisted,right-foot,,h,sofascore,16363660
-9704062,,107,11,2026-11-22,45,369,Ngumoha,,11.9,34.0,0.0213,shot,corner,right-foot,,h,sofascore,16363660
-9704727,,107,11,2026-11-22,64,369,Ngumoha,,14.8,30.0,0.0317,shot,assisted,right-foot,,h,sofascore,16363660
-9704773,,107,11,2026-11-22,66,369,Ngumoha,,8.1,46.2,0.6291,shot,fast-break,right-foot,,h,sofascore,16363660
-9808480,,114,12,2026-11-29,55,369,Ngumoha,,15.0,68.1,0.0392,shot,assisted,left-foot,,a,sofascore,16363668
-9808493,,114,12,2026-11-29,57,369,Ngumoha,,11.0,33.0,0.0319,shot,assisted,right-foot,,a,sofascore,16363668
+9363285,,87,9,2026-11-01,87,369,Ngumoha,,0.865,0.73,0.0275,shot,assisted,left-foot,,h,sofascore,16363907
+9363325,,87,9,2026-11-01,90,369,Ngumoha,,0.859,0.628,0.0533,shot,assisted,right-foot,,h,sofascore,16363907
+9485448,,93,10,2026-11-08,88,369,Ngumoha,,0.89,0.279,0.0314,shot,assisted,right-foot,,a,sofascore,16363913
+9703951,,107,11,2026-11-22,34,369,Ngumoha,,0.727,0.526,0.026,shot,assisted,right-foot,,h,sofascore,16363660
+9704062,,107,11,2026-11-22,45,369,Ngumoha,,0.881,0.34,0.0213,shot,corner,right-foot,,h,sofascore,16363660
+9704727,,107,11,2026-11-22,64,369,Ngumoha,,0.852,0.3,0.0317,shot,assisted,right-foot,,h,sofascore,16363660
+9704773,,107,11,2026-11-22,66,369,Ngumoha,,0.919,0.462,0.6291,shot,fast-break,right-foot,,h,sofascore,16363660
+9808480,,114,12,2026-11-29,55,369,Ngumoha,,0.85,0.681,0.0392,shot,assisted,left-foot,,a,sofascore,16363668
+9808493,,114,12,2026-11-29,57,369,Ngumoha,,0.89,0.33,0.0319,shot,assisted,right-foot,,a,sofascore,16363668

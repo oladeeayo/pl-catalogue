@@ -24,18 +24,18 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 698809,31240,64,7,2026-10-17 11:30:00,86,154,Palmer,Morgan Rogers,0.946,0.683,0.0861,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31240
 700826,31255,73,8,2026-10-24 16:30:00,13,154,Palmer,Morgan Rogers,0.901,0.268,0.0409,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31255
 700837,31255,73,8,2026-10-24 16:30:00,61,154,Palmer,Pedro Neto,0.855,0.352,0.0656,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31255
-9341435,,84,9,2026-10-31,7,154,Palmer,,53.0,53.2,0.0195,shot,free-kick,left-foot,,h,sofascore,16363904
-9335834,,84,9,2026-10-31,64,154,Palmer,,11.5,50.0,0.7884,shot,penalty,left-foot,,h,sofascore,16363904
-9336109,,84,9,2026-10-31,80,154,Palmer,,19.3,60.5,0.0376,shot,corner,left-foot,,h,sofascore,16363904
-9336279,,84,9,2026-10-31,90,154,Palmer,,15.9,47.3,0.161,shot,assisted,left-foot,,h,sofascore,16363904
-9485452,,100,10,2026-11-08,85,154,Palmer,,11.4,54.2,0.0428,shot,regular,head,,a,sofascore,16363920
-9687167,,104,11,2026-11-21,38,154,Palmer,,26.6,57.9,0.0286,shot,assisted,left-foot,,h,sofascore,16363657
-9875061,,124,13,2026-12-02,22,154,Palmer,,17.8,67.3,0.0405,shot,throw-in-set-piece,left-foot,,h,sofascore,16363680
-9875184,,124,13,2026-12-02,34,154,Palmer,,22.2,50.1,0.0374,shot,corner,left-foot,,h,sofascore,16363680
-9875337,,124,13,2026-12-02,45,154,Palmer,,19.5,65.2,0.027,shot,corner,left-foot,,h,sofascore,16363680
-9876560,,124,13,2026-12-02,90,154,Palmer,,21.3,65.1,0.028,shot,throw-in-set-piece,left-foot,,h,sofascore,16363680
-9908150,,134,14,2026-12-05,32,154,Palmer,,2.9,61.3,0.2128,shot,regular,right-foot,,h,sofascore,16363701
-9908151,,134,14,2026-12-05,32,154,Palmer,,14.5,58.9,0.123,shot,assisted,left-foot,,h,sofascore,16363701
-9908251,,134,14,2026-12-05,38,154,Palmer,,10.1,29.7,0.0244,shot,regular,left-foot,,h,sofascore,16363701
-9908254,,134,14,2026-12-05,39,154,Palmer,,22.8,50.7,0.0163,shot,corner,left-foot,,h,sofascore,16363701
-9909100,,134,14,2026-12-05,81,154,Palmer,,16.7,46.0,0.1479,shot,fast-break,left-foot,,h,sofascore,16363701
+9341435,,84,9,2026-10-31,7,154,Palmer,,0.47,0.532,0.0195,shot,free-kick,left-foot,,h,sofascore,16363904
+9335834,,84,9,2026-10-31,64,154,Palmer,,0.885,0.5,0.7884,shot,penalty,left-foot,,h,sofascore,16363904
+9336109,,84,9,2026-10-31,80,154,Palmer,,0.807,0.605,0.0376,shot,corner,left-foot,,h,sofascore,16363904
+9336279,,84,9,2026-10-31,90,154,Palmer,,0.841,0.473,0.161,shot,assisted,left-foot,,h,sofascore,16363904
+9485452,,100,10,2026-11-08,85,154,Palmer,,0.886,0.542,0.0428,shot,regular,head,,a,sofascore,16363920
+9687167,,104,11,2026-11-21,38,154,Palmer,,0.734,0.579,0.0286,shot,assisted,left-foot,,h,sofascore,16363657
+9875061,,124,13,2026-12-02,22,154,Palmer,,0.822,0.673,0.0405,shot,throw-in-set-piece,left-foot,,h,sofascore,16363680
+9875184,,124,13,2026-12-02,34,154,Palmer,,0.778,0.501,0.0374,shot,corner,left-foot,,h,sofascore,16363680
+9875337,,124,13,2026-12-02,45,154,Palmer,,0.805,0.652,0.027,shot,corner,left-foot,,h,sofascore,16363680
+9876560,,124,13,2026-12-02,90,154,Palmer,,0.787,0.651,0.028,shot,throw-in-set-piece,left-foot,,h,sofascore,16363680
+9908150,,134,14,2026-12-05,32,154,Palmer,,0.971,0.613,0.2128,shot,regular,right-foot,,h,sofascore,16363701
+9908151,,134,14,2026-12-05,32,154,Palmer,,0.855,0.589,0.123,shot,assisted,left-foot,,h,sofascore,16363701
+9908251,,134,14,2026-12-05,38,154,Palmer,,0.899,0.297,0.0244,shot,regular,left-foot,,h,sofascore,16363701
+9908254,,134,14,2026-12-05,39,154,Palmer,,0.772,0.507,0.0163,shot,corner,left-foot,,h,sofascore,16363701
+9909100,,134,14,2026-12-05,81,154,Palmer,,0.833,0.46,0.1479,shot,fast-break,left-foot,,h,sofascore,16363701

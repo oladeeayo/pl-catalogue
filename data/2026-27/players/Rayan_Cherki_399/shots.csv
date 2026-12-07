@@ -14,8 +14,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 698266,31238,58,6,2026-10-11 15:30:00,88,399,Cherki,Ayyoub Bouaddi,0.813,0.563,0.0794,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31238
 698268,31238,58,6,2026-10-11 15:30:00,92,399,Cherki,Ayyoub Bouaddi,0.855,0.264,0.0423,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31238
 700395,31251,72,8,2026-10-24 11:30:00,20,399,Cherki,Jéremy Doku,0.89,0.566,0.3948,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31251
-9339024,,88,9,2026-10-31,59,399,Cherki,,16.3,45.6,0.0498,shot,assisted,left-foot,,h,sofascore,16363908
-9339780,,88,9,2026-10-31,90,399,Cherki,,21.9,32.3,0.0238,shot,set-piece,right-foot,,h,sofascore,16363908
-9470019,,99,10,2026-11-07,52,399,Cherki,,14.5,45.8,0.1577,shot,regular,left-foot,,a,sofascore,16363919
-9685416,,108,11,2026-11-21,83,399,Cherki,,10.9,67.3,0.0539,shot,assisted,right-foot,,h,sofascore,16363661
-9915826,,133,14,2026-12-05,83,399,Cherki,,1.0,59.9,0.0679,shot,assisted,left-foot,,a,sofascore,16363700
+9339024,,88,9,2026-10-31,59,399,Cherki,,0.837,0.456,0.0498,shot,assisted,left-foot,,h,sofascore,16363908
+9339780,,88,9,2026-10-31,90,399,Cherki,,0.781,0.323,0.0238,shot,set-piece,right-foot,,h,sofascore,16363908
+9470019,,99,10,2026-11-07,52,399,Cherki,,0.855,0.458,0.1577,shot,regular,left-foot,,a,sofascore,16363919
+9685416,,108,11,2026-11-21,83,399,Cherki,,0.891,0.673,0.0539,shot,assisted,right-foot,,h,sofascore,16363661
+9915826,,133,14,2026-12-05,83,399,Cherki,,0.99,0.599,0.0679,shot,assisted,left-foot,,a,sofascore,16363700

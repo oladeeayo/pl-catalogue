@@ -26,22 +26,22 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 698811,31240,64,7,2026-10-17 11:30:00,87,249,Barry,Vitalii Mykolenko,0.908,0.462,0.0408,SavedShot,OpenPlay,Head,Aerial,h,understat,31240
 700666,31254,71,8,2026-10-24 14:00:00,43,249,Barry,,0.88,0.601,0.364,SavedShot,OpenPlay,RightFoot,None,a,understat,31254
 700677,31254,71,8,2026-10-24 14:00:00,94,249,Barry,Harrison Armstrong,0.917,0.333,0.095,BlockedShot,OpenPlay,RightFoot,Throughball,a,understat,31254
-9387953,,89,9,2026-11-02,24,249,Barry,,8.3,47.0,0.2023,shot,set-piece,left-foot,,a,sofascore,16363909
-9388281,,89,9,2026-11-02,28,249,Barry,,9.2,42.3,0.0929,shot,assisted,right-foot,,a,sofascore,16363909
-9389374,,89,9,2026-11-02,49,249,Barry,,1.2,50.4,0.9948,shot,set-piece,right-foot,,a,sofascore,16363909
-9455351,,94,10,2026-11-06,9,249,Barry,,3.8,67.3,0.0505,shot,fast-break,right-foot,,h,sofascore,16363914
-9456130,,94,10,2026-11-06,56,249,Barry,,7.1,53.6,0.2166,shot,assisted,head,,h,sofascore,16363914
-9456134,,94,10,2026-11-06,58,249,Barry,,8.8,46.1,0.0443,shot,set-piece,other,,h,sofascore,16363914
-9456154,,94,10,2026-11-06,61,249,Barry,,2.3,54.9,0.2503,shot,regular,left-foot,,h,sofascore,16363914
-9456162,,94,10,2026-11-06,61,249,Barry,,3.3,54.8,0.1224,shot,assisted,other,,h,sofascore,16363914
-9456268,,94,10,2026-11-06,84,249,Barry,,7.9,45.4,0.2339,shot,regular,head,,h,sofascore,16363914
-9723662,,103,11,2026-11-23,45,249,Barry,,8.5,54.2,0.1151,shot,fast-break,head,,a,sofascore,16363656
-9807112,,114,12,2026-11-29,4,249,Barry,,14.5,46.5,0.0156,shot,corner,head,,h,sofascore,16363668
-9807589,,114,12,2026-11-29,30,249,Barry,,7.4,53.6,0.1489,shot,corner,head,,h,sofascore,16363668
-9875484,,121,13,2026-12-02,7,249,Barry,,3.8,51.2,0.2444,shot,corner,head,,a,sofascore,16363676
-9876581,,121,13,2026-12-02,51,249,Barry,,13.6,38.3,0.0912,shot,fast-break,right-foot,,a,sofascore,16363676
-9876590,,121,13,2026-12-02,53,249,Barry,,3.6,53.1,0.5285,shot,assisted,head,,a,sofascore,16363676
-9926765,,135,14,2026-12-06,19,249,Barry,,2.7,51.0,0.4392,shot,corner,right-foot,,h,sofascore,16363702
-9927012,,135,14,2026-12-06,30,249,Barry,,11.6,49.3,0.1346,shot,corner,right-foot,,h,sofascore,16363702
-9927799,,135,14,2026-12-06,55,249,Barry,,14.5,52.8,0.1448,shot,assisted,right-foot,,h,sofascore,16363702
-9928644,,135,14,2026-12-06,90,249,Barry,,8.2,50.7,0.0937,shot,regular,head,,h,sofascore,16363702
+9387953,,89,9,2026-11-02,24,249,Barry,,0.917,0.47,0.2023,shot,set-piece,left-foot,,a,sofascore,16363909
+9388281,,89,9,2026-11-02,28,249,Barry,,0.908,0.423,0.0929,shot,assisted,right-foot,,a,sofascore,16363909
+9389374,,89,9,2026-11-02,49,249,Barry,,0.988,0.504,0.9948,shot,set-piece,right-foot,,a,sofascore,16363909
+9455351,,94,10,2026-11-06,9,249,Barry,,0.962,0.673,0.0505,shot,fast-break,right-foot,,h,sofascore,16363914
+9456130,,94,10,2026-11-06,56,249,Barry,,0.929,0.536,0.2166,shot,assisted,head,,h,sofascore,16363914
+9456134,,94,10,2026-11-06,58,249,Barry,,0.912,0.461,0.0443,shot,set-piece,other,,h,sofascore,16363914
+9456154,,94,10,2026-11-06,61,249,Barry,,0.977,0.549,0.2503,shot,regular,left-foot,,h,sofascore,16363914
+9456162,,94,10,2026-11-06,61,249,Barry,,0.967,0.548,0.1224,shot,assisted,other,,h,sofascore,16363914
+9456268,,94,10,2026-11-06,84,249,Barry,,0.921,0.454,0.2339,shot,regular,head,,h,sofascore,16363914
+9723662,,103,11,2026-11-23,45,249,Barry,,0.915,0.542,0.1151,shot,fast-break,head,,a,sofascore,16363656
+9807112,,114,12,2026-11-29,4,249,Barry,,0.855,0.465,0.0156,shot,corner,head,,h,sofascore,16363668
+9807589,,114,12,2026-11-29,30,249,Barry,,0.926,0.536,0.1489,shot,corner,head,,h,sofascore,16363668
+9875484,,121,13,2026-12-02,7,249,Barry,,0.962,0.512,0.2444,shot,corner,head,,a,sofascore,16363676
+9876581,,121,13,2026-12-02,51,249,Barry,,0.864,0.383,0.0912,shot,fast-break,right-foot,,a,sofascore,16363676
+9876590,,121,13,2026-12-02,53,249,Barry,,0.964,0.531,0.5285,shot,assisted,head,,a,sofascore,16363676
+9926765,,135,14,2026-12-06,19,249,Barry,,0.973,0.51,0.4392,shot,corner,right-foot,,h,sofascore,16363702
+9927012,,135,14,2026-12-06,30,249,Barry,,0.884,0.493,0.1346,shot,corner,right-foot,,h,sofascore,16363702
+9927799,,135,14,2026-12-06,55,249,Barry,,0.855,0.528,0.1448,shot,assisted,right-foot,,h,sofascore,16363702
+9928644,,135,14,2026-12-06,90,249,Barry,,0.918,0.507,0.0937,shot,regular,head,,h,sofascore,16363702

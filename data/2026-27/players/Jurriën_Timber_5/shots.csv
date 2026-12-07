@@ -1,6 +1,6 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
-9363076,,87,9,2026-11-01,71,5,J.Timber,,25.1,69.1,0.0242,shot,assisted,right-foot,,a,sofascore,16363907
-9812573,,111,12,2026-11-29,15,5,J.Timber,,2.4,58.5,0.197,shot,assisted,left-foot,,h,sofascore,16363664
-9813945,,111,12,2026-11-29,63,5,J.Timber,,4.5,59.4,0.2267,shot,regular,right-foot,,h,sofascore,16363664
-9814287,,111,12,2026-11-29,83,5,J.Timber,,0.5,55.4,0.1133,shot,corner,other,,h,sofascore,16363664
-9933501,,140,14,2026-12-06,70,5,J.Timber,,4.3,56.0,0.1089,shot,corner,head,,a,sofascore,16363708
+9363076,,87,9,2026-11-01,71,5,J.Timber,,0.749,0.691,0.0242,shot,assisted,right-foot,,a,sofascore,16363907
+9812573,,111,12,2026-11-29,15,5,J.Timber,,0.976,0.585,0.197,shot,assisted,left-foot,,h,sofascore,16363664
+9813945,,111,12,2026-11-29,63,5,J.Timber,,0.955,0.594,0.2267,shot,regular,right-foot,,h,sofascore,16363664
+9814287,,111,12,2026-11-29,83,5,J.Timber,,0.995,0.554,0.1133,shot,corner,other,,h,sofascore,16363664
+9933501,,140,14,2026-12-06,70,5,J.Timber,,0.957,0.56,0.1089,shot,corner,head,,a,sofascore,16363708

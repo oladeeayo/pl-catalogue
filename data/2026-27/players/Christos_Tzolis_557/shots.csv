@@ -3,8 +3,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 688495,31180,1,1,2026-08-21 19:00:00,7,557,Tzolis,Ben White,0.845,0.505,0.0515,BlockedShot,FromCorner,LeftFoot,Pass,h,understat,31180
 688507,31180,1,1,2026-08-21 19:00:00,60,557,Tzolis,Martin Odegaard,0.873,0.633,0.079,BlockedShot,OpenPlay,RightFoot,BallTouch,h,understat,31180
 688509,31180,1,1,2026-08-21 19:00:00,64,557,Tzolis,,0.813,0.603,0.0296,SavedShot,FromCorner,RightFoot,None,h,understat,31180
-9363086,,87,9,2026-11-01,73,557,Tzolis,,14.8,33.3,0.0329,shot,assisted,right-foot,,a,sofascore,16363907
-9466306,,91,10,2026-11-07,19,557,Tzolis,,12.5,23.0,0.0321,shot,assisted,right-foot,,h,sofascore,16363911
-9466686,,91,10,2026-11-07,36,557,Tzolis,,8.5,45.8,0.0684,shot,assisted,head,,h,sofascore,16363911
-9466775,,91,10,2026-11-07,38,557,Tzolis,,8.6,44.5,0.1064,shot,assisted,right-foot,,h,sofascore,16363911
-9467555,,91,10,2026-11-07,59,557,Tzolis,,9.4,27.7,0.0157,shot,assisted,right-foot,,h,sofascore,16363911
+9363086,,87,9,2026-11-01,73,557,Tzolis,,0.852,0.333,0.0329,shot,assisted,right-foot,,a,sofascore,16363907
+9466306,,91,10,2026-11-07,19,557,Tzolis,,0.875,0.23,0.0321,shot,assisted,right-foot,,h,sofascore,16363911
+9466686,,91,10,2026-11-07,36,557,Tzolis,,0.915,0.458,0.0684,shot,assisted,head,,h,sofascore,16363911
+9466775,,91,10,2026-11-07,38,557,Tzolis,,0.914,0.445,0.1064,shot,assisted,right-foot,,h,sofascore,16363911
+9467555,,91,10,2026-11-07,59,557,Tzolis,,0.906,0.277,0.0157,shot,assisted,right-foot,,h,sofascore,16363911

@@ -1,5 +1,5 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
-9389544,,89,9,2026-11-02,60,446,Schär,,22.1,64.2,0.0173,shot,regular,right-foot,,h,sofascore,16363909
-9389547,,89,9,2026-11-02,60,446,Schär,,21.2,64.8,0.0256,shot,regular,left-foot,,h,sofascore,16363909
-9389640,,89,9,2026-11-02,66,446,Schär,,15.8,70.5,0.0169,shot,regular,right-foot,,h,sofascore,16363909
-9389803,,89,9,2026-11-02,90,446,Schär,,3.1,39.9,0.0608,shot,corner,head,,h,sofascore,16363909
+9389544,,89,9,2026-11-02,60,446,Schär,,0.779,0.642,0.0173,shot,regular,right-foot,,h,sofascore,16363909
+9389547,,89,9,2026-11-02,60,446,Schär,,0.788,0.648,0.0256,shot,regular,left-foot,,h,sofascore,16363909
+9389640,,89,9,2026-11-02,66,446,Schär,,0.842,0.705,0.0169,shot,regular,right-foot,,h,sofascore,16363909
+9389803,,89,9,2026-11-02,90,446,Schär,,0.969,0.399,0.0608,shot,corner,head,,h,sofascore,16363909

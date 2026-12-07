@@ -4,8 +4,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699282,31244,68,7,2026-10-17 16:30:00,82,631,Mbaye,Ross Barkley,0.952,0.662,0.2814,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31244
 699284,31244,68,7,2026-10-17 16:30:00,84,631,Mbaye,Ross Barkley,0.788,0.671,0.0465,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31244
 699286,31244,68,7,2026-10-17 16:30:00,89,631,Mbaye,Tyrone Mings,0.871,0.558,0.2149,MissedShots,OpenPlay,RightFoot,TakeOn,a,understat,31244
-9688434,,101,11,2026-11-21,77,631,Mbaye,,21.4,33.1,0.0232,shot,assisted,right-foot,,h,sofascore,16363654
-9877273,,121,13,2026-12-02,86,631,Mbaye,,15.2,49.5,0.0357,shot,set-piece,right-foot,,h,sofascore,16363676
-9911154,,131,14,2026-12-05,51,631,Mbaye,,5.2,32.5,0.0543,shot,assisted,right-foot,,h,sofascore,16363695
-9911181,,131,14,2026-12-05,60,631,Mbaye,,19.9,26.8,0.0188,shot,assisted,right-foot,,h,sofascore,16363695
-9912017,,131,14,2026-12-05,90,631,Mbaye,,12.7,36.8,0.0223,shot,corner,right-foot,,h,sofascore,16363695
+9688434,,101,11,2026-11-21,77,631,Mbaye,,0.786,0.331,0.0232,shot,assisted,right-foot,,h,sofascore,16363654
+9877273,,121,13,2026-12-02,86,631,Mbaye,,0.848,0.495,0.0357,shot,set-piece,right-foot,,h,sofascore,16363676
+9911154,,131,14,2026-12-05,51,631,Mbaye,,0.948,0.325,0.0543,shot,assisted,right-foot,,h,sofascore,16363695
+9911181,,131,14,2026-12-05,60,631,Mbaye,,0.801,0.268,0.0188,shot,assisted,right-foot,,h,sofascore,16363695
+9912017,,131,14,2026-12-05,90,631,Mbaye,,0.873,0.368,0.0223,shot,corner,right-foot,,h,sofascore,16363695

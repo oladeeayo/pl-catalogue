@@ -8,11 +8,11 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 693991,31211,31,4,2026-09-12 14:00:00,87,491,Igor Jesus,Morgan Gibbs-White,0.918,0.496,0.5251,Goal,OpenPlay,RightFoot,Pass,a,understat,31211
 696161,31227,47,5,2026-09-19 16:30:00,75,491,Igor Jesus,Morgan Gibbs-White,0.952,0.382,0.3694,BlockedShot,OpenPlay,RightFoot,Throughball,h,understat,31227
 696163,31227,47,5,2026-09-19 16:30:00,78,491,Igor Jesus,Neco Williams,0.895,0.459,0.0286,BlockedShot,OpenPlay,Head,Aerial,h,understat,31227
-9687823,,102,11,2026-11-21,54,491,Igor Jesus,,21.5,75.3,0.0155,shot,assisted,right-foot,,a,sofascore,16363655
-9688002,,102,11,2026-11-21,60,491,Igor Jesus,,30.0,66.4,0.0129,shot,assisted,right-foot,,a,sofascore,16363655
-9688611,,102,11,2026-11-21,81,491,Igor Jesus,,2.4,50.3,0.5165,shot,corner,head,,a,sofascore,16363655
-9688682,,102,11,2026-11-21,88,491,Igor Jesus,,13.6,44.6,0.0562,shot,regular,right-foot,,a,sofascore,16363655
-9688845,,102,11,2026-11-21,90,491,Igor Jesus,,18.4,56.2,0.017,shot,set-piece,right-foot,,a,sofascore,16363655
-9783675,,119,12,2026-11-27,5,491,Igor Jesus,,13.0,46.2,0.0809,shot,assisted,right-foot,,h,sofascore,16363673
-9913745,,139,14,2026-12-05,50,491,Igor Jesus,,18.4,49.1,0.1653,shot,fast-break,left-foot,,h,sofascore,16363707
-9913864,,139,14,2026-12-05,64,491,Igor Jesus,,24.0,48.1,0.0216,shot,assisted,right-foot,,h,sofascore,16363707
+9687823,,102,11,2026-11-21,54,491,Igor Jesus,,0.785,0.753,0.0155,shot,assisted,right-foot,,a,sofascore,16363655
+9688002,,102,11,2026-11-21,60,491,Igor Jesus,,0.7,0.664,0.0129,shot,assisted,right-foot,,a,sofascore,16363655
+9688611,,102,11,2026-11-21,81,491,Igor Jesus,,0.976,0.503,0.5165,shot,corner,head,,a,sofascore,16363655
+9688682,,102,11,2026-11-21,88,491,Igor Jesus,,0.864,0.446,0.0562,shot,regular,right-foot,,a,sofascore,16363655
+9688845,,102,11,2026-11-21,90,491,Igor Jesus,,0.816,0.562,0.017,shot,set-piece,right-foot,,a,sofascore,16363655
+9783675,,119,12,2026-11-27,5,491,Igor Jesus,,0.87,0.462,0.0809,shot,assisted,right-foot,,h,sofascore,16363673
+9913745,,139,14,2026-12-05,50,491,Igor Jesus,,0.816,0.491,0.1653,shot,fast-break,left-foot,,h,sofascore,16363707
+9913864,,139,14,2026-12-05,64,491,Igor Jesus,,0.76,0.481,0.0216,shot,assisted,right-foot,,h,sofascore,16363707

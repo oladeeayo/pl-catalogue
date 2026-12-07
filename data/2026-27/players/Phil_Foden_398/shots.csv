@@ -9,8 +9,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699028,31243,67,7,2026-10-17 14:00:00,22,398,Foden,Nico O&#039;Reilly,0.887,0.454,0.0325,MissedShots,OpenPlay,Head,Aerial,h,understat,31243
 699040,31243,67,7,2026-10-17 14:00:00,56,398,Foden,Enzo Fernández,0.782,0.539,0.0461,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31243
 700408,31251,72,8,2026-10-24 11:30:00,85,398,Foden,Josko Gvardiol,0.794,0.613,0.031,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31251
-9470612,,99,10,2026-11-07,79,398,Foden,,22.0,64.3,0.0209,shot,set-piece,left-foot,,a,sofascore,16363919
-9470730,,99,10,2026-11-07,90,398,Foden,,18.2,67.3,0.0191,shot,assisted,left-foot,,a,sofascore,16363919
-9684953,,108,11,2026-11-21,52,398,Foden,,13.3,39.1,0.0809,shot,assisted,left-foot,,h,sofascore,16363661
-9915728,,133,14,2026-12-05,63,398,Foden,,15.0,49.3,0.1237,shot,fast-break,left-foot,,a,sofascore,16363700
-9915887,,133,14,2026-12-05,90,398,Foden,,15.4,66.4,0.0195,shot,set-piece,left-foot,,a,sofascore,16363700
+9470612,,99,10,2026-11-07,79,398,Foden,,0.78,0.643,0.0209,shot,set-piece,left-foot,,a,sofascore,16363919
+9470730,,99,10,2026-11-07,90,398,Foden,,0.818,0.673,0.0191,shot,assisted,left-foot,,a,sofascore,16363919
+9684953,,108,11,2026-11-21,52,398,Foden,,0.867,0.391,0.0809,shot,assisted,left-foot,,h,sofascore,16363661
+9915728,,133,14,2026-12-05,63,398,Foden,,0.85,0.493,0.1237,shot,fast-break,left-foot,,a,sofascore,16363700
+9915887,,133,14,2026-12-05,90,398,Foden,,0.846,0.664,0.0195,shot,set-piece,left-foot,,a,sofascore,16363700

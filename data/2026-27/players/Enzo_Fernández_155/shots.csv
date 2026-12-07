@@ -8,14 +8,14 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699041,31243,67,7,2026-10-17 14:00:00,63,155,Enzo,,0.724,0.521,0.0483,MissedShots,DirectFreekick,RightFoot,Standard,h,understat,31243
 699045,31243,67,7,2026-10-17 14:00:00,84,155,Enzo,Erling Haaland,0.897,0.555,0.4571,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31243
 700392,31251,72,8,2026-10-24 11:30:00,11,155,Enzo,Josko Gvardiol,0.847,0.528,0.0333,BlockedShot,FromCorner,RightFoot,HeadPass,a,understat,31251
-9338112,,88,9,2026-10-31,44,155,Enzo,,15.8,32.6,0.0499,shot,assisted,left-foot,,h,sofascore,16363908
-9338937,,88,9,2026-10-31,57,155,Enzo,,12.4,59.1,0.07,shot,assisted,left-foot,,h,sofascore,16363908
-9469290,,99,10,2026-11-07,24,155,Enzo,,4.6,53.3,0.5041,shot,assisted,head,,a,sofascore,16363919
-9470565,,99,10,2026-11-07,73,155,Enzo,,9.7,57.7,0.0801,shot,assisted,left-foot,,a,sofascore,16363919
-9812927,,111,12,2026-11-29,32,155,Enzo,,11.4,69.6,0.0652,shot,regular,right-foot,,a,sofascore,16363664
-9813607,,111,12,2026-11-29,48,155,Enzo,,7.2,37.7,0.1816,shot,fast-break,right-foot,,a,sofascore,16363664
-9813749,,111,12,2026-11-29,52,155,Enzo,,25.8,61.2,0.0284,shot,assisted,right-foot,,a,sofascore,16363664
-9875092,,128,13,2026-12-02,28,155,Enzo,,8.6,43.3,0.1059,shot,assisted,right-foot,,h,sofascore,16363689
-9914881,,133,14,2026-12-05,6,155,Enzo,,5.7,47.4,0.4062,shot,fast-break,left-foot,,a,sofascore,16363700
-9915126,,133,14,2026-12-05,30,155,Enzo,,8.4,51.1,0.0936,shot,assisted,head,,a,sofascore,16363700
-9915730,,133,14,2026-12-05,64,155,Enzo,,10.7,65.6,0.0416,shot,assisted,right-foot,,a,sofascore,16363700
+9338112,,88,9,2026-10-31,44,155,Enzo,,0.842,0.326,0.0499,shot,assisted,left-foot,,h,sofascore,16363908
+9338937,,88,9,2026-10-31,57,155,Enzo,,0.876,0.591,0.07,shot,assisted,left-foot,,h,sofascore,16363908
+9469290,,99,10,2026-11-07,24,155,Enzo,,0.954,0.533,0.5041,shot,assisted,head,,a,sofascore,16363919
+9470565,,99,10,2026-11-07,73,155,Enzo,,0.903,0.577,0.0801,shot,assisted,left-foot,,a,sofascore,16363919
+9812927,,111,12,2026-11-29,32,155,Enzo,,0.886,0.696,0.0652,shot,regular,right-foot,,a,sofascore,16363664
+9813607,,111,12,2026-11-29,48,155,Enzo,,0.928,0.377,0.1816,shot,fast-break,right-foot,,a,sofascore,16363664
+9813749,,111,12,2026-11-29,52,155,Enzo,,0.742,0.612,0.0284,shot,assisted,right-foot,,a,sofascore,16363664
+9875092,,128,13,2026-12-02,28,155,Enzo,,0.914,0.433,0.1059,shot,assisted,right-foot,,h,sofascore,16363689
+9914881,,133,14,2026-12-05,6,155,Enzo,,0.943,0.474,0.4062,shot,fast-break,left-foot,,a,sofascore,16363700
+9915126,,133,14,2026-12-05,30,155,Enzo,,0.916,0.511,0.0936,shot,assisted,head,,a,sofascore,16363700
+9915730,,133,14,2026-12-05,64,155,Enzo,,0.893,0.656,0.0416,shot,assisted,right-foot,,a,sofascore,16363700

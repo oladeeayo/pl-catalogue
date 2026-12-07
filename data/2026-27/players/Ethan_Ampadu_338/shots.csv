@@ -2,10 +2,10 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 691099,31197,17,2,2026-08-30 13:00:00,20,338,Ampadu,,0.719,0.483,0.0134,MissedShots,OpenPlay,RightFoot,None,h,understat,31197
 695016,31219,40,4,2026-09-14 19:00:00,10,338,Ampadu,Anton Stach,0.79,0.539,0.0307,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31219
 697110,31230,51,6,2026-10-10 11:30:00,34,338,Ampadu,,0.817,0.346,0.0096,SavedShot,SetPiece,Head,Aerial,a,understat,31230
-9463729,,97,10,2026-11-07,9,338,Ampadu,,17.5,44.6,0.0503,shot,set-piece,right-foot,,h,sofascore,16363917
-9464392,,97,10,2026-11-07,46,338,Ampadu,,22.9,54.8,0.0527,shot,regular,right-foot,,h,sofascore,16363917
-9464712,,97,10,2026-11-07,63,338,Ampadu,,19.1,46.6,0.0361,shot,assisted,right-foot,,h,sofascore,16363917
-9791984,,117,12,2026-11-28,12,338,Ampadu,,17.6,51.1,0.0834,shot,assisted,right-foot,,h,sofascore,16363671
-9792319,,117,12,2026-11-28,28,338,Ampadu,,7.1,45.4,0.1631,shot,corner,left-foot,,h,sofascore,16363671
-9792716,,117,12,2026-11-28,45,338,Ampadu,,13.6,47.7,0.0506,shot,regular,right-foot,,h,sofascore,16363671
-9875673,,128,13,2026-12-02,50,338,Ampadu,,22.3,57.0,0.0389,shot,assisted,right-foot,,a,sofascore,16363689
+9463729,,97,10,2026-11-07,9,338,Ampadu,,0.825,0.446,0.0503,shot,set-piece,right-foot,,h,sofascore,16363917
+9464392,,97,10,2026-11-07,46,338,Ampadu,,0.771,0.548,0.0527,shot,regular,right-foot,,h,sofascore,16363917
+9464712,,97,10,2026-11-07,63,338,Ampadu,,0.809,0.466,0.0361,shot,assisted,right-foot,,h,sofascore,16363917
+9791984,,117,12,2026-11-28,12,338,Ampadu,,0.824,0.511,0.0834,shot,assisted,right-foot,,h,sofascore,16363671
+9792319,,117,12,2026-11-28,28,338,Ampadu,,0.929,0.454,0.1631,shot,corner,left-foot,,h,sofascore,16363671
+9792716,,117,12,2026-11-28,45,338,Ampadu,,0.864,0.477,0.0506,shot,regular,right-foot,,h,sofascore,16363671
+9875673,,128,13,2026-12-02,50,338,Ampadu,,0.777,0.57,0.0389,shot,assisted,right-foot,,a,sofascore,16363689

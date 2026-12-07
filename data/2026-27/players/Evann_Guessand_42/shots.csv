@@ -1,4 +1,4 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 688603,31182,3,1,2026-08-22 14:00:00,65,42,Guessand,Daichi Kamada,0.788,0.436,0.0401,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31182
-9688631,,105,11,2026-11-21,82,42,Guessand,,7.9,43.0,0.0938,shot,assisted,left-foot,,a,sofascore,16363658
-9811439,,113,12,2026-11-29,73,42,Guessand,,6.7,34.2,0.0153,shot,corner,head,,h,sofascore,16363667
+9688631,,105,11,2026-11-21,82,42,Guessand,,0.921,0.43,0.0938,shot,assisted,left-foot,,a,sofascore,16363658
+9811439,,113,12,2026-11-29,73,42,Guessand,,0.933,0.342,0.0153,shot,corner,head,,h,sofascore,16363667

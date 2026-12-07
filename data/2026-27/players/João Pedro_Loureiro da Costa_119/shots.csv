@@ -2,7 +2,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 689226,31186,7,1,2026-08-23 13:00:00,64,119,Costinha,Pascal Groß,0.76,0.459,0.0239,ShotOnPost,OpenPlay,RightFoot,Pass,h,understat,31186
 689230,31186,7,1,2026-08-23 13:00:00,89,119,Costinha,Ibrahim Osman,0.87,0.509,0.0281,SavedShot,OpenPlay,Head,Cross,h,understat,31186
 701134,31252,78,8,2026-10-25 14:00:00,61,119,Costinha,Diego Gómez,0.842,0.397,0.0614,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31252
-9484334,,92,10,2026-11-08,43,119,Costinha,,4.9,55.0,0.1514,shot,assisted,head,,h,sofascore,16363912
-9701068,,106,11,2026-11-22,19,119,Costinha,,10.7,55.8,0.2777,shot,assisted,right-foot,,a,sofascore,16363659
-9701278,,106,11,2026-11-22,34,119,Costinha,,14.1,51.6,0.0194,shot,assisted,head,,a,sofascore,16363659
-9875441,,122,13,2026-12-02,7,119,Costinha,,24.6,61.1,0.0178,shot,regular,right-foot,,a,sofascore,16363678
+9484334,,92,10,2026-11-08,43,119,Costinha,,0.951,0.55,0.1514,shot,assisted,head,,h,sofascore,16363912
+9701068,,106,11,2026-11-22,19,119,Costinha,,0.893,0.558,0.2777,shot,assisted,right-foot,,a,sofascore,16363659
+9701278,,106,11,2026-11-22,34,119,Costinha,,0.859,0.516,0.0194,shot,assisted,head,,a,sofascore,16363659
+9875441,,122,13,2026-12-02,7,119,Costinha,,0.754,0.611,0.0178,shot,regular,right-foot,,a,sofascore,16363678
