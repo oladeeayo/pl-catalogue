@@ -11,3 +11,4 @@ gw,element,code,name,position,team,opponent,was_home,result,team_score,opp_score
 11,624,519324,Cozier-Duberry,MID,Brighton,Hull City,0,L,0,2,106,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0.0,0.0,0.0,0.0,50,37,0,1,-1
 12,624,519324,Cozier-Duberry,MID,Brighton,Newcastle,1,L,0,1,112,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0.0,0.0,0.0,0.0,50,36,0,1,-1
 13,624,519324,Cozier-Duberry,MID,Brighton,Bournemouth,0,D,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0.0,0.0,0.0,0.0,50,36,0,0,0
+14,624,519324,Cozier-Duberry,MID,Brighton,Nott'm Forest,0,,0,0,139,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0.0,0.0,0.0,0.0,50,36,0,0,0
