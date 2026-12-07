@@ -1,2 +1,3 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-700650,31253,74,8,2026-10-24 14:00:00,84,175,van Ewijk,,0.707,0.442,0.0114,MissedShots,SetPiece,RightFoot,Rebound,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+700650,31253,74,8,2026-10-24 14:00:00,84,175,van Ewijk,,0.707,0.442,0.0114,MissedShots,SetPiece,RightFoot,Rebound,h,understat,31253
+9913119,,137,14,2026-12-05,61,175,van Ewijk,,16.2,18.9,0.0163,shot,throw-in-set-piece,right-foot,,a,sofascore,16363705

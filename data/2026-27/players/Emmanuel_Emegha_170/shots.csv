@@ -1,1 +1,12 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+9686805,,104,11,2026-11-21,25,170,Emegha,,15.5,37.1,0.0557,shot,assisted,left-foot,,h,sofascore,16363657
+9784226,,119,12,2026-11-27,54,170,Emegha,,7.9,46.6,0.7232,shot,regular,left-foot,,a,sofascore,16363673
+9784407,,119,12,2026-11-27,89,170,Emegha,,7.6,46.8,0.0998,shot,assisted,head,,a,sofascore,16363673
+9875186,,124,13,2026-12-02,34,170,Emegha,,10.7,47.5,0.0279,shot,corner,head,,h,sofascore,16363680
+9875318,,124,13,2026-12-02,42,170,Emegha,,10.6,33.9,0.1658,shot,fast-break,left-foot,,h,sofascore,16363680
+9876000,,124,13,2026-12-02,75,170,Emegha,,8.1,49.5,0.1162,shot,assisted,head,,h,sofascore,16363680
+9876007,,124,13,2026-12-02,77,170,Emegha,,6.6,36.0,0.0183,shot,corner,head,,h,sofascore,16363680
+9876042,,124,13,2026-12-02,81,170,Emegha,,9.1,50.7,0.3372,shot,assisted,right-foot,,h,sofascore,16363680
+9908849,,134,14,2026-12-05,63,170,Emegha,,10.5,64.4,0.2385,shot,assisted,right-foot,,h,sofascore,16363701
+9909037,,134,14,2026-12-05,78,170,Emegha,,11.1,56.8,0.3845,shot,assisted,right-foot,,h,sofascore,16363701
+9909102,,134,14,2026-12-05,82,170,Emegha,,0.7,51.8,0.9646,shot,fast-break,right-foot,,h,sofascore,16363701

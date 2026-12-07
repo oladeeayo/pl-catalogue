@@ -1,14 +1,24 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688587,31182,3,1,2026-08-22 14:00:00,11,237,Ndiaye,Merlin Röhl,0.864,0.394,0.0855,SavedShot,OpenPlay,RightFoot,Pass,h
-688601,31182,3,1,2026-08-22 14:00:00,55,237,Ndiaye,Thierno Barry,0.874,0.466,0.1336,SavedShot,OpenPlay,RightFoot,Cross,h
-690401,31193,12,2,2026-08-29 14:00:00,8,237,Ndiaye,James Tarkowski,0.743,0.349,0.014,MissedShots,SetPiece,RightFoot,HeadPass,a
-690405,31193,12,2,2026-08-29 14:00:00,16,237,Ndiaye,Tyrique George,0.755,0.66,0.0149,SavedShot,OpenPlay,RightFoot,Pass,a
-692327,31202,26,3,2026-09-05 14:00:00,47,237,Ndiaye,Elliot Anderson,0.894,0.613,0.0327,MissedShots,OpenPlay,Head,Cross,h
-696482,31222,45,5,2026-09-20 13:00:00,62,237,Ndiaye,Mathis Cherki,0.789,0.273,0.0259,BlockedShot,OpenPlay,LeftFoot,Pass,h
-696488,31222,45,5,2026-09-20 13:00:00,72,237,Ndiaye,Mathis Cherki,0.82,0.432,0.0755,BlockedShot,OpenPlay,LeftFoot,Pass,h
-699033,31243,67,7,2026-10-17 14:00:00,39,237,Ndiaye,Mateo Kovacic,0.861,0.303,0.0442,BlockedShot,OpenPlay,LeftFoot,Pass,h
-699046,31243,67,7,2026-10-17 14:00:00,84,237,Ndiaye,Erling Haaland,0.931,0.485,0.5664,ShotOnPost,OpenPlay,RightFoot,HeadPass,h
-699047,31243,67,7,2026-10-17 14:00:00,84,237,Ndiaye,,0.958,0.497,0.1785,MissedShots,OpenPlay,Head,Aerial,h
-699049,31243,67,7,2026-10-17 14:00:00,95,237,Ndiaye,Erling Haaland,0.846,0.454,0.0892,MissedShots,OpenPlay,LeftFoot,BallTouch,h
-700393,31251,72,8,2026-10-24 11:30:00,12,237,Ndiaye,Mathis Cherki,0.831,0.329,0.0365,SavedShot,FromCorner,LeftFoot,TakeOn,a
-700397,31251,72,8,2026-10-24 11:30:00,27,237,Ndiaye,Mathis Cherki,0.865,0.333,0.0527,ShotOnPost,OpenPlay,LeftFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688587,31182,3,1,2026-08-22 14:00:00,11,237,Ndiaye,Merlin Röhl,0.864,0.394,0.0855,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31182
+688601,31182,3,1,2026-08-22 14:00:00,55,237,Ndiaye,Thierno Barry,0.874,0.466,0.1336,SavedShot,OpenPlay,RightFoot,Cross,h,understat,31182
+690401,31193,12,2,2026-08-29 14:00:00,8,237,Ndiaye,James Tarkowski,0.743,0.349,0.014,MissedShots,SetPiece,RightFoot,HeadPass,a,understat,31193
+690405,31193,12,2,2026-08-29 14:00:00,16,237,Ndiaye,Tyrique George,0.755,0.66,0.0149,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31193
+692327,31202,26,3,2026-09-05 14:00:00,47,237,Ndiaye,Elliot Anderson,0.894,0.613,0.0327,MissedShots,OpenPlay,Head,Cross,h,understat,31202
+696482,31222,45,5,2026-09-20 13:00:00,62,237,Ndiaye,Mathis Cherki,0.789,0.273,0.0259,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31222
+696488,31222,45,5,2026-09-20 13:00:00,72,237,Ndiaye,Mathis Cherki,0.82,0.432,0.0755,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31222
+699033,31243,67,7,2026-10-17 14:00:00,39,237,Ndiaye,Mateo Kovacic,0.861,0.303,0.0442,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31243
+699046,31243,67,7,2026-10-17 14:00:00,84,237,Ndiaye,Erling Haaland,0.931,0.485,0.5664,ShotOnPost,OpenPlay,RightFoot,HeadPass,h,understat,31243
+699047,31243,67,7,2026-10-17 14:00:00,84,237,Ndiaye,,0.958,0.497,0.1785,MissedShots,OpenPlay,Head,Aerial,h,understat,31243
+699049,31243,67,7,2026-10-17 14:00:00,95,237,Ndiaye,Erling Haaland,0.846,0.454,0.0892,MissedShots,OpenPlay,LeftFoot,BallTouch,h,understat,31243
+700393,31251,72,8,2026-10-24 11:30:00,12,237,Ndiaye,Mathis Cherki,0.831,0.329,0.0365,SavedShot,FromCorner,LeftFoot,TakeOn,a,understat,31251
+700397,31251,72,8,2026-10-24 11:30:00,27,237,Ndiaye,Mathis Cherki,0.865,0.333,0.0527,ShotOnPost,OpenPlay,LeftFoot,Pass,a,understat,31251
+9337497,,88,9,2026-10-31,22,237,Ndiaye,,6.8,48.5,0.1315,shot,corner,head,,h,sofascore,16363908
+9337563,,88,9,2026-10-31,25,237,Ndiaye,,9.7,68.4,0.0487,shot,assisted,right-foot,,h,sofascore,16363908
+9338839,,88,9,2026-10-31,52,237,Ndiaye,,10.4,70.4,0.0458,shot,fast-break,right-foot,,h,sofascore,16363908
+9339334,,88,9,2026-10-31,76,237,Ndiaye,,3.2,61.3,0.1904,shot,assisted,right-foot,,h,sofascore,16363908
+9813754,,111,12,2026-11-29,54,237,Ndiaye,,15.7,68.6,0.0918,shot,fast-break,right-foot,,a,sofascore,16363664
+9875305,,128,13,2026-12-02,40,237,Ndiaye,,13.8,31.8,0.0387,shot,regular,left-foot,,h,sofascore,16363689
+9875339,,128,13,2026-12-02,45,237,Ndiaye,,9.0,65.2,0.0334,shot,set-piece,left-foot,,h,sofascore,16363689
+9875762,,128,13,2026-12-02,59,237,Ndiaye,,12.2,72.0,0.0202,shot,assisted,left-foot,,h,sofascore,16363689
+9914936,,133,14,2026-12-05,14,237,Ndiaye,,14.2,58.2,0.0955,shot,assisted,left-foot,,a,sofascore,16363700
+9915626,,133,14,2026-12-05,49,237,Ndiaye,,21.3,63.4,0.0657,shot,fast-break,left-foot,,a,sofascore,16363700

@@ -1,8 +1,15 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-696489,31222,45,5,2026-09-20 13:00:00,77,400,Doku,Antoine Semenyo,0.864,0.534,0.1168,BlockedShot,OpenPlay,RightFoot,Pass,h
-698258,31238,58,6,2026-10-11 15:30:00,64,400,Doku,Enzo Fernández,0.875,0.706,0.0415,BlockedShot,OpenPlay,RightFoot,Pass,a
-698260,31238,58,6,2026-10-11 15:30:00,67,400,Doku,Elliot Anderson,0.838,0.652,0.0569,Goal,OpenPlay,RightFoot,Chipped,a
-699034,31243,67,7,2026-10-17 14:00:00,39,400,Doku,,0.858,0.544,0.0863,BlockedShot,OpenPlay,LeftFoot,Rebound,h
-700399,31251,72,8,2026-10-24 11:30:00,35,400,Doku,Elliot Anderson,0.868,0.687,0.0473,BlockedShot,OpenPlay,RightFoot,Pass,a
-700404,31251,72,8,2026-10-24 11:30:00,58,400,Doku,Elliot Anderson,0.806,0.583,0.0996,MissedShots,OpenPlay,RightFoot,Chipped,a
-700410,31251,72,8,2026-10-24 11:30:00,88,400,Doku,Ryan McAidoo,0.903,0.652,0.0502,MissedShots,OpenPlay,RightFoot,Cross,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+696489,31222,45,5,2026-09-20 13:00:00,77,400,Doku,Antoine Semenyo,0.864,0.534,0.1168,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31222
+698258,31238,58,6,2026-10-11 15:30:00,64,400,Doku,Enzo Fernández,0.875,0.706,0.0415,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31238
+698260,31238,58,6,2026-10-11 15:30:00,67,400,Doku,Elliot Anderson,0.838,0.652,0.0569,Goal,OpenPlay,RightFoot,Chipped,a,understat,31238
+699034,31243,67,7,2026-10-17 14:00:00,39,400,Doku,,0.858,0.544,0.0863,BlockedShot,OpenPlay,LeftFoot,Rebound,h,understat,31243
+700399,31251,72,8,2026-10-24 11:30:00,35,400,Doku,Elliot Anderson,0.868,0.687,0.0473,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31251
+700404,31251,72,8,2026-10-24 11:30:00,58,400,Doku,Elliot Anderson,0.806,0.583,0.0996,MissedShots,OpenPlay,RightFoot,Chipped,a,understat,31251
+700410,31251,72,8,2026-10-24 11:30:00,88,400,Doku,Ryan McAidoo,0.903,0.652,0.0502,MissedShots,OpenPlay,RightFoot,Cross,a,understat,31251
+9337216,,88,9,2026-10-31,9,400,Doku,,13.9,34.6,0.0281,shot,assisted,right-foot,,h,sofascore,16363908
+9338991,,88,9,2026-10-31,59,400,Doku,,12.9,38.0,0.0473,shot,assisted,right-foot,,h,sofascore,16363908
+9339832,,88,9,2026-10-31,90,400,Doku,,3.5,34.4,0.0622,shot,assisted,left-foot,,h,sofascore,16363908
+9468962,,99,10,2026-11-07,8,400,Doku,,9.7,39.8,0.1581,shot,assisted,left-foot,,a,sofascore,16363919
+9684565,,108,11,2026-11-21,45,400,Doku,,13.6,31.3,0.0365,shot,assisted,right-foot,,h,sofascore,16363661
+9812918,,111,12,2026-11-29,31,400,Doku,,14.5,31.0,0.0392,shot,assisted,right-foot,,a,sofascore,16363664
+9875331,,128,13,2026-12-02,44,400,Doku,,15.2,37.8,0.0614,shot,assisted,right-foot,,h,sofascore,16363689

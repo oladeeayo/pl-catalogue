@@ -1,15 +1,21 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-691039,31195,19,2,2026-08-30 13:00:00,5,542,E.Le Fée,Nilson Angulo,0.916,0.706,0.0489,MissedShots,OpenPlay,LeftFoot,Pass,h
-691043,31195,19,2,2026-08-30 13:00:00,31,542,E.Le Fée,,0.714,0.567,0.0121,MissedShots,OpenPlay,RightFoot,None,h
-691045,31195,19,2,2026-08-30 13:00:00,45,542,E.Le Fée,,0.964,0.337,0.0597,MissedShots,OpenPlay,RightFoot,None,h
-691054,31195,19,2,2026-08-30 13:00:00,80,542,E.Le Fée,Granit Xhaka,0.939,0.655,0.0818,SavedShot,OpenPlay,LeftFoot,Chipped,h
-692403,31205,22,3,2026-09-05 14:00:00,19,542,E.Le Fée,Brian Brobbey,0.861,0.35,0.0592,ShotOnPost,OpenPlay,RightFoot,BallTouch,a
-692419,31205,22,3,2026-09-05 14:00:00,81,542,E.Le Fée,,0.885,0.5,0.7612,Goal,Penalty,RightFoot,Standard,a
-692424,31205,22,3,2026-09-05 14:00:00,91,542,E.Le Fée,,0.772,0.333,0.0116,MissedShots,OpenPlay,RightFoot,Aerial,a
-694259,31216,36,4,2026-09-12 19:00:00,5,542,E.Le Fée,Brian Brobbey,0.403,0.295,0.0094,MissedShots,OpenPlay,RightFoot,BallTouch,h
-694268,31216,36,4,2026-09-12 19:00:00,43,542,E.Le Fée,Granit Xhaka,0.77,0.327,0.0194,MissedShots,FromCorner,LeftFoot,Pass,h
-694271,31216,36,4,2026-09-12 19:00:00,55,542,E.Le Fée,,0.885,0.5,0.7612,SavedShot,Penalty,RightFoot,Standard,h
-697475,31234,60,6,2026-10-10 14:00:00,79,542,E.Le Fée,Noah Sadiki,0.806,0.651,0.0424,BlockedShot,SetPiece,RightFoot,LayOff,h
-699580,31246,61,7,2026-10-18 13:00:00,72,542,E.Le Fée,Granit Xhaka,0.711,0.388,0.0085,MissedShots,OpenPlay,RightFoot,HeadPass,a
-701524,31259,80,8,2026-10-25 16:30:00,29,542,E.Le Fée,,0.879,0.84,0.0495,BlockedShot,DirectFreekick,RightFoot,Standard,h
-701528,31259,80,8,2026-10-25 16:30:00,57,542,E.Le Fée,Chris Rigg,0.785,0.466,0.0283,BlockedShot,OpenPlay,RightFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+691039,31195,19,2,2026-08-30 13:00:00,5,542,E.Le Fée,Nilson Angulo,0.916,0.706,0.0489,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31195
+691043,31195,19,2,2026-08-30 13:00:00,31,542,E.Le Fée,,0.714,0.567,0.0121,MissedShots,OpenPlay,RightFoot,None,h,understat,31195
+691045,31195,19,2,2026-08-30 13:00:00,45,542,E.Le Fée,,0.964,0.337,0.0597,MissedShots,OpenPlay,RightFoot,None,h,understat,31195
+691054,31195,19,2,2026-08-30 13:00:00,80,542,E.Le Fée,Granit Xhaka,0.939,0.655,0.0818,SavedShot,OpenPlay,LeftFoot,Chipped,h,understat,31195
+692403,31205,22,3,2026-09-05 14:00:00,19,542,E.Le Fée,Brian Brobbey,0.861,0.35,0.0592,ShotOnPost,OpenPlay,RightFoot,BallTouch,a,understat,31205
+692419,31205,22,3,2026-09-05 14:00:00,81,542,E.Le Fée,,0.885,0.5,0.7612,Goal,Penalty,RightFoot,Standard,a,understat,31205
+692424,31205,22,3,2026-09-05 14:00:00,91,542,E.Le Fée,,0.772,0.333,0.0116,MissedShots,OpenPlay,RightFoot,Aerial,a,understat,31205
+694259,31216,36,4,2026-09-12 19:00:00,5,542,E.Le Fée,Brian Brobbey,0.403,0.295,0.0094,MissedShots,OpenPlay,RightFoot,BallTouch,h,understat,31216
+694268,31216,36,4,2026-09-12 19:00:00,43,542,E.Le Fée,Granit Xhaka,0.77,0.327,0.0194,MissedShots,FromCorner,LeftFoot,Pass,h,understat,31216
+694271,31216,36,4,2026-09-12 19:00:00,55,542,E.Le Fée,,0.885,0.5,0.7612,SavedShot,Penalty,RightFoot,Standard,h,understat,31216
+697475,31234,60,6,2026-10-10 14:00:00,79,542,E.Le Fée,Noah Sadiki,0.806,0.651,0.0424,BlockedShot,SetPiece,RightFoot,LayOff,h,understat,31234
+699580,31246,61,7,2026-10-18 13:00:00,72,542,E.Le Fée,Granit Xhaka,0.711,0.388,0.0085,MissedShots,OpenPlay,RightFoot,HeadPass,a,understat,31246
+701524,31259,80,8,2026-10-25 16:30:00,29,542,E.Le Fée,,0.879,0.84,0.0495,BlockedShot,DirectFreekick,RightFoot,Standard,h,understat,31259
+701528,31259,80,8,2026-10-25 16:30:00,57,542,E.Le Fée,Chris Rigg,0.785,0.466,0.0283,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31259
+9338643,,85,9,2026-10-31,48,542,E.Le Fée,,11.8,64.6,0.0584,shot,regular,right-foot,,a,sofascore,16363905
+9339142,,85,9,2026-10-31,67,542,E.Le Fée,,11.5,50.0,0.7884,shot,penalty,right-foot,,a,sofascore,16363905
+9484157,,100,10,2026-11-08,36,542,E.Le Fée,,11.5,50.0,0.7884,shot,penalty,right-foot,,h,sofascore,16363920
+9687946,,101,11,2026-11-21,58,542,E.Le Fée,,22.5,33.3,0.0213,shot,assisted,right-foot,,a,sofascore,16363654
+9688294,,101,11,2026-11-21,72,542,E.Le Fée,,24.4,59.1,0.0696,shot,free-kick,right-foot,,a,sofascore,16363654
+9810124,,120,12,2026-11-29,25,542,E.Le Fée,,23.5,42.1,0.0672,shot,free-kick,right-foot,,h,sofascore,16363675

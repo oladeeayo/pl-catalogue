@@ -1,10 +1,13 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-691312,31198,18,2,2026-08-30 15:30:00,11,417,Dalot,Bryan Mbeumo,0.856,0.342,0.0911,SavedShot,OpenPlay,LeftFoot,TakeOn,h
-691325,31198,18,2,2026-08-30 15:30:00,44,417,Dalot,Youri Tielemans,0.745,0.339,0.0194,MissedShots,OpenPlay,RightFoot,Pass,h
-691331,31198,18,2,2026-08-30 15:30:00,52,417,Dalot,,0.849,0.495,0.0667,BlockedShot,FromCorner,RightFoot,Rebound,h
-691339,31198,18,2,2026-08-30 15:30:00,63,417,Dalot,Bruno Fernandes,0.914,0.579,0.0498,MissedShots,FromCorner,Head,Cross,h
-692856,31208,30,3,2026-09-06 13:00:00,20,417,Dalot,,0.734,0.469,0.0152,BlockedShot,FromCorner,RightFoot,None,a
-694681,31218,39,4,2026-09-13 15:30:00,46,417,Dalot,,0.768,0.483,0.0202,MissedShots,FromCorner,RightFoot,None,h
-696659,31229,50,5,2026-09-20 15:30:00,23,417,Dalot,Bruno Fernandes,0.766,0.483,0.0262,MissedShots,OpenPlay,LeftFoot,Pass,a
-696682,31229,50,5,2026-09-20 15:30:00,69,417,Dalot,Bruno Fernandes,0.875,0.534,0.0448,MissedShots,SetPiece,Head,Cross,a
-701147,31256,79,8,2026-10-25 14:00:00,17,417,Dalot,Mason Mount,0.864,0.747,0.0293,MissedShots,OpenPlay,LeftFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+691312,31198,18,2,2026-08-30 15:30:00,11,417,Dalot,Bryan Mbeumo,0.856,0.342,0.0911,SavedShot,OpenPlay,LeftFoot,TakeOn,h,understat,31198
+691325,31198,18,2,2026-08-30 15:30:00,44,417,Dalot,Youri Tielemans,0.745,0.339,0.0194,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31198
+691331,31198,18,2,2026-08-30 15:30:00,52,417,Dalot,,0.849,0.495,0.0667,BlockedShot,FromCorner,RightFoot,Rebound,h,understat,31198
+691339,31198,18,2,2026-08-30 15:30:00,63,417,Dalot,Bruno Fernandes,0.914,0.579,0.0498,MissedShots,FromCorner,Head,Cross,h,understat,31198
+692856,31208,30,3,2026-09-06 13:00:00,20,417,Dalot,,0.734,0.469,0.0152,BlockedShot,FromCorner,RightFoot,None,a,understat,31208
+694681,31218,39,4,2026-09-13 15:30:00,46,417,Dalot,,0.768,0.483,0.0202,MissedShots,FromCorner,RightFoot,None,h,understat,31218
+696659,31229,50,5,2026-09-20 15:30:00,23,417,Dalot,Bruno Fernandes,0.766,0.483,0.0262,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31229
+696682,31229,50,5,2026-09-20 15:30:00,69,417,Dalot,Bruno Fernandes,0.875,0.534,0.0448,MissedShots,SetPiece,Head,Cross,a,understat,31229
+701147,31256,79,8,2026-10-25 14:00:00,17,417,Dalot,Mason Mount,0.864,0.747,0.0293,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31256
+9486923,,98,10,2026-11-08,29,417,Dalot,,28.2,51.7,0.0142,shot,corner,right-foot,,h,sofascore,16363918
+9911658,,137,14,2026-12-05,2,417,Dalot,,24.5,51.9,0.028,shot,regular,right-foot,,h,sofascore,16363705
+9912141,,137,14,2026-12-05,24,417,Dalot,,19.8,50.5,0.0597,shot,assisted,left-foot,,h,sofascore,16363705

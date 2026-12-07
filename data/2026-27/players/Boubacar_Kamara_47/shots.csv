@@ -1,3 +1,6 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-695675,31221,48,5,2026-09-19 11:30:00,48,47,Kamara,John McGinn,0.878,0.37,0.0766,MissedShots,OpenPlay,RightFoot,Pass,a
-697337,31231,52,6,2026-10-10 14:00:00,86,47,Kamara,,0.859,0.349,0.0517,MissedShots,OpenPlay,RightFoot,None,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+695675,31221,48,5,2026-09-19 11:30:00,48,47,Kamara,John McGinn,0.878,0.37,0.0766,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31221
+697337,31231,52,6,2026-10-10 14:00:00,86,47,Kamara,,0.859,0.349,0.0517,MissedShots,OpenPlay,RightFoot,None,h,understat,31231
+9486724,,98,10,2026-11-08,7,47,Kamara,,4.0,69.0,0.0427,shot,assisted,right-foot,,a,sofascore,16363918
+9795349,,116,12,2026-11-28,12,47,Kamara,,15.4,53.4,0.1883,shot,fast-break,right-foot,,a,sofascore,16363670
+9796596,,116,12,2026-11-28,66,47,Kamara,,17.3,51.3,0.0503,shot,assisted,right-foot,,a,sofascore,16363670

@@ -1,13 +1,19 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-691040,31195,19,2,2026-08-30 13:00:00,14,261,Iwobi,,0.754,0.694,0.0127,BlockedShot,FromCorner,RightFoot,Aerial,a
-692371,31204,24,3,2026-09-05 14:00:00,22,261,Iwobi,Antonee Robinson,0.855,0.693,0.0531,BlockedShot,OpenPlay,RightFoot,Pass,h
-694054,31214,35,4,2026-09-12 14:00:00,48,261,Iwobi,Gonzalo García,0.847,0.632,0.097,BlockedShot,OpenPlay,RightFoot,Pass,a
-694055,31214,35,4,2026-09-12 14:00:00,48,261,Iwobi,,0.848,0.619,0.0847,BlockedShot,OpenPlay,RightFoot,Rebound,a
-696674,31229,50,5,2026-09-20 15:30:00,41,261,Iwobi,Gonzalo García,0.919,0.591,0.3845,SavedShot,OpenPlay,RightFoot,Throughball,h
-696677,31229,50,5,2026-09-20 15:30:00,60,261,Iwobi,Sander Berge,0.871,0.68,0.0571,BlockedShot,OpenPlay,LeftFoot,Pass,h
-699051,31241,65,7,2026-10-17 14:00:00,2,261,Iwobi,Joshua King,0.844,0.718,0.0281,BlockedShot,OpenPlay,RightFoot,Pass,h
-699057,31241,65,7,2026-10-17 14:00:00,32,261,Iwobi,Sander Berge,0.831,0.391,0.0573,Goal,OpenPlay,RightFoot,Pass,h
-699060,31241,65,7,2026-10-17 14:00:00,40,261,Iwobi,,0.852,0.691,0.0271,MissedShots,FromCorner,LeftFoot,None,h
-699064,31241,65,7,2026-10-17 14:00:00,57,261,Iwobi,Gonzalo García,0.891,0.505,0.3699,SavedShot,OpenPlay,RightFoot,HeadPass,h
-699066,31241,65,7,2026-10-17 14:00:00,69,261,Iwobi,Oscar Bobb,0.784,0.741,0.0192,MissedShots,OpenPlay,RightFoot,Pass,h
-700634,31253,74,8,2026-10-24 14:00:00,17,261,Iwobi,,0.896,0.619,0.0732,MissedShots,OpenPlay,RightFoot,Rebound,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+691040,31195,19,2,2026-08-30 13:00:00,14,261,Iwobi,,0.754,0.694,0.0127,BlockedShot,FromCorner,RightFoot,Aerial,a,understat,31195
+692371,31204,24,3,2026-09-05 14:00:00,22,261,Iwobi,Antonee Robinson,0.855,0.693,0.0531,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31204
+694054,31214,35,4,2026-09-12 14:00:00,48,261,Iwobi,Gonzalo García,0.847,0.632,0.097,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31214
+694055,31214,35,4,2026-09-12 14:00:00,48,261,Iwobi,,0.848,0.619,0.0847,BlockedShot,OpenPlay,RightFoot,Rebound,a,understat,31214
+696674,31229,50,5,2026-09-20 15:30:00,41,261,Iwobi,Gonzalo García,0.919,0.591,0.3845,SavedShot,OpenPlay,RightFoot,Throughball,h,understat,31229
+696677,31229,50,5,2026-09-20 15:30:00,60,261,Iwobi,Sander Berge,0.871,0.68,0.0571,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31229
+699051,31241,65,7,2026-10-17 14:00:00,2,261,Iwobi,Joshua King,0.844,0.718,0.0281,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31241
+699057,31241,65,7,2026-10-17 14:00:00,32,261,Iwobi,Sander Berge,0.831,0.391,0.0573,Goal,OpenPlay,RightFoot,Pass,h,understat,31241
+699060,31241,65,7,2026-10-17 14:00:00,40,261,Iwobi,,0.852,0.691,0.0271,MissedShots,FromCorner,LeftFoot,None,h,understat,31241
+699064,31241,65,7,2026-10-17 14:00:00,57,261,Iwobi,Gonzalo García,0.891,0.505,0.3699,SavedShot,OpenPlay,RightFoot,HeadPass,h,understat,31241
+699066,31241,65,7,2026-10-17 14:00:00,69,261,Iwobi,Oscar Bobb,0.784,0.741,0.0192,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31241
+700634,31253,74,8,2026-10-24 14:00:00,17,261,Iwobi,,0.896,0.619,0.0732,MissedShots,OpenPlay,RightFoot,Rebound,a,understat,31253
+9343890,,81,9,2026-10-31,5,261,Iwobi,,12.8,51.9,0.2822,shot,fast-break,right-foot,,a,sofascore,16363901
+9345177,,81,9,2026-10-31,63,261,Iwobi,,6.7,48.5,0.2437,shot,regular,head,,a,sofascore,16363901
+9345277,,81,9,2026-10-31,75,261,Iwobi,,11.9,40.5,0.1027,shot,fast-break,right-foot,,a,sofascore,16363901
+9893619,,130,13,2026-12-03,47,261,Iwobi,,8.8,51.7,0.1307,shot,assisted,head,,a,sofascore,16363693
+9893621,,130,13,2026-12-03,48,261,Iwobi,,25.9,35.2,0.0262,shot,assisted,right-foot,,a,sofascore,16363693
+9928319,,135,14,2026-12-06,80,261,Iwobi,,13.7,42.1,0.178,shot,assisted,left-foot,,a,sofascore,16363702

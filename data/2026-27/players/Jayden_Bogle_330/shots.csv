@@ -1,11 +1,21 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-692286,31206,23,3,2026-09-05 14:00:00,14,330,Bogle,Ao Tanaka,0.992,0.466,0.9669,Goal,FromCorner,RightFoot,Rebound,a
-695017,31219,40,4,2026-09-14 19:00:00,13,330,Bogle,James Justin,0.952,0.454,0.1292,SavedShot,OpenPlay,LeftFoot,HeadPass,h
-695018,31219,40,4,2026-09-14 19:00:00,24,330,Bogle,,0.847,0.276,0.0211,SavedShot,FromCorner,RightFoot,None,h
-695024,31219,40,4,2026-09-14 19:00:00,33,330,Bogle,Dominic Calvert-Lewin,0.924,0.492,0.0802,Goal,OpenPlay,Head,None,h
-696448,31225,44,5,2026-09-20 13:00:00,28,330,Bogle,Gabriel Gudmundsson,0.894,0.361,0.04,BlockedShot,OpenPlay,RightFoot,Cross,h
-696450,31225,44,5,2026-09-20 13:00:00,32,330,Bogle,,0.746,0.377,0.015,BlockedShot,FromCorner,LeftFoot,None,h
-697108,31230,51,6,2026-10-10 11:30:00,26,330,Bogle,,0.958,0.588,0.4702,SavedShot,OpenPlay,RightFoot,None,a
-699514,31247,66,7,2026-10-18 13:00:00,41,330,Bogle,Ethan Ampadu,0.86,0.373,0.0613,SavedShot,OpenPlay,RightFoot,Pass,h
-701518,31259,80,8,2026-10-25 16:30:00,2,330,Bogle,Ao Tanaka,0.799,0.415,0.0535,MissedShots,OpenPlay,RightFoot,TakeOn,a
-701531,31259,80,8,2026-10-25 16:30:00,59,330,Bogle,Brenden Aaronson,0.862,0.363,0.0633,BlockedShot,OpenPlay,RightFoot,BallRecovery,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+692286,31206,23,3,2026-09-05 14:00:00,14,330,Bogle,Ao Tanaka,0.992,0.466,0.9669,Goal,FromCorner,RightFoot,Rebound,a,understat,31206
+695017,31219,40,4,2026-09-14 19:00:00,13,330,Bogle,James Justin,0.952,0.454,0.1292,SavedShot,OpenPlay,LeftFoot,HeadPass,h,understat,31219
+695018,31219,40,4,2026-09-14 19:00:00,24,330,Bogle,,0.847,0.276,0.0211,SavedShot,FromCorner,RightFoot,None,h,understat,31219
+695024,31219,40,4,2026-09-14 19:00:00,33,330,Bogle,Dominic Calvert-Lewin,0.924,0.492,0.0802,Goal,OpenPlay,Head,None,h,understat,31219
+696448,31225,44,5,2026-09-20 13:00:00,28,330,Bogle,Gabriel Gudmundsson,0.894,0.361,0.04,BlockedShot,OpenPlay,RightFoot,Cross,h,understat,31225
+696450,31225,44,5,2026-09-20 13:00:00,32,330,Bogle,,0.746,0.377,0.015,BlockedShot,FromCorner,LeftFoot,None,h,understat,31225
+697108,31230,51,6,2026-10-10 11:30:00,26,330,Bogle,,0.958,0.588,0.4702,SavedShot,OpenPlay,RightFoot,None,a,understat,31230
+699514,31247,66,7,2026-10-18 13:00:00,41,330,Bogle,Ethan Ampadu,0.86,0.373,0.0613,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31247
+701518,31259,80,8,2026-10-25 16:30:00,2,330,Bogle,Ao Tanaka,0.799,0.415,0.0535,MissedShots,OpenPlay,RightFoot,TakeOn,a,understat,31259
+701531,31259,80,8,2026-10-25 16:30:00,59,330,Bogle,Brenden Aaronson,0.862,0.363,0.0633,BlockedShot,OpenPlay,RightFoot,BallRecovery,a,understat,31259
+9464823,,97,10,2026-11-07,71,330,Bogle,,15.3,55.0,0.0266,shot,corner,right-foot,,h,sofascore,16363917
+9464826,,97,10,2026-11-07,71,330,Bogle,,14.4,55.4,0.0299,shot,corner,right-foot,,h,sofascore,16363917
+9464828,,97,10,2026-11-07,71,330,Bogle,,15.4,54.8,0.0526,shot,corner,left-foot,,h,sofascore,16363917
+9687820,,104,11,2026-11-21,49,330,Bogle,,21.8,66.4,0.014,shot,throw-in-set-piece,right-foot,,a,sofascore,16363657
+9688205,,104,11,2026-11-21,62,330,Bogle,,17.3,68.9,0.0328,shot,assisted,right-foot,,a,sofascore,16363657
+9688529,,104,11,2026-11-21,77,330,Bogle,,23.1,69.1,0.0096,shot,throw-in-set-piece,right-foot,,a,sofascore,16363657
+9791996,,117,12,2026-11-28,12,330,Bogle,,18.0,68.5,0.0198,shot,corner,right-foot,,h,sofascore,16363671
+9792248,,117,12,2026-11-28,24,330,Bogle,,10.9,71.8,0.0241,shot,corner,right-foot,,h,sofascore,16363671
+9793616,,117,12,2026-11-28,70,330,Bogle,,12.5,49.5,0.5474,shot,assisted,left-foot,,h,sofascore,16363671
+9910405,,136,14,2026-12-05,25,330,Bogle,,19.5,54.1,0.017,shot,corner,left-foot,,h,sofascore,16363703

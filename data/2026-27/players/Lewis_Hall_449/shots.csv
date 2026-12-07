@@ -1,7 +1,10 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-690581,31194,15,2,2026-08-29 16:30:00,48,449,Hall,Harvey Barnes,0.846,0.638,0.0564,MissedShots,OpenPlay,RightFoot,BallTouch,a
-692069,31201,27,3,2026-09-05 11:30:00,59,449,Hall,Anthony Elanga,0.811,0.342,0.0295,MissedShots,FromCorner,LeftFoot,Pass,h
-695029,31219,40,4,2026-09-14 19:00:00,53,449,Hall,Matias Fernandez-Pardo,0.79,0.723,0.0126,SavedShot,OpenPlay,LeftFoot,Pass,a
-695909,31223,46,5,2026-09-19 14:00:00,6,449,Hall,Harvey Barnes,0.894,0.69,0.0959,Goal,OpenPlay,LeftFoot,Pass,h
-695913,31223,46,5,2026-09-19 14:00:00,32,449,Hall,Jacob Murphy,0.971,0.603,0.1247,MissedShots,OpenPlay,RightFoot,Cross,h
-698545,31239,54,6,2026-10-12 19:00:00,71,449,Hall,Nico González,0.764,0.661,0.021,SavedShot,FromCorner,LeftFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+690581,31194,15,2,2026-08-29 16:30:00,48,449,Hall,Harvey Barnes,0.846,0.638,0.0564,MissedShots,OpenPlay,RightFoot,BallTouch,a,understat,31194
+692069,31201,27,3,2026-09-05 11:30:00,59,449,Hall,Anthony Elanga,0.811,0.342,0.0295,MissedShots,FromCorner,LeftFoot,Pass,h,understat,31201
+695029,31219,40,4,2026-09-14 19:00:00,53,449,Hall,Matias Fernandez-Pardo,0.79,0.723,0.0126,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31219
+695909,31223,46,5,2026-09-19 14:00:00,6,449,Hall,Harvey Barnes,0.894,0.69,0.0959,Goal,OpenPlay,LeftFoot,Pass,h,understat,31223
+695913,31223,46,5,2026-09-19 14:00:00,32,449,Hall,Jacob Murphy,0.971,0.603,0.1247,MissedShots,OpenPlay,RightFoot,Cross,h,understat,31223
+698545,31239,54,6,2026-10-12 19:00:00,71,449,Hall,Nico González,0.764,0.661,0.021,SavedShot,FromCorner,LeftFoot,Pass,a,understat,31239
+9468163,,95,10,2026-11-07,88,449,Hall,,12.2,44.6,0.2433,shot,regular,right-foot,,a,sofascore,16363915
+9927899,,138,14,2026-12-06,57,449,Hall,,21.9,28.4,0.0172,shot,corner,left-foot,,h,sofascore,16363706
+9929032,,138,14,2026-12-06,90,449,Hall,,10.4,43.1,0.1324,shot,regular,right-foot,,h,sofascore,16363706

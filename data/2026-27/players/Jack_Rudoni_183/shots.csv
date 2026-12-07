@@ -1,11 +1,24 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688514,31180,1,1,2026-08-21 19:00:00,85,183,Rudoni,Victor Torp,0.914,0.495,0.5053,SavedShot,OpenPlay,Head,Aerial,a
-690385,31192,13,2,2026-08-29 14:00:00,6,183,Rudoni,Taiwo Awoniyi,0.767,0.522,0.0253,BlockedShot,OpenPlay,LeftFoot,Pass,h
-692320,31202,26,3,2026-09-05 14:00:00,23,183,Rudoni,Bobby Thomas,0.951,0.435,0.4385,SavedShot,OpenPlay,Head,HeadPass,a
-694491,31217,38,4,2026-09-13 13:00:00,22,183,Rudoni,Jay Dasilva,0.899,0.564,0.0333,MissedShots,OpenPlay,Head,Aerial,h
-694492,31217,38,4,2026-09-13 13:00:00,26,183,Rudoni,Jay Dasilva,0.929,0.434,0.334,SavedShot,OpenPlay,RightFoot,Chipped,h
-696134,31227,47,5,2026-09-19 16:30:00,2,183,Rudoni,Ephron Mason-Clark,0.817,0.586,0.0861,MissedShots,OpenPlay,LeftFoot,Pass,a
-698527,31239,54,6,2026-10-12 19:00:00,5,183,Rudoni,,0.885,0.5,0.7612,Goal,Penalty,LeftFoot,Standard,h
-700139,31249,70,7,2026-10-19 19:00:00,48,183,Rudoni,Caleb Yirenkyi,0.94,0.745,0.0678,MissedShots,OpenPlay,RightFoot,Pass,a
-700140,31249,70,7,2026-10-19 19:00:00,48,183,Rudoni,Brandon Thomas-Asante,0.961,0.605,0.5622,Goal,OpenPlay,RightFoot,BallTouch,a
-700641,31253,74,8,2026-10-24 14:00:00,51,183,Rudoni,,0.786,0.285,0.0556,BlockedShot,DirectFreekick,LeftFoot,Standard,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688514,31180,1,1,2026-08-21 19:00:00,85,183,Rudoni,Victor Torp,0.914,0.495,0.5053,SavedShot,OpenPlay,Head,Aerial,a,understat,31180
+690385,31192,13,2,2026-08-29 14:00:00,6,183,Rudoni,Taiwo Awoniyi,0.767,0.522,0.0253,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31192
+692320,31202,26,3,2026-09-05 14:00:00,23,183,Rudoni,Bobby Thomas,0.951,0.435,0.4385,SavedShot,OpenPlay,Head,HeadPass,a,understat,31202
+694491,31217,38,4,2026-09-13 13:00:00,22,183,Rudoni,Jay Dasilva,0.899,0.564,0.0333,MissedShots,OpenPlay,Head,Aerial,h,understat,31217
+694492,31217,38,4,2026-09-13 13:00:00,26,183,Rudoni,Jay Dasilva,0.929,0.434,0.334,SavedShot,OpenPlay,RightFoot,Chipped,h,understat,31217
+696134,31227,47,5,2026-09-19 16:30:00,2,183,Rudoni,Ephron Mason-Clark,0.817,0.586,0.0861,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31227
+698527,31239,54,6,2026-10-12 19:00:00,5,183,Rudoni,,0.885,0.5,0.7612,Goal,Penalty,LeftFoot,Standard,h,understat,31239
+700139,31249,70,7,2026-10-19 19:00:00,48,183,Rudoni,Caleb Yirenkyi,0.94,0.745,0.0678,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31249
+700140,31249,70,7,2026-10-19 19:00:00,48,183,Rudoni,Brandon Thomas-Asante,0.961,0.605,0.5622,Goal,OpenPlay,RightFoot,BallTouch,a,understat,31249
+700641,31253,74,8,2026-10-24 14:00:00,51,183,Rudoni,,0.786,0.285,0.0556,BlockedShot,DirectFreekick,LeftFoot,Standard,h,understat,31253
+9338135,,85,9,2026-10-31,45,183,Rudoni,,8.9,65.8,0.0358,shot,throw-in-set-piece,left-foot,,h,sofascore,16363905
+9338830,,85,9,2026-10-31,52,183,Rudoni,,21.0,34.4,0.0468,shot,assisted,left-foot,,h,sofascore,16363905
+9339328,,85,9,2026-10-31,78,183,Rudoni,,20.3,52.3,0.0598,shot,regular,right-foot,,h,sofascore,16363905
+9339816,,85,9,2026-10-31,90,183,Rudoni,,20.8,71.5,0.0459,shot,free-kick,left-foot,,h,sofascore,16363905
+9455398,,94,10,2026-11-06,21,183,Rudoni,,12.2,47.2,0.0451,shot,assisted,head,,a,sofascore,16363914
+9455822,,94,10,2026-11-06,41,183,Rudoni,,20.7,64.9,0.0311,shot,assisted,right-foot,,a,sofascore,16363914
+9456135,,94,10,2026-11-06,59,183,Rudoni,,14.2,67.0,0.0418,shot,fast-break,right-foot,,a,sofascore,16363914
+9687934,,105,11,2026-11-21,54,183,Rudoni,,3.0,67.1,0.0492,shot,regular,right-foot,,h,sofascore,16363658
+9855979,,125,13,2026-12-01,5,183,Rudoni,,21.2,47.2,0.0609,shot,assisted,left-foot,,h,sofascore,16363682
+9856179,,125,13,2026-12-01,13,183,Rudoni,,9.1,51.7,0.0661,shot,throw-in-set-piece,head,,h,sofascore,16363682
+9857982,,125,13,2026-12-01,88,183,Rudoni,,10.8,47.4,0.0415,shot,assisted,head,,h,sofascore,16363682
+9912972,,137,14,2026-12-05,53,183,Rudoni,,11.5,50.0,0.7884,shot,penalty,left-foot,,a,sofascore,16363705
+9913146,,137,14,2026-12-05,66,183,Rudoni,,13.4,63.4,0.1,shot,assisted,left-foot,,a,sofascore,16363705

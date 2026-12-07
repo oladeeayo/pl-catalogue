@@ -1,1 +1,12 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+9345169,,81,9,2026-10-31,62,52,Alysson,,2.4,66.0,0.0353,shot,assisted,right-foot,,h,sofascore,16363901
+9486363,,98,10,2026-11-08,1,52,Alysson,,9.2,65.8,0.0396,shot,assisted,left-foot,,a,sofascore,16363918
+9486401,,98,10,2026-11-08,4,52,Alysson,,16.5,63.4,0.0456,shot,set-piece,left-foot,,a,sofascore,16363918
+9487228,,98,10,2026-11-08,45,52,Alysson,,7.1,65.4,0.1914,shot,assisted,right-foot,,a,sofascore,16363918
+9688630,,101,11,2026-11-21,86,52,Alysson,,9.6,32.5,0.0538,shot,corner,left-foot,,h,sofascore,16363654
+9688685,,101,11,2026-11-21,89,52,Alysson,,20.4,73.0,0.0307,shot,assisted,left-foot,,h,sofascore,16363654
+9795414,,116,12,2026-11-28,14,52,Alysson,,14.8,47.7,0.0598,shot,corner,left-foot,,a,sofascore,16363670
+9795434,,116,12,2026-11-28,16,52,Alysson,,14.4,56.8,0.4056,shot,assisted,left-foot,,a,sofascore,16363670
+9911182,,131,14,2026-12-05,60,52,Alysson,,13.0,69.1,0.1003,shot,regular,left-foot,,h,sofascore,16363695
+9911424,,131,14,2026-12-05,73,52,Alysson,,13.4,69.3,0.0393,shot,assisted,left-foot,,h,sofascore,16363695
+9911631,,131,14,2026-12-05,79,52,Alysson,,3.3,66.9,0.0323,shot,regular,right-foot,,h,sofascore,16363695

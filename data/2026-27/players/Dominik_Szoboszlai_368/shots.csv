@@ -1,15 +1,34 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689369,31188,9,1,2026-08-23 15:30:00,25,368,Szoboszlai,,0.677,0.337,0.0277,BlockedShot,DirectFreekick,RightFoot,Standard,a
-689393,31188,9,1,2026-08-23 15:30:00,79,368,Szoboszlai,,0.723,0.614,0.0426,BlockedShot,DirectFreekick,RightFoot,Standard,a
-689400,31188,9,1,2026-08-23 15:30:00,98,368,Szoboszlai,,0.885,0.5,0.7612,Goal,Penalty,RightFoot,Standard,a
-690168,31191,14,2,2026-08-29 11:30:00,28,368,Szoboszlai,Jeremie Frimpong,0.818,0.388,0.0432,BlockedShot,OpenPlay,RightFoot,Pass,h
-690177,31191,14,2,2026-08-29 11:30:00,62,368,Szoboszlai,Jérémy Jacquet,0.694,0.486,0.0135,MissedShots,OpenPlay,RightFoot,Pass,h
-690185,31191,14,2,2026-08-29 11:30:00,85,368,Szoboszlai,,0.758,0.714,0.0441,MissedShots,DirectFreekick,RightFoot,Standard,h
-691978,31200,21,3,2026-09-04 19:00:00,19,368,Szoboszlai,Alexis Mac Allister,0.793,0.546,0.0622,SavedShot,OpenPlay,RightFoot,Pass,a
-691979,31200,21,3,2026-09-04 19:00:00,22,368,Szoboszlai,Cody Gakpo,0.807,0.451,0.0702,SavedShot,OpenPlay,RightFoot,Pass,a
-691986,31200,21,3,2026-09-04 19:00:00,39,368,Szoboszlai,Florian Wirtz,0.719,0.268,0.0157,SavedShot,OpenPlay,RightFoot,Pass,a
-694058,31214,35,4,2026-09-12 14:00:00,66,368,Szoboszlai,Alexis Mac Allister,0.781,0.376,0.0284,SavedShot,OpenPlay,RightFoot,Pass,h
-694069,31214,35,4,2026-09-12 14:00:00,90,368,Szoboszlai,,0.665,0.436,0.0284,BlockedShot,DirectFreekick,RightFoot,Standard,h
-696418,31228,49,5,2026-09-20 13:00:00,9,368,Szoboszlai,,0.762,0.522,0.0749,MissedShots,DirectFreekick,RightFoot,Standard,a
-696425,31228,49,5,2026-09-20 13:00:00,34,368,Szoboszlai,,0.727,0.468,0.0496,MissedShots,DirectFreekick,RightFoot,Standard,a
-698994,31242,62,7,2026-10-17 14:00:00,7,368,Szoboszlai,Florian Wirtz,0.813,0.478,0.0607,MissedShots,OpenPlay,RightFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689369,31188,9,1,2026-08-23 15:30:00,25,368,Szoboszlai,,0.677,0.337,0.0277,BlockedShot,DirectFreekick,RightFoot,Standard,a,understat,31188
+689393,31188,9,1,2026-08-23 15:30:00,79,368,Szoboszlai,,0.723,0.614,0.0426,BlockedShot,DirectFreekick,RightFoot,Standard,a,understat,31188
+689400,31188,9,1,2026-08-23 15:30:00,98,368,Szoboszlai,,0.885,0.5,0.7612,Goal,Penalty,RightFoot,Standard,a,understat,31188
+690168,31191,14,2,2026-08-29 11:30:00,28,368,Szoboszlai,Jeremie Frimpong,0.818,0.388,0.0432,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31191
+690177,31191,14,2,2026-08-29 11:30:00,62,368,Szoboszlai,Jérémy Jacquet,0.694,0.486,0.0135,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31191
+690185,31191,14,2,2026-08-29 11:30:00,85,368,Szoboszlai,,0.758,0.714,0.0441,MissedShots,DirectFreekick,RightFoot,Standard,h,understat,31191
+691978,31200,21,3,2026-09-04 19:00:00,19,368,Szoboszlai,Alexis Mac Allister,0.793,0.546,0.0622,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31200
+691979,31200,21,3,2026-09-04 19:00:00,22,368,Szoboszlai,Cody Gakpo,0.807,0.451,0.0702,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31200
+691986,31200,21,3,2026-09-04 19:00:00,39,368,Szoboszlai,Florian Wirtz,0.719,0.268,0.0157,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31200
+694058,31214,35,4,2026-09-12 14:00:00,66,368,Szoboszlai,Alexis Mac Allister,0.781,0.376,0.0284,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31214
+694069,31214,35,4,2026-09-12 14:00:00,90,368,Szoboszlai,,0.665,0.436,0.0284,BlockedShot,DirectFreekick,RightFoot,Standard,h,understat,31214
+696418,31228,49,5,2026-09-20 13:00:00,9,368,Szoboszlai,,0.762,0.522,0.0749,MissedShots,DirectFreekick,RightFoot,Standard,a,understat,31228
+696425,31228,49,5,2026-09-20 13:00:00,34,368,Szoboszlai,,0.727,0.468,0.0496,MissedShots,DirectFreekick,RightFoot,Standard,a,understat,31228
+698994,31242,62,7,2026-10-17 14:00:00,7,368,Szoboszlai,Florian Wirtz,0.813,0.478,0.0607,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31242
+9483753,,93,10,2026-11-08,14,368,Szoboszlai,,27.2,54.6,0.0193,shot,throw-in-set-piece,left-foot,,a,sofascore,16363913
+9703333,,107,11,2026-11-22,10,368,Szoboszlai,,18.3,52.9,0.1681,shot,free-kick,right-foot,,h,sofascore,16363660
+9704058,,107,11,2026-11-22,45,368,Szoboszlai,,14.5,36.8,0.0484,shot,assisted,right-foot,,h,sofascore,16363660
+9704377,,107,11,2026-11-22,46,368,Szoboszlai,,30.0,45.9,0.0176,shot,assisted,right-foot,,h,sofascore,16363660
+9704395,,107,11,2026-11-22,48,368,Szoboszlai,,21.5,38.4,0.0332,shot,assisted,right-foot,,h,sofascore,16363660
+9704872,,107,11,2026-11-22,75,368,Szoboszlai,,19.9,63.4,0.0245,shot,assisted,left-foot,,h,sofascore,16363660
+9705031,,107,11,2026-11-22,85,368,Szoboszlai,,28.1,46.0,0.0258,shot,fast-break,right-foot,,h,sofascore,16363660
+9705248,,107,11,2026-11-22,90,368,Szoboszlai,,15.2,36.6,0.0266,shot,assisted,right-foot,,h,sofascore,16363660
+9807345,,114,12,2026-11-29,5,368,Szoboszlai,,16.0,59.3,0.065,shot,assisted,right-foot,,a,sofascore,16363668
+9875073,,127,13,2026-12-02,25,368,Szoboszlai,,18.8,66.0,0.0203,shot,regular,right-foot,,h,sofascore,16363687
+9875204,,127,13,2026-12-02,37,368,Szoboszlai,,20.0,57.3,0.048,shot,regular,right-foot,,h,sofascore,16363687
+9875350,,127,13,2026-12-02,45,368,Szoboszlai,,21.8,61.5,0.0264,shot,regular,left-foot,,h,sofascore,16363687
+9875747,,127,13,2026-12-02,55,368,Szoboszlai,,25.0,64.4,0.0466,shot,free-kick,right-foot,,h,sofascore,16363687
+9876002,,127,13,2026-12-02,73,368,Szoboszlai,,22.6,36.6,0.0243,shot,assisted,right-foot,,h,sofascore,16363687
+9876173,,127,13,2026-12-02,81,368,Szoboszlai,,23.4,32.7,0.0211,shot,assisted,right-foot,,h,sofascore,16363687
+9908136,,134,14,2026-12-05,29,368,Szoboszlai,,18.4,46.5,0.1758,shot,free-kick,right-foot,,a,sofascore,16363701
+9908398,,134,14,2026-12-05,45,368,Szoboszlai,,28.4,50.5,0.0358,shot,free-kick,right-foot,,a,sofascore,16363701
+9909008,,134,14,2026-12-05,75,368,Szoboszlai,,22.9,44.5,0.0403,shot,assisted,right-foot,,a,sofascore,16363701
+9909033,,134,14,2026-12-05,78,368,Szoboszlai,,11.7,32.9,0.055,shot,fast-break,right-foot,,a,sofascore,16363701

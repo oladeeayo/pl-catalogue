@@ -1,7 +1,9 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689372,31188,9,1,2026-08-23 15:30:00,30,465,Osula,,0.712,0.485,0.0427,BlockedShot,DirectFreekick,RightFoot,Standard,h
-689373,31188,9,1,2026-08-23 15:30:00,31,465,Osula,,0.756,0.515,0.0163,BlockedShot,SetPiece,LeftFoot,Rebound,h
-698553,31239,54,6,2026-10-12 19:00:00,89,465,Osula,Nico González,0.884,0.649,0.0431,MissedShots,OpenPlay,LeftFoot,Chipped,a
-699274,31244,68,7,2026-10-17 16:30:00,65,465,Osula,Lewis Miley,0.902,0.543,0.0717,MissedShots,OpenPlay,Head,Cross,h
-701299,31257,75,8,2026-10-25 14:00:00,8,465,Osula,,0.796,0.501,0.0456,BlockedShot,OpenPlay,RightFoot,BallRecovery,a
-701305,31257,75,8,2026-10-25 14:00:00,46,465,Osula,Jacob Murphy,0.943,0.462,0.508,Goal,OpenPlay,LeftFoot,Cross,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689372,31188,9,1,2026-08-23 15:30:00,30,465,Osula,,0.712,0.485,0.0427,BlockedShot,DirectFreekick,RightFoot,Standard,h,understat,31188
+689373,31188,9,1,2026-08-23 15:30:00,31,465,Osula,,0.756,0.515,0.0163,BlockedShot,SetPiece,LeftFoot,Rebound,h,understat,31188
+698553,31239,54,6,2026-10-12 19:00:00,89,465,Osula,Nico González,0.884,0.649,0.0431,MissedShots,OpenPlay,LeftFoot,Chipped,a,understat,31239
+699274,31244,68,7,2026-10-17 16:30:00,65,465,Osula,Lewis Miley,0.902,0.543,0.0717,MissedShots,OpenPlay,Head,Cross,h,understat,31244
+701299,31257,75,8,2026-10-25 14:00:00,8,465,Osula,,0.796,0.501,0.0456,BlockedShot,OpenPlay,RightFoot,BallRecovery,a,understat,31257
+701305,31257,75,8,2026-10-25 14:00:00,46,465,Osula,Jacob Murphy,0.943,0.462,0.508,Goal,OpenPlay,LeftFoot,Cross,a,understat,31257
+9389760,,89,9,2026-11-02,84,465,Osula,,12.6,54.2,0.0455,shot,assisted,head,,h,sofascore,16363909
+9926986,,138,14,2026-12-06,27,465,Osula,,10.4,29.7,0.0334,shot,assisted,right-foot,,h,sofascore,16363706

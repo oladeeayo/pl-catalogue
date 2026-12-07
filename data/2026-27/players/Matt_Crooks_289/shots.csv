@@ -1,1 +1,4 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+9701221,,106,11,2026-11-22,31,289,Crooks,,7.1,39.9,0.0803,shot,assisted,left-foot,,h,sofascore,16363659
+9811556,,113,12,2026-11-29,80,289,Crooks,,13.0,71.3,0.0321,shot,assisted,right-foot,,a,sofascore,16363667
+9875074,,126,13,2026-12-02,24,289,Crooks,,3.4,59.8,0.0679,shot,corner,right-foot,,h,sofascore,16363685

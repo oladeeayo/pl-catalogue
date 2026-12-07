@@ -1,6 +1,13 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-696690,31229,50,5,2026-09-20 15:30:00,90,430,Mount,Harry Maguire,0.86,0.398,0.0435,BlockedShot,OpenPlay,RightFoot,Cross,a
-699526,31247,66,7,2026-10-18 13:00:00,75,430,Mount,Bruno Fernandes,0.836,0.501,0.0528,BlockedShot,FromCorner,RightFoot,Pass,a
-701161,31256,79,8,2026-10-25 14:00:00,72,430,Mount,,0.907,0.705,0.019,MissedShots,FromCorner,RightFoot,Aerial,h
-701169,31256,79,8,2026-10-25 14:00:00,92,430,Mount,Bryan Mbeumo,0.756,0.269,0.0093,MissedShots,OpenPlay,RightFoot,Pass,h
-701170,31256,79,8,2026-10-25 14:00:00,94,430,Mount,Andrey Santos,0.764,0.59,0.0163,SavedShot,OpenPlay,RightFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+696690,31229,50,5,2026-09-20 15:30:00,90,430,Mount,Harry Maguire,0.86,0.398,0.0435,BlockedShot,OpenPlay,RightFoot,Cross,a,understat,31229
+699526,31247,66,7,2026-10-18 13:00:00,75,430,Mount,Bruno Fernandes,0.836,0.501,0.0528,BlockedShot,FromCorner,RightFoot,Pass,a,understat,31247
+701161,31256,79,8,2026-10-25 14:00:00,72,430,Mount,,0.907,0.705,0.019,MissedShots,FromCorner,RightFoot,Aerial,h,understat,31256
+701169,31256,79,8,2026-10-25 14:00:00,92,430,Mount,Bryan Mbeumo,0.756,0.269,0.0093,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31256
+701170,31256,79,8,2026-10-25 14:00:00,94,430,Mount,Andrey Santos,0.764,0.59,0.0163,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31256
+9488554,,98,10,2026-11-08,89,430,Mount,,8.4,47.2,0.5151,shot,fast-break,left-foot,,h,sofascore,16363918
+9488617,,98,10,2026-11-08,90,430,Mount,,15.0,49.5,0.1399,shot,regular,left-foot,,h,sofascore,16363918
+9488635,,98,10,2026-11-08,90,430,Mount,,8.8,56.3,0.0576,shot,assisted,head,,h,sofascore,16363918
+9912032,,137,14,2026-12-05,18,430,Mount,,7.0,39.4,0.0844,shot,assisted,right-foot,,h,sofascore,16363705
+9912074,,137,14,2026-12-05,18,430,Mount,,3.5,42.1,0.1303,shot,regular,right-foot,,h,sofascore,16363705
+9913140,,137,14,2026-12-05,65,430,Mount,,18.5,51.6,0.1372,shot,assisted,right-foot,,h,sofascore,16363705
+9913384,,137,14,2026-12-05,71,430,Mount,,18.7,63.4,0.0232,shot,corner,right-foot,,h,sofascore,16363705

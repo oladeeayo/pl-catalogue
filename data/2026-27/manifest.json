@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "exported_at": "2026-12-07T09:56:30",
+  "exported_at": "2026-12-07T10:22:37",
   "gw_range": [
     1,
     14
@@ -10,7 +10,7 @@
     "clubs": 20,
     "fixtures": 380,
     "player_fixture_rows": 9267,
-    "shots": 2192,
+    "shots": 3873,
     "market_rows": 1062,
     "season_stats_rows": 39371,
     "history_rows": 2116,

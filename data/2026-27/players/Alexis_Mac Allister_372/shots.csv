@@ -1,13 +1,25 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-691983,31200,21,3,2026-09-04 19:00:00,30,372,Mac Allister,Florian Wirtz,0.781,0.52,0.0487,MissedShots,OpenPlay,RightFoot,Pass,a
-691989,31200,21,3,2026-09-04 19:00:00,46,372,Mac Allister,Dominik Szoboszlai,0.89,0.444,0.0347,SavedShot,FromCorner,Head,Cross,a
-694059,31214,35,4,2026-09-12 14:00:00,66,372,Mac Allister,Virgil van Dijk,0.653,0.484,0.0113,BlockedShot,OpenPlay,RightFoot,Pass,h
-698244,31238,58,6,2026-10-11 15:30:00,31,372,Mac Allister,Florian Wirtz,0.931,0.448,0.1006,BlockedShot,FromCorner,Head,Cross,h
-698253,31238,58,6,2026-10-11 15:30:00,48,372,Mac Allister,Bradley Barcola,0.751,0.597,0.0186,MissedShots,OpenPlay,RightFoot,Pass,h
-698255,31238,58,6,2026-10-11 15:30:00,58,372,Mac Allister,Florian Wirtz,0.927,0.427,0.092,MissedShots,SetPiece,RightFoot,Cross,h
-698265,31238,58,6,2026-10-11 15:30:00,86,372,Mac Allister,,0.77,0.409,0.0742,SavedShot,DirectFreekick,RightFoot,Standard,h
-698995,31242,62,7,2026-10-17 14:00:00,14,372,Mac Allister,Florian Wirtz,0.753,0.634,0.023,MissedShots,FromCorner,RightFoot,Pass,a
-699007,31242,62,7,2026-10-17 14:00:00,48,372,Mac Allister,Florian Wirtz,0.781,0.481,0.0416,BlockedShot,OpenPlay,RightFoot,TakeOn,a
-699011,31242,62,7,2026-10-17 14:00:00,58,372,Mac Allister,Milos Kerkez,0.765,0.712,0.0248,SavedShot,OpenPlay,RightFoot,TakeOn,a
-699022,31242,62,7,2026-10-17 14:00:00,92,372,Mac Allister,,0.804,0.333,0.082,MissedShots,DirectFreekick,RightFoot,Standard,a
-701122,31252,78,8,2026-10-25 14:00:00,32,372,Mac Allister,Florian Wirtz,0.943,0.65,0.0138,MissedShots,FromCorner,Head,Cross,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+691983,31200,21,3,2026-09-04 19:00:00,30,372,Mac Allister,Florian Wirtz,0.781,0.52,0.0487,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31200
+691989,31200,21,3,2026-09-04 19:00:00,46,372,Mac Allister,Dominik Szoboszlai,0.89,0.444,0.0347,SavedShot,FromCorner,Head,Cross,a,understat,31200
+694059,31214,35,4,2026-09-12 14:00:00,66,372,Mac Allister,Virgil van Dijk,0.653,0.484,0.0113,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31214
+698244,31238,58,6,2026-10-11 15:30:00,31,372,Mac Allister,Florian Wirtz,0.931,0.448,0.1006,BlockedShot,FromCorner,Head,Cross,h,understat,31238
+698253,31238,58,6,2026-10-11 15:30:00,48,372,Mac Allister,Bradley Barcola,0.751,0.597,0.0186,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31238
+698255,31238,58,6,2026-10-11 15:30:00,58,372,Mac Allister,Florian Wirtz,0.927,0.427,0.092,MissedShots,SetPiece,RightFoot,Cross,h,understat,31238
+698265,31238,58,6,2026-10-11 15:30:00,86,372,Mac Allister,,0.77,0.409,0.0742,SavedShot,DirectFreekick,RightFoot,Standard,h,understat,31238
+698995,31242,62,7,2026-10-17 14:00:00,14,372,Mac Allister,Florian Wirtz,0.753,0.634,0.023,MissedShots,FromCorner,RightFoot,Pass,a,understat,31242
+699007,31242,62,7,2026-10-17 14:00:00,48,372,Mac Allister,Florian Wirtz,0.781,0.481,0.0416,BlockedShot,OpenPlay,RightFoot,TakeOn,a,understat,31242
+699011,31242,62,7,2026-10-17 14:00:00,58,372,Mac Allister,Milos Kerkez,0.765,0.712,0.0248,SavedShot,OpenPlay,RightFoot,TakeOn,a,understat,31242
+699022,31242,62,7,2026-10-17 14:00:00,92,372,Mac Allister,,0.804,0.333,0.082,MissedShots,DirectFreekick,RightFoot,Standard,a,understat,31242
+701122,31252,78,8,2026-10-25 14:00:00,32,372,Mac Allister,Florian Wirtz,0.943,0.65,0.0138,MissedShots,FromCorner,Head,Cross,h,understat,31252
+9361604,,87,9,2026-11-01,33,372,Mac Allister,,21.8,75.0,0.0158,shot,regular,right-foot,,h,sofascore,16363907
+9361863,,87,9,2026-11-01,43,372,Mac Allister,,8.8,49.7,0.0983,shot,assisted,head,,h,sofascore,16363907
+9483413,,93,10,2026-11-08,1,372,Mac Allister,,26.3,57.9,0.0251,shot,regular,right-foot,,a,sofascore,16363913
+9483700,,93,10,2026-11-08,11,372,Mac Allister,,8.2,39.1,0.021,shot,set-piece,head,,a,sofascore,16363913
+9484209,,93,10,2026-11-08,40,372,Mac Allister,,7.1,56.1,0.1232,shot,set-piece,head,,a,sofascore,16363913
+9703999,,107,11,2026-11-22,39,372,Mac Allister,,18.5,43.2,0.0886,shot,regular,left-foot,,h,sofascore,16363660
+9704697,,107,11,2026-11-22,61,372,Mac Allister,,23.8,53.8,0.0329,shot,assisted,right-foot,,h,sofascore,16363660
+9807851,,114,12,2026-11-29,41,372,Mac Allister,,19.8,52.1,0.0501,shot,assisted,left-foot,,a,sofascore,16363668
+9808619,,114,12,2026-11-29,67,372,Mac Allister,,7.7,56.1,0.1027,shot,assisted,head,,a,sofascore,16363668
+9808630,,114,12,2026-11-29,68,372,Mac Allister,,21.5,42.1,0.0259,shot,regular,left-foot,,a,sofascore,16363668
+9809272,,114,12,2026-11-29,90,372,Mac Allister,,8.8,62.0,0.0123,shot,corner,head,,a,sofascore,16363668
+9876574,,127,13,2026-12-02,90,372,Mac Allister,,18.4,54.4,0.1097,shot,regular,right-foot,,h,sofascore,16363687

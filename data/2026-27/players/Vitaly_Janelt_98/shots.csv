@@ -1,5 +1,7 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688740,31185,2,1,2026-08-22 16:30:00,32,98,Janelt,,0.913,0.464,0.4442,Goal,OpenPlay,RightFoot,Rebound,h
-688751,31185,2,1,2026-08-22 16:30:00,52,98,Janelt,Kevin Schade,0.893,0.658,0.0439,BlockedShot,OpenPlay,LeftFoot,Rebound,h
-692413,31205,22,3,2026-09-05 14:00:00,56,98,Janelt,,0.854,0.53,0.3617,Goal,OpenPlay,LeftFoot,None,h
-695612,31220,41,5,2026-09-18 19:00:00,42,98,Janelt,,0.722,0.545,0.0119,BlockedShot,OpenPlay,LeftFoot,Rebound,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688740,31185,2,1,2026-08-22 16:30:00,32,98,Janelt,,0.913,0.464,0.4442,Goal,OpenPlay,RightFoot,Rebound,h,understat,31185
+688751,31185,2,1,2026-08-22 16:30:00,52,98,Janelt,Kevin Schade,0.893,0.658,0.0439,BlockedShot,OpenPlay,LeftFoot,Rebound,h,understat,31185
+692413,31205,22,3,2026-09-05 14:00:00,56,98,Janelt,,0.854,0.53,0.3617,Goal,OpenPlay,LeftFoot,None,h,understat,31205
+695612,31220,41,5,2026-09-18 19:00:00,42,98,Janelt,,0.722,0.545,0.0119,BlockedShot,OpenPlay,LeftFoot,Rebound,h,understat,31220
+9724269,,103,11,2026-11-23,67,98,Janelt,,29.1,48.9,0.0201,shot,assisted,left-foot,,h,sofascore,16363656
+9876790,,123,13,2026-12-02,65,98,Janelt,,13.5,39.1,0.0612,shot,corner,right-foot,,h,sofascore,16363679

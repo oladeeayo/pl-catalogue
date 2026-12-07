@@ -1,1 +1,4 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+9908121,,134,14,2026-12-05,23,152,Palestra,,13.5,52.8,0.012,shot,corner,head,,h,sofascore,16363701
+9908407,,134,14,2026-12-05,45,152,Palestra,,13.0,62.7,0.0466,shot,assisted,right-foot,,h,sofascore,16363701
+9908867,,134,14,2026-12-05,66,152,Palestra,,10.7,62.2,0.058,shot,assisted,left-foot,,h,sofascore,16363701

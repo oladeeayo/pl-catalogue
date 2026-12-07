@@ -1,23 +1,29 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689229,31186,7,1,2026-08-23 13:00:00,76,138,Kostoulas,,0.868,0.401,0.0543,MissedShots,OpenPlay,RightFoot,Aerial,h
-689231,31186,7,1,2026-08-23 13:00:00,93,138,Kostoulas,Pascal Groß,0.908,0.561,0.2839,MissedShots,OpenPlay,Head,Chipped,h
-691585,31196,16,2,2026-08-30 13:00:00,34,138,Kostoulas,Malick Yalcouyé,0.929,0.349,0.2635,SavedShot,OpenPlay,RightFoot,Pass,a
-692294,31206,23,3,2026-09-05 14:00:00,53,138,Kostoulas,Malick Yalcouyé,0.748,0.62,0.0206,BlockedShot,OpenPlay,RightFoot,Pass,h
-692296,31206,23,3,2026-09-05 14:00:00,56,138,Kostoulas,Pascal Groß,0.849,0.509,0.0808,BlockedShot,OpenPlay,RightFoot,Pass,h
-692301,31206,23,3,2026-09-05 14:00:00,67,138,Kostoulas,,0.857,0.463,0.1044,SavedShot,OpenPlay,RightFoot,TakeOn,h
-694484,31217,38,4,2026-09-13 13:00:00,10,138,Kostoulas,Pascal Groß,0.903,0.523,0.1008,MissedShots,SetPiece,Head,Cross,a
-694487,31217,38,4,2026-09-13 13:00:00,16,138,Kostoulas,,0.948,0.374,0.3212,MissedShots,OpenPlay,RightFoot,Rebound,a
-694496,31217,38,4,2026-09-13 13:00:00,34,138,Kostoulas,Pascal Groß,0.913,0.354,0.3521,Goal,OpenPlay,RightFoot,TakeOn,a
-695940,31224,42,5,2026-09-19 14:00:00,6,138,Kostoulas,,0.843,0.276,0.0313,SavedShot,OpenPlay,RightFoot,BallTouch,h
-695944,31224,42,5,2026-09-19 14:00:00,34,138,Kostoulas,Diego Gómez,0.746,0.427,0.0255,MissedShots,OpenPlay,RightFoot,Pass,h
-695949,31224,42,5,2026-09-19 14:00:00,44,138,Kostoulas,Diego Gómez,0.756,0.419,0.0486,Goal,OpenPlay,RightFoot,Pass,h
-695950,31224,42,5,2026-09-19 14:00:00,50,138,Kostoulas,Pascal Groß,0.806,0.338,0.0877,MissedShots,OpenPlay,RightFoot,Pass,h
-697457,31234,60,6,2026-10-10 14:00:00,19,138,Kostoulas,Pascal Groß,0.71,0.609,0.0132,BlockedShot,OpenPlay,RightFoot,BallTouch,a
-699538,31245,63,7,2026-10-18 13:00:00,19,138,Kostoulas,Maxim De Cuyper,0.739,0.441,0.0467,SavedShot,OpenPlay,RightFoot,BallRecovery,h
-699544,31245,63,7,2026-10-18 13:00:00,46,138,Kostoulas,Luka Vuskovic,0.821,0.499,0.1355,MissedShots,OpenPlay,RightFoot,Chipped,h
-699546,31245,63,7,2026-10-18 13:00:00,48,138,Kostoulas,,0.936,0.486,0.6247,Goal,OpenPlay,LeftFoot,Rebound,h
-699548,31245,63,7,2026-10-18 13:00:00,61,138,Kostoulas,Olivier Boscagli,0.804,0.609,0.0311,BlockedShot,SetPiece,RightFoot,Pass,h
-701121,31252,78,8,2026-10-25 14:00:00,27,138,Kostoulas,Costinha,0.918,0.476,0.1311,BlockedShot,OpenPlay,RightFoot,Pass,a
-701128,31252,78,8,2026-10-25 14:00:00,45,138,Kostoulas,Diego Gómez,0.873,0.265,0.0316,SavedShot,OpenPlay,RightFoot,Pass,a
-701130,31252,78,8,2026-10-25 14:00:00,46,138,Kostoulas,Diego Gómez,0.928,0.484,0.1094,BlockedShot,OpenPlay,RightFoot,End,a
-701138,31252,78,8,2026-10-25 14:00:00,82,138,Kostoulas,Georginio Rutter,0.955,0.598,0.1226,MissedShots,OpenPlay,RightFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689229,31186,7,1,2026-08-23 13:00:00,76,138,Kostoulas,,0.868,0.401,0.0543,MissedShots,OpenPlay,RightFoot,Aerial,h,understat,31186
+689231,31186,7,1,2026-08-23 13:00:00,93,138,Kostoulas,Pascal Groß,0.908,0.561,0.2839,MissedShots,OpenPlay,Head,Chipped,h,understat,31186
+691585,31196,16,2,2026-08-30 13:00:00,34,138,Kostoulas,Malick Yalcouyé,0.929,0.349,0.2635,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31196
+692294,31206,23,3,2026-09-05 14:00:00,53,138,Kostoulas,Malick Yalcouyé,0.748,0.62,0.0206,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31206
+692296,31206,23,3,2026-09-05 14:00:00,56,138,Kostoulas,Pascal Groß,0.849,0.509,0.0808,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31206
+692301,31206,23,3,2026-09-05 14:00:00,67,138,Kostoulas,,0.857,0.463,0.1044,SavedShot,OpenPlay,RightFoot,TakeOn,h,understat,31206
+694484,31217,38,4,2026-09-13 13:00:00,10,138,Kostoulas,Pascal Groß,0.903,0.523,0.1008,MissedShots,SetPiece,Head,Cross,a,understat,31217
+694487,31217,38,4,2026-09-13 13:00:00,16,138,Kostoulas,,0.948,0.374,0.3212,MissedShots,OpenPlay,RightFoot,Rebound,a,understat,31217
+694496,31217,38,4,2026-09-13 13:00:00,34,138,Kostoulas,Pascal Groß,0.913,0.354,0.3521,Goal,OpenPlay,RightFoot,TakeOn,a,understat,31217
+695940,31224,42,5,2026-09-19 14:00:00,6,138,Kostoulas,,0.843,0.276,0.0313,SavedShot,OpenPlay,RightFoot,BallTouch,h,understat,31224
+695944,31224,42,5,2026-09-19 14:00:00,34,138,Kostoulas,Diego Gómez,0.746,0.427,0.0255,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31224
+695949,31224,42,5,2026-09-19 14:00:00,44,138,Kostoulas,Diego Gómez,0.756,0.419,0.0486,Goal,OpenPlay,RightFoot,Pass,h,understat,31224
+695950,31224,42,5,2026-09-19 14:00:00,50,138,Kostoulas,Pascal Groß,0.806,0.338,0.0877,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31224
+697457,31234,60,6,2026-10-10 14:00:00,19,138,Kostoulas,Pascal Groß,0.71,0.609,0.0132,BlockedShot,OpenPlay,RightFoot,BallTouch,a,understat,31234
+699538,31245,63,7,2026-10-18 13:00:00,19,138,Kostoulas,Maxim De Cuyper,0.739,0.441,0.0467,SavedShot,OpenPlay,RightFoot,BallRecovery,h,understat,31245
+699544,31245,63,7,2026-10-18 13:00:00,46,138,Kostoulas,Luka Vuskovic,0.821,0.499,0.1355,MissedShots,OpenPlay,RightFoot,Chipped,h,understat,31245
+699546,31245,63,7,2026-10-18 13:00:00,48,138,Kostoulas,,0.936,0.486,0.6247,Goal,OpenPlay,LeftFoot,Rebound,h,understat,31245
+699548,31245,63,7,2026-10-18 13:00:00,61,138,Kostoulas,Olivier Boscagli,0.804,0.609,0.0311,BlockedShot,SetPiece,RightFoot,Pass,h,understat,31245
+701121,31252,78,8,2026-10-25 14:00:00,27,138,Kostoulas,Costinha,0.918,0.476,0.1311,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31252
+701128,31252,78,8,2026-10-25 14:00:00,45,138,Kostoulas,Diego Gómez,0.873,0.265,0.0316,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31252
+701130,31252,78,8,2026-10-25 14:00:00,46,138,Kostoulas,Diego Gómez,0.928,0.484,0.1094,BlockedShot,OpenPlay,RightFoot,End,a,understat,31252
+701138,31252,78,8,2026-10-25 14:00:00,82,138,Kostoulas,Georginio Rutter,0.955,0.598,0.1226,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31252
+9483791,,92,10,2026-11-08,17,138,Kostoulas,,19.3,49.9,0.142,shot,fast-break,right-foot,,h,sofascore,16363912
+9484696,,92,10,2026-11-08,49,138,Kostoulas,,11.7,47.0,0.0531,shot,assisted,head,,h,sofascore,16363912
+9484766,,92,10,2026-11-08,55,138,Kostoulas,,5.7,34.6,0.0443,shot,corner,right-foot,,h,sofascore,16363912
+9702192,,106,11,2026-11-22,79,138,Kostoulas,,8.3,65.4,0.2951,shot,regular,right-foot,,a,sofascore,16363659
+9875439,,122,13,2026-12-02,3,138,Kostoulas,,2.7,52.4,0.3946,shot,set-piece,head,,a,sofascore,16363678
+9875886,,122,13,2026-12-02,42,138,Kostoulas,,9.0,55.3,0.0534,shot,assisted,head,,a,sofascore,16363678

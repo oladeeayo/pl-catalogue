@@ -1,2 +1,7 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-701304,31257,75,8,2026-10-25 14:00:00,29,448,Burn,Lewis Hall,0.973,0.402,0.0654,MissedShots,SetPiece,Head,Cross,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+701304,31257,75,8,2026-10-25 14:00:00,29,448,Burn,Lewis Hall,0.973,0.402,0.0654,MissedShots,SetPiece,Head,Cross,a,understat,31257
+9387892,,89,9,2026-11-02,17,448,Burn,,2.3,41.1,0.1057,shot,corner,head,,h,sofascore,16363909
+9690361,,109,11,2026-11-21,62,448,Burn,,6.7,43.6,0.0899,shot,corner,head,,h,sofascore,16363662
+9810556,,112,12,2026-11-29,45,448,Burn,,12.8,49.3,0.0212,shot,set-piece,head,,a,sofascore,16363666
+9876575,,129,13,2026-12-02,52,448,Burn,,4.9,44.5,0.1191,shot,corner,head,,h,sofascore,16363691
+9928654,,138,14,2026-12-06,88,448,Burn,,18.8,53.4,0.0432,shot,set-piece,left-foot,,h,sofascore,16363706

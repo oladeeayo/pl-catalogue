@@ -1,12 +1,13 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-690088,31190,11,2,2026-08-28 19:00:00,44,588,Khalaili,Eddie Nketiah,0.778,0.22,0.016,MissedShots,OpenPlay,LeftFoot,Pass,h
-692368,31204,24,3,2026-09-05 14:00:00,19,588,Khalaili,Yeremi Pino,0.812,0.249,0.0111,MissedShots,OpenPlay,LeftFoot,Chipped,a
-692394,31204,24,3,2026-09-05 14:00:00,76,588,Khalaili,Yeremi Pino,0.873,0.459,0.3526,BlockedShot,OpenPlay,LeftFoot,Throughball,a
-694021,31213,34,4,2026-09-12 14:00:00,11,588,Khalaili,Tyrick Mitchell,0.907,0.419,0.0379,MissedShots,OpenPlay,Head,Aerial,h
-694022,31213,34,4,2026-09-12 14:00:00,13,588,Khalaili,Daichi Kamada,0.867,0.298,0.0444,Goal,OpenPlay,RightFoot,Pass,h
-694033,31213,34,4,2026-09-12 14:00:00,70,588,Khalaili,Adam Wharton,0.97,0.715,0.0474,MissedShots,OpenPlay,LeftFoot,HeadPass,h
-694036,31213,34,4,2026-09-12 14:00:00,78,588,Khalaili,,0.912,0.418,0.4043,MissedShots,OpenPlay,RightFoot,None,h
-697954,31236,55,6,2026-10-11 13:00:00,73,588,Khalaili,Yeremi Pino,0.922,0.336,0.0076,BlockedShot,SetPiece,Head,Aerial,h
-697955,31236,55,6,2026-10-11 13:00:00,73,588,Khalaili,Adam Wharton,0.949,0.507,0.0792,MissedShots,FromCorner,Head,Aerial,h
-699535,31245,63,7,2026-10-18 13:00:00,11,588,Khalaili,Jaydee Canvot,0.883,0.256,0.0306,SavedShot,OpenPlay,RightFoot,Pass,a
-699543,31245,63,7,2026-10-18 13:00:00,43,588,Khalaili,Chris Richards,0.937,0.35,0.0175,MissedShots,OpenPlay,Head,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+690088,31190,11,2,2026-08-28 19:00:00,44,588,Khalaili,Eddie Nketiah,0.778,0.22,0.016,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31190
+692368,31204,24,3,2026-09-05 14:00:00,19,588,Khalaili,Yeremi Pino,0.812,0.249,0.0111,MissedShots,OpenPlay,LeftFoot,Chipped,a,understat,31204
+692394,31204,24,3,2026-09-05 14:00:00,76,588,Khalaili,Yeremi Pino,0.873,0.459,0.3526,BlockedShot,OpenPlay,LeftFoot,Throughball,a,understat,31204
+694021,31213,34,4,2026-09-12 14:00:00,11,588,Khalaili,Tyrick Mitchell,0.907,0.419,0.0379,MissedShots,OpenPlay,Head,Aerial,h,understat,31213
+694022,31213,34,4,2026-09-12 14:00:00,13,588,Khalaili,Daichi Kamada,0.867,0.298,0.0444,Goal,OpenPlay,RightFoot,Pass,h,understat,31213
+694033,31213,34,4,2026-09-12 14:00:00,70,588,Khalaili,Adam Wharton,0.97,0.715,0.0474,MissedShots,OpenPlay,LeftFoot,HeadPass,h,understat,31213
+694036,31213,34,4,2026-09-12 14:00:00,78,588,Khalaili,,0.912,0.418,0.4043,MissedShots,OpenPlay,RightFoot,None,h,understat,31213
+697954,31236,55,6,2026-10-11 13:00:00,73,588,Khalaili,Yeremi Pino,0.922,0.336,0.0076,BlockedShot,SetPiece,Head,Aerial,h,understat,31236
+697955,31236,55,6,2026-10-11 13:00:00,73,588,Khalaili,Adam Wharton,0.949,0.507,0.0792,MissedShots,FromCorner,Head,Aerial,h,understat,31236
+699535,31245,63,7,2026-10-18 13:00:00,11,588,Khalaili,Jaydee Canvot,0.883,0.256,0.0306,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31245
+699543,31245,63,7,2026-10-18 13:00:00,43,588,Khalaili,Chris Richards,0.937,0.35,0.0175,MissedShots,OpenPlay,Head,Pass,a,understat,31245
+9687504,,105,11,2026-11-21,45,588,Khalaili,,9.9,67.1,0.0383,shot,regular,right-foot,,a,sofascore,16363658

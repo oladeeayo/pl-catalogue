@@ -1,1 +1,7 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+9334987,,84,9,2026-10-31,22,151,Acheampong,,7.8,72.6,0.042,shot,assisted,right-foot,,h,sofascore,16363904
+9335972,,84,9,2026-10-31,69,151,Acheampong,,23.1,32.9,0.0186,shot,corner,left-foot,,h,sofascore,16363904
+9686379,,104,11,2026-11-21,9,151,Acheampong,,21.9,60.5,0.0361,shot,set-piece,left-foot,,h,sofascore,16363657
+9876556,,124,13,2026-12-02,90,151,Acheampong,,7.7,55.2,0.0772,shot,assisted,head,,h,sofascore,16363680
+9908886,,134,14,2026-12-05,71,151,Acheampong,,25.3,52.4,0.0261,shot,assisted,right-foot,,h,sofascore,16363701
+9909052,,134,14,2026-12-05,81,151,Acheampong,,23.1,62.0,0.0277,shot,assisted,right-foot,,h,sofascore,16363701

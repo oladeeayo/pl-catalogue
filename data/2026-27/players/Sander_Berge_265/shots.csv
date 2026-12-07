@@ -1,6 +1,12 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689755,31189,10,1,2026-08-24 19:00:00,21,265,Berge,,0.831,0.34,0.0369,BlockedShot,OpenPlay,RightFoot,None,h
-696664,31229,50,5,2026-09-20 15:30:00,28,265,Berge,Alex Iwobi,0.803,0.444,0.0441,SavedShot,OpenPlay,RightFoot,Pass,h
-697363,31233,57,6,2026-10-10 14:00:00,27,265,Berge,,0.747,0.433,0.0596,BlockedShot,DirectFreekick,RightFoot,Standard,a
-697365,31233,57,6,2026-10-10 14:00:00,29,265,Berge,Oscar Bobb,0.896,0.325,0.0723,SavedShot,OpenPlay,RightFoot,Pass,a
-699055,31241,65,7,2026-10-17 14:00:00,24,265,Berge,Oscar Bobb,0.94,0.284,0.0415,BlockedShot,OpenPlay,RightFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689755,31189,10,1,2026-08-24 19:00:00,21,265,Berge,,0.831,0.34,0.0369,BlockedShot,OpenPlay,RightFoot,None,h,understat,31189
+696664,31229,50,5,2026-09-20 15:30:00,28,265,Berge,Alex Iwobi,0.803,0.444,0.0441,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31229
+697363,31233,57,6,2026-10-10 14:00:00,27,265,Berge,,0.747,0.433,0.0596,BlockedShot,DirectFreekick,RightFoot,Standard,a,understat,31233
+697365,31233,57,6,2026-10-10 14:00:00,29,265,Berge,Oscar Bobb,0.896,0.325,0.0723,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31233
+699055,31241,65,7,2026-10-17 14:00:00,24,265,Berge,Oscar Bobb,0.94,0.284,0.0415,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31241
+9467490,,95,10,2026-11-07,56,265,Berge,,20.4,56.8,0.0554,shot,assisted,right-foot,,h,sofascore,16363915
+9811389,,115,12,2026-11-29,68,265,Berge,,17.7,53.8,0.0724,shot,regular,right-foot,,h,sofascore,16363669
+9811806,,115,12,2026-11-29,90,265,Berge,,3.9,41.2,0.0679,shot,corner,head,,h,sofascore,16363669
+9893523,,130,13,2026-12-03,29,265,Berge,,23.8,34.0,0.0914,shot,regular,right-foot,,a,sofascore,16363693
+9928656,,135,14,2026-12-06,90,265,Berge,,7.0,67.4,0.0553,shot,assisted,right-foot,,a,sofascore,16363702
+9928663,,135,14,2026-12-06,90,265,Berge,,8.3,49.1,0.1034,shot,corner,right-foot,,a,sofascore,16363702

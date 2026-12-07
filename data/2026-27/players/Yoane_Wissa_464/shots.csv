@@ -1,19 +1,23 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689365,31188,9,1,2026-08-23 15:30:00,11,464,Wissa,,0.695,0.566,0.0138,MissedShots,OpenPlay,LeftFoot,None,h
-689375,31188,9,1,2026-08-23 15:30:00,43,464,Wissa,,0.795,0.271,0.0248,MissedShots,OpenPlay,RightFoot,None,h
-689388,31188,9,1,2026-08-23 15:30:00,66,464,Wissa,Lewis Hall,0.949,0.518,0.6305,MissedShots,OpenPlay,RightFoot,Rebound,h
-689395,31188,9,1,2026-08-23 15:30:00,85,464,Wissa,Joe Willock,0.896,0.382,0.3008,SavedShot,OpenPlay,RightFoot,Chipped,h
-690577,31194,15,2,2026-08-29 16:30:00,33,464,Wissa,Anthony Elanga,0.959,0.435,0.1151,MissedShots,FromCorner,Head,Cross,a
-690591,31194,15,2,2026-08-29 16:30:00,71,464,Wissa,Nick Woltemade,0.975,0.573,0.5075,Goal,FromCorner,RightFoot,Rebound,a
-695033,31219,40,4,2026-09-14 19:00:00,71,464,Wissa,Harvey Barnes,0.91,0.512,0.0533,MissedShots,OpenPlay,Head,Chipped,a
-695914,31223,46,5,2026-09-19 14:00:00,46,464,Wissa,,0.885,0.5,0.7612,SavedShot,Penalty,RightFoot,Standard,h
-695934,31223,46,5,2026-09-19 14:00:00,89,464,Wissa,Harvey Barnes,0.712,0.516,0.0185,MissedShots,OpenPlay,RightFoot,Pass,h
-698540,31239,54,6,2026-10-12 19:00:00,52,464,Wissa,Harvey Barnes,0.76,0.414,0.0195,SavedShot,OpenPlay,RightFoot,Pass,a
-698546,31239,54,6,2026-10-12 19:00:00,74,464,Wissa,,0.877,0.472,0.0739,BlockedShot,OpenPlay,RightFoot,BlockedPass,a
-699264,31244,68,7,2026-10-17 16:30:00,22,464,Wissa,Harvey Barnes,0.924,0.403,0.0151,BlockedShot,FromCorner,Head,Aerial,h
-699265,31244,68,7,2026-10-17 16:30:00,25,464,Wissa,,0.798,0.509,0.0597,BlockedShot,SetPiece,RightFoot,TakeOn,h
-699268,31244,68,7,2026-10-17 16:30:00,32,464,Wissa,Malick Thiaw,0.861,0.393,0.0749,MissedShots,SetPiece,RightFoot,Pass,h
-699273,31244,68,7,2026-10-17 16:30:00,64,464,Wissa,Lewis Miley,0.89,0.537,0.0289,MissedShots,OpenPlay,Head,Aerial,h
-699277,31244,68,7,2026-10-17 16:30:00,68,464,Wissa,,0.902,0.551,0.0818,BlockedShot,OpenPlay,RightFoot,None,h
-699281,31244,68,7,2026-10-17 16:30:00,79,464,Wissa,Joelinton,0.906,0.363,0.0765,MissedShots,OpenPlay,RightFoot,Pass,h
-699285,31244,68,7,2026-10-17 16:30:00,84,464,Wissa,Harvey Barnes,0.88,0.378,0.12,MissedShots,OpenPlay,RightFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689365,31188,9,1,2026-08-23 15:30:00,11,464,Wissa,,0.695,0.566,0.0138,MissedShots,OpenPlay,LeftFoot,None,h,understat,31188
+689375,31188,9,1,2026-08-23 15:30:00,43,464,Wissa,,0.795,0.271,0.0248,MissedShots,OpenPlay,RightFoot,None,h,understat,31188
+689388,31188,9,1,2026-08-23 15:30:00,66,464,Wissa,Lewis Hall,0.949,0.518,0.6305,MissedShots,OpenPlay,RightFoot,Rebound,h,understat,31188
+689395,31188,9,1,2026-08-23 15:30:00,85,464,Wissa,Joe Willock,0.896,0.382,0.3008,SavedShot,OpenPlay,RightFoot,Chipped,h,understat,31188
+690577,31194,15,2,2026-08-29 16:30:00,33,464,Wissa,Anthony Elanga,0.959,0.435,0.1151,MissedShots,FromCorner,Head,Cross,a,understat,31194
+690591,31194,15,2,2026-08-29 16:30:00,71,464,Wissa,Nick Woltemade,0.975,0.573,0.5075,Goal,FromCorner,RightFoot,Rebound,a,understat,31194
+695033,31219,40,4,2026-09-14 19:00:00,71,464,Wissa,Harvey Barnes,0.91,0.512,0.0533,MissedShots,OpenPlay,Head,Chipped,a,understat,31219
+695914,31223,46,5,2026-09-19 14:00:00,46,464,Wissa,,0.885,0.5,0.7612,SavedShot,Penalty,RightFoot,Standard,h,understat,31223
+695934,31223,46,5,2026-09-19 14:00:00,89,464,Wissa,Harvey Barnes,0.712,0.516,0.0185,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31223
+698540,31239,54,6,2026-10-12 19:00:00,52,464,Wissa,Harvey Barnes,0.76,0.414,0.0195,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31239
+698546,31239,54,6,2026-10-12 19:00:00,74,464,Wissa,,0.877,0.472,0.0739,BlockedShot,OpenPlay,RightFoot,BlockedPass,a,understat,31239
+699264,31244,68,7,2026-10-17 16:30:00,22,464,Wissa,Harvey Barnes,0.924,0.403,0.0151,BlockedShot,FromCorner,Head,Aerial,h,understat,31244
+699265,31244,68,7,2026-10-17 16:30:00,25,464,Wissa,,0.798,0.509,0.0597,BlockedShot,SetPiece,RightFoot,TakeOn,h,understat,31244
+699268,31244,68,7,2026-10-17 16:30:00,32,464,Wissa,Malick Thiaw,0.861,0.393,0.0749,MissedShots,SetPiece,RightFoot,Pass,h,understat,31244
+699273,31244,68,7,2026-10-17 16:30:00,64,464,Wissa,Lewis Miley,0.89,0.537,0.0289,MissedShots,OpenPlay,Head,Aerial,h,understat,31244
+699277,31244,68,7,2026-10-17 16:30:00,68,464,Wissa,,0.902,0.551,0.0818,BlockedShot,OpenPlay,RightFoot,None,h,understat,31244
+699281,31244,68,7,2026-10-17 16:30:00,79,464,Wissa,Joelinton,0.906,0.363,0.0765,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31244
+699285,31244,68,7,2026-10-17 16:30:00,84,464,Wissa,Harvey Barnes,0.88,0.378,0.12,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31244
+9389764,,89,9,2026-11-02,85,464,Wissa,,24.6,49.7,0.0511,shot,assisted,right-foot,,h,sofascore,16363909
+9389799,,89,9,2026-11-02,90,464,Wissa,,9.4,46.4,0.3468,shot,assisted,right-foot,,h,sofascore,16363909
+9467515,,95,10,2026-11-07,58,464,Wissa,,2.9,66.4,0.0434,shot,assisted,right-foot,,a,sofascore,16363915
+9876931,,129,13,2026-12-02,74,464,Wissa,,14.4,53.1,0.0706,shot,assisted,right-foot,,h,sofascore,16363691

@@ -1,4 +1,12 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-694272,31216,36,4,2026-09-12 19:00:00,57,452,Bruno G.,Declan Rice,0.772,0.522,0.0313,Goal,OpenPlay,RightFoot,Pass,a
-694277,31216,36,4,2026-09-12 19:00:00,74,452,Bruno G.,Kai Havertz,0.876,0.717,0.0504,MissedShots,OpenPlay,RightFoot,Pass,a
-697122,31230,51,6,2026-10-10 11:30:00,69,452,Bruno G.,Declan Rice,0.822,0.523,0.0588,Goal,OpenPlay,RightFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+694272,31216,36,4,2026-09-12 19:00:00,57,452,Bruno G.,Declan Rice,0.772,0.522,0.0313,Goal,OpenPlay,RightFoot,Pass,a,understat,31216
+694277,31216,36,4,2026-09-12 19:00:00,74,452,Bruno G.,Kai Havertz,0.876,0.717,0.0504,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31216
+697122,31230,51,6,2026-10-10 11:30:00,69,452,Bruno G.,Declan Rice,0.822,0.523,0.0588,Goal,OpenPlay,RightFoot,Pass,h,understat,31230
+9361386,,87,9,2026-11-01,24,452,Bruno G.,,14.4,69.9,0.0479,shot,assisted,right-foot,,a,sofascore,16363907
+9362593,,87,9,2026-11-01,55,452,Bruno G.,,15.3,72.0,0.0469,shot,assisted,right-foot,,a,sofascore,16363907
+9467321,,91,10,2026-11-07,49,452,Bruno G.,,13.3,71.0,0.0279,shot,set-piece,right-foot,,h,sofascore,16363911
+9467492,,91,10,2026-11-07,55,452,Bruno G.,,23.8,48.7,0.0494,shot,assisted,right-foot,,h,sofascore,16363911
+9689716,,109,11,2026-11-21,28,452,Bruno G.,,4.9,49.1,0.4286,shot,assisted,right-foot,,a,sofascore,16363662
+9814180,,111,12,2026-11-29,78,452,Bruno G.,,24.7,46.7,0.0192,shot,throw-in-set-piece,right-foot,,h,sofascore,16363664
+9875674,,123,13,2026-12-02,22,452,Bruno G.,,15.1,57.9,0.0506,shot,assisted,right-foot,,a,sofascore,16363679
+9933145,,140,14,2026-12-06,58,452,Bruno G.,,4.6,34.6,0.294,shot,assisted,left-foot,,a,sofascore,16363708

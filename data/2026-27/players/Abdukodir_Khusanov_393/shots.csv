@@ -1,2 +1,4 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-700396,31251,72,8,2026-10-24 11:30:00,23,393,Khusanov,Enzo Fernández,0.788,0.311,0.0223,SavedShot,OpenPlay,RightFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+700396,31251,72,8,2026-10-24 11:30:00,23,393,Khusanov,Enzo Fernández,0.788,0.311,0.0223,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31251
+9339670,,88,9,2026-10-31,89,393,Khusanov,,5.7,66.6,0.0595,shot,assisted,right-foot,,h,sofascore,16363908
+9875727,,128,13,2026-12-02,47,393,Khusanov,,3.2,40.6,0.0719,shot,corner,head,,h,sofascore,16363689

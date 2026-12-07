@@ -1,1 +1,9 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+9810398,,115,12,2026-11-29,37,78,Kroupi.Jr,,7.9,44.3,0.6021,shot,assisted,right-foot,,a,sofascore,16363669
+9875750,,122,13,2026-12-02,28,78,Kroupi.Jr,,8.0,38.9,0.1985,shot,fast-break,left-foot,,h,sofascore,16363678
+9875883,,122,13,2026-12-02,41,78,Kroupi.Jr,,24.8,59.7,0.049,shot,regular,right-foot,,h,sofascore,16363678
+9876519,,122,13,2026-12-02,49,78,Kroupi.Jr,,14.6,60.6,0.0388,shot,corner,right-foot,,h,sofascore,16363678
+9876761,,122,13,2026-12-02,61,78,Kroupi.Jr,,12.1,62.1,0.3811,shot,fast-break,right-foot,,h,sofascore,16363678
+9911791,,132,14,2026-12-05,87,78,Kroupi.Jr,,20.1,41.9,0.0573,shot,assisted,right-foot,,h,sofascore,16363698
+9911853,,132,14,2026-12-05,90,78,Kroupi.Jr,,19.2,46.6,0.0541,shot,set-piece,right-foot,,h,sofascore,16363698
+9911862,,132,14,2026-12-05,90,78,Kroupi.Jr,,9.4,44.7,0.1605,shot,set-piece,right-foot,,h,sofascore,16363698

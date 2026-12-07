@@ -1,3 +1,5 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-693074,31209,29,3,2026-09-06 15:30:00,60,144,Gusto,Pedro Neto,0.811,0.381,0.0382,MissedShots,OpenPlay,RightFoot,Pass,a
-694002,31212,33,4,2026-09-12 14:00:00,46,144,Gusto,Pedro Neto,0.81,0.536,0.0252,BlockedShot,FromCorner,LeftFoot,HeadPass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+693074,31209,29,3,2026-09-06 15:30:00,60,144,Gusto,Pedro Neto,0.811,0.381,0.0382,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31209
+694002,31212,33,4,2026-09-12 14:00:00,46,144,Gusto,Pedro Neto,0.81,0.536,0.0252,BlockedShot,FromCorner,LeftFoot,HeadPass,h,understat,31212
+9485189,,100,10,2026-11-08,74,144,Gusto,,13.3,65.0,0.0619,shot,assisted,right-foot,,a,sofascore,16363920
+9875217,,124,13,2026-12-02,38,144,Gusto,,14.7,60.7,0.0584,shot,assisted,right-foot,,h,sofascore,16363680

@@ -1,2 +1,3 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688634,31184,6,1,2026-08-22 14:00:00,19,329,Rodon,Ethan Ampadu,0.899,0.429,0.0336,BlockedShot,OpenPlay,Head,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688634,31184,6,1,2026-08-22 14:00:00,19,329,Rodon,Ethan Ampadu,0.899,0.429,0.0336,BlockedShot,OpenPlay,Head,Pass,a,understat,31184
+9876030,,128,13,2026-12-02,78,329,Rodon,,8.6,44.8,0.0713,shot,corner,head,,a,sofascore,16363689

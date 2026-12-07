@@ -1,10 +1,17 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688734,31185,2,1,2026-08-22 16:30:00,7,95,O.Dango,Vitaly Janelt,0.942,0.679,0.0093,MissedShots,FromCorner,Head,Cross,h
-688743,31185,2,1,2026-08-22 16:30:00,42,95,O.Dango,Mamadou Sangaré,0.743,0.435,0.0205,MissedShots,OpenPlay,LeftFoot,Pass,h
-691113,31197,17,2,2026-08-30 13:00:00,69,95,O.Dango,Mamadou Sangaré,0.758,0.287,0.0148,BlockedShot,OpenPlay,LeftFoot,TakeOn,a
-693965,31210,32,4,2026-09-12 14:00:00,95,95,O.Dango,,0.772,0.364,0.021,BlockedShot,OpenPlay,LeftFoot,None,a
-697336,31231,52,6,2026-10-10 14:00:00,85,95,O.Dango,Mamadou Sangaré,0.875,0.317,0.0349,MissedShots,SetPiece,LeftFoot,Pass,a
-701178,31258,76,8,2026-10-25 14:00:00,35,95,O.Dango,Michael Kayode,0.88,0.291,0.0354,BlockedShot,OpenPlay,LeftFoot,Pass,a
-701184,31258,76,8,2026-10-25 14:00:00,62,95,O.Dango,Thiago,0.981,0.474,0.9351,Goal,OpenPlay,RightFoot,Pass,a
-701191,31258,76,8,2026-10-25 14:00:00,74,95,O.Dango,Mikkel Damsgaard,0.802,0.301,0.0256,BlockedShot,OpenPlay,LeftFoot,Pass,a
-701192,31258,76,8,2026-10-25 14:00:00,74,95,O.Dango,Mathias Jensen,0.919,0.627,0.1554,SavedShot,FromCorner,Head,Cross,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688734,31185,2,1,2026-08-22 16:30:00,7,95,O.Dango,Vitaly Janelt,0.942,0.679,0.0093,MissedShots,FromCorner,Head,Cross,h,understat,31185
+688743,31185,2,1,2026-08-22 16:30:00,42,95,O.Dango,Mamadou Sangaré,0.743,0.435,0.0205,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31185
+691113,31197,17,2,2026-08-30 13:00:00,69,95,O.Dango,Mamadou Sangaré,0.758,0.287,0.0148,BlockedShot,OpenPlay,LeftFoot,TakeOn,a,understat,31197
+693965,31210,32,4,2026-09-12 14:00:00,95,95,O.Dango,,0.772,0.364,0.021,BlockedShot,OpenPlay,LeftFoot,None,a,understat,31210
+697336,31231,52,6,2026-10-10 14:00:00,85,95,O.Dango,Mamadou Sangaré,0.875,0.317,0.0349,MissedShots,SetPiece,LeftFoot,Pass,a,understat,31231
+701178,31258,76,8,2026-10-25 14:00:00,35,95,O.Dango,Michael Kayode,0.88,0.291,0.0354,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31258
+701184,31258,76,8,2026-10-25 14:00:00,62,95,O.Dango,Thiago,0.981,0.474,0.9351,Goal,OpenPlay,RightFoot,Pass,a,understat,31258
+701191,31258,76,8,2026-10-25 14:00:00,74,95,O.Dango,Mikkel Damsgaard,0.802,0.301,0.0256,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31258
+701192,31258,76,8,2026-10-25 14:00:00,74,95,O.Dango,Mathias Jensen,0.919,0.627,0.1554,SavedShot,FromCorner,Head,Cross,a,understat,31258
+9723641,,103,11,2026-11-23,45,95,O.Dango,,24.5,58.2,0.0652,shot,free-kick,left-foot,,h,sofascore,16363656
+9723655,,103,11,2026-11-23,45,95,O.Dango,,15.2,37.8,0.1069,shot,assisted,left-foot,,h,sofascore,16363656
+9792326,,118,12,2026-11-28,28,95,O.Dango,,13.7,57.7,0.2084,shot,fast-break,left-foot,,a,sofascore,16363672
+9875450,,123,13,2026-12-02,9,95,O.Dango,,6.7,53.6,0.4817,shot,assisted,right-foot,,h,sofascore,16363679
+9876584,,123,13,2026-12-02,54,95,O.Dango,,14.7,69.5,0.0453,shot,fast-break,left-foot,,h,sofascore,16363679
+9877274,,123,13,2026-12-02,88,95,O.Dango,,10.7,33.8,0.0721,shot,assisted,left-foot,,h,sofascore,16363679
+9915874,,133,14,2026-12-05,90,95,O.Dango,,13.9,61.8,0.1134,shot,fast-break,left-foot,,h,sofascore,16363700

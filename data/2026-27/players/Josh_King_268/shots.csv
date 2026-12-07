@@ -1,22 +1,27 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689753,31189,10,1,2026-08-24 19:00:00,19,268,King,Sander Berge,0.762,0.357,0.0221,SavedShot,OpenPlay,RightFoot,Pass,h
-689756,31189,10,1,2026-08-24 19:00:00,22,268,King,Timothy Castagne,0.889,0.29,0.0489,Goal,OpenPlay,RightFoot,Pass,h
-689773,31189,10,1,2026-08-24 19:00:00,71,268,King,Antonee Robinson,0.818,0.616,0.0477,MissedShots,OpenPlay,RightFoot,Pass,h
-691042,31195,19,2,2026-08-30 13:00:00,25,268,King,Alex Iwobi,0.914,0.641,0.2937,MissedShots,OpenPlay,LeftFoot,Chipped,a
-691057,31195,19,2,2026-08-30 13:00:00,86,268,King,,0.859,0.581,0.0258,BlockedShot,FromCorner,RightFoot,Aerial,a
-692366,31204,24,3,2026-09-05 14:00:00,10,268,King,,0.861,0.543,0.1185,Goal,OpenPlay,LeftFoot,None,h
-692385,31204,24,3,2026-09-05 14:00:00,48,268,King,Shea Charles,0.894,0.383,0.1022,BlockedShot,OpenPlay,RightFoot,Pass,h
-694044,31214,35,4,2026-09-12 14:00:00,9,268,King,Antonee Robinson,0.862,0.535,0.1082,MissedShots,OpenPlay,RightFoot,Pass,a
-694049,31214,35,4,2026-09-12 14:00:00,28,268,King,Alex Iwobi,0.93,0.699,0.0437,BlockedShot,FromCorner,RightFoot,TakeOn,a
-694051,31214,35,4,2026-09-12 14:00:00,32,268,King,Oscar Bobb,0.874,0.658,0.0495,SavedShot,FromCorner,RightFoot,Pass,a
-694062,31214,35,4,2026-09-12 14:00:00,75,268,King,Antonee Robinson,0.785,0.64,0.0276,SavedShot,OpenPlay,RightFoot,Pass,a
-696657,31229,50,5,2026-09-20 15:30:00,19,268,King,David Affengruber,0.868,0.332,0.0546,MissedShots,OpenPlay,RightFoot,Pass,h
-696662,31229,50,5,2026-09-20 15:30:00,27,268,King,Alex Iwobi,0.926,0.407,0.3019,SavedShot,OpenPlay,RightFoot,Cross,h
-696669,31229,50,5,2026-09-20 15:30:00,31,268,King,Alex Iwobi,0.912,0.336,0.1142,SavedShot,OpenPlay,RightFoot,Chipped,h
-699053,31241,65,7,2026-10-17 14:00:00,15,268,King,Alex Iwobi,0.929,0.301,0.0581,BlockedShot,OpenPlay,RightFoot,Pass,h
-699061,31241,65,7,2026-10-17 14:00:00,41,268,King,Oscar Bobb,0.967,0.282,0.0587,SavedShot,OpenPlay,RightFoot,Pass,h
-699063,31241,65,7,2026-10-17 14:00:00,52,268,King,Shea Charles,0.877,0.409,0.349,SavedShot,OpenPlay,RightFoot,Pass,h
-700633,31253,74,8,2026-10-24 14:00:00,17,268,King,Oscar Bobb,0.918,0.307,0.0616,ShotOnPost,OpenPlay,RightFoot,Pass,a
-700638,31253,74,8,2026-10-24 14:00:00,24,268,King,Alex Iwobi,0.926,0.321,0.0725,BlockedShot,OpenPlay,RightFoot,Pass,a
-700642,31253,74,8,2026-10-24 14:00:00,55,268,King,,0.784,0.589,0.0306,MissedShots,OpenPlay,RightFoot,None,a
-700647,31253,74,8,2026-10-24 14:00:00,75,268,King,Sander Berge,0.808,0.702,0.0212,SavedShot,OpenPlay,RightFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689753,31189,10,1,2026-08-24 19:00:00,19,268,King,Sander Berge,0.762,0.357,0.0221,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31189
+689756,31189,10,1,2026-08-24 19:00:00,22,268,King,Timothy Castagne,0.889,0.29,0.0489,Goal,OpenPlay,RightFoot,Pass,h,understat,31189
+689773,31189,10,1,2026-08-24 19:00:00,71,268,King,Antonee Robinson,0.818,0.616,0.0477,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31189
+691042,31195,19,2,2026-08-30 13:00:00,25,268,King,Alex Iwobi,0.914,0.641,0.2937,MissedShots,OpenPlay,LeftFoot,Chipped,a,understat,31195
+691057,31195,19,2,2026-08-30 13:00:00,86,268,King,,0.859,0.581,0.0258,BlockedShot,FromCorner,RightFoot,Aerial,a,understat,31195
+692366,31204,24,3,2026-09-05 14:00:00,10,268,King,,0.861,0.543,0.1185,Goal,OpenPlay,LeftFoot,None,h,understat,31204
+692385,31204,24,3,2026-09-05 14:00:00,48,268,King,Shea Charles,0.894,0.383,0.1022,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31204
+694044,31214,35,4,2026-09-12 14:00:00,9,268,King,Antonee Robinson,0.862,0.535,0.1082,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31214
+694049,31214,35,4,2026-09-12 14:00:00,28,268,King,Alex Iwobi,0.93,0.699,0.0437,BlockedShot,FromCorner,RightFoot,TakeOn,a,understat,31214
+694051,31214,35,4,2026-09-12 14:00:00,32,268,King,Oscar Bobb,0.874,0.658,0.0495,SavedShot,FromCorner,RightFoot,Pass,a,understat,31214
+694062,31214,35,4,2026-09-12 14:00:00,75,268,King,Antonee Robinson,0.785,0.64,0.0276,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31214
+696657,31229,50,5,2026-09-20 15:30:00,19,268,King,David Affengruber,0.868,0.332,0.0546,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31229
+696662,31229,50,5,2026-09-20 15:30:00,27,268,King,Alex Iwobi,0.926,0.407,0.3019,SavedShot,OpenPlay,RightFoot,Cross,h,understat,31229
+696669,31229,50,5,2026-09-20 15:30:00,31,268,King,Alex Iwobi,0.912,0.336,0.1142,SavedShot,OpenPlay,RightFoot,Chipped,h,understat,31229
+699053,31241,65,7,2026-10-17 14:00:00,15,268,King,Alex Iwobi,0.929,0.301,0.0581,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31241
+699061,31241,65,7,2026-10-17 14:00:00,41,268,King,Oscar Bobb,0.967,0.282,0.0587,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31241
+699063,31241,65,7,2026-10-17 14:00:00,52,268,King,Shea Charles,0.877,0.409,0.349,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31241
+700633,31253,74,8,2026-10-24 14:00:00,17,268,King,Oscar Bobb,0.918,0.307,0.0616,ShotOnPost,OpenPlay,RightFoot,Pass,a,understat,31253
+700638,31253,74,8,2026-10-24 14:00:00,24,268,King,Alex Iwobi,0.926,0.321,0.0725,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31253
+700642,31253,74,8,2026-10-24 14:00:00,55,268,King,,0.784,0.589,0.0306,MissedShots,OpenPlay,RightFoot,None,a,understat,31253
+700647,31253,74,8,2026-10-24 14:00:00,75,268,King,Sander Berge,0.808,0.702,0.0212,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31253
+9466776,,95,10,2026-11-07,37,268,King,,19.4,51.9,0.0358,shot,assisted,right-foot,,h,sofascore,16363915
+9466913,,95,10,2026-11-07,45,268,King,,6.1,43.0,0.1175,shot,regular,head,,h,sofascore,16363915
+9809931,,115,12,2026-11-29,14,268,King,,12.0,68.7,0.042,shot,assisted,right-foot,,h,sofascore,16363669
+9811512,,115,12,2026-11-29,74,268,King,,13.5,52.9,0.1709,shot,assisted,left-foot,,h,sofascore,16363669
+9893338,,130,13,2026-12-03,8,268,King,,7.1,51.7,0.1581,shot,assisted,right-foot,,a,sofascore,16363693

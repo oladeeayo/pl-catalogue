@@ -1,15 +1,16 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688510,31180,1,1,2026-08-21 19:00:00,66,173,Thomas,,0.724,0.335,0.0079,MissedShots,OpenPlay,RightFoot,None,a
-692315,31202,26,3,2026-09-05 14:00:00,10,173,Thomas,Jack Rudoni,0.899,0.51,0.0675,MissedShots,FromCorner,Head,Cross,a
-692321,31202,26,3,2026-09-05 14:00:00,23,173,Thomas,Jack Rudoni,0.977,0.593,0.0166,BlockedShot,FromCorner,Head,Aerial,a
-692330,31202,26,3,2026-09-05 14:00:00,63,173,Thomas,Loum Tchaouna,0.858,0.452,0.0241,MissedShots,SetPiece,Head,Cross,a
-692338,31202,26,3,2026-09-05 14:00:00,81,173,Thomas,Jay Dasilva,0.908,0.455,0.0269,MissedShots,FromCorner,Head,Aerial,a
-692340,31202,26,3,2026-09-05 14:00:00,92,173,Thomas,,0.721,0.469,0.0092,BlockedShot,SetPiece,RightFoot,Aerial,a
-694493,31217,38,4,2026-09-13 13:00:00,26,173,Thomas,,0.954,0.576,0.0505,MissedShots,OpenPlay,Head,Rebound,h
-694495,31217,38,4,2026-09-13 13:00:00,32,173,Thomas,Jack Rudoni,0.898,0.485,0.0201,MissedShots,FromCorner,Head,Aerial,h
-694511,31217,38,4,2026-09-13 13:00:00,81,173,Thomas,Milan van Ewijk,0.862,0.576,0.0256,MissedShots,OpenPlay,Head,Aerial,h
-696157,31227,47,5,2026-09-19 16:30:00,57,173,Thomas,Jack Rudoni,0.911,0.547,0.0431,MissedShots,SetPiece,Head,Aerial,a
-700149,31249,70,7,2026-10-19 19:00:00,67,173,Thomas,Frank Onyeka,0.931,0.577,0.0408,BlockedShot,OpenPlay,Head,Aerial,a
-700154,31249,70,7,2026-10-19 19:00:00,89,173,Thomas,Gustavo Hamer,0.874,0.561,0.0109,MissedShots,SetPiece,Head,Aerial,a
-700628,31253,74,8,2026-10-24 14:00:00,2,173,Thomas,Jack Rudoni,0.908,0.409,0.0141,MissedShots,FromCorner,Head,Aerial,h
-700635,31253,74,8,2026-10-24 14:00:00,19,173,Thomas,Jack Rudoni,0.87,0.468,0.0117,MissedShots,SetPiece,Head,Aerial,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688510,31180,1,1,2026-08-21 19:00:00,66,173,Thomas,,0.724,0.335,0.0079,MissedShots,OpenPlay,RightFoot,None,a,understat,31180
+692315,31202,26,3,2026-09-05 14:00:00,10,173,Thomas,Jack Rudoni,0.899,0.51,0.0675,MissedShots,FromCorner,Head,Cross,a,understat,31202
+692321,31202,26,3,2026-09-05 14:00:00,23,173,Thomas,Jack Rudoni,0.977,0.593,0.0166,BlockedShot,FromCorner,Head,Aerial,a,understat,31202
+692330,31202,26,3,2026-09-05 14:00:00,63,173,Thomas,Loum Tchaouna,0.858,0.452,0.0241,MissedShots,SetPiece,Head,Cross,a,understat,31202
+692338,31202,26,3,2026-09-05 14:00:00,81,173,Thomas,Jay Dasilva,0.908,0.455,0.0269,MissedShots,FromCorner,Head,Aerial,a,understat,31202
+692340,31202,26,3,2026-09-05 14:00:00,92,173,Thomas,,0.721,0.469,0.0092,BlockedShot,SetPiece,RightFoot,Aerial,a,understat,31202
+694493,31217,38,4,2026-09-13 13:00:00,26,173,Thomas,,0.954,0.576,0.0505,MissedShots,OpenPlay,Head,Rebound,h,understat,31217
+694495,31217,38,4,2026-09-13 13:00:00,32,173,Thomas,Jack Rudoni,0.898,0.485,0.0201,MissedShots,FromCorner,Head,Aerial,h,understat,31217
+694511,31217,38,4,2026-09-13 13:00:00,81,173,Thomas,Milan van Ewijk,0.862,0.576,0.0256,MissedShots,OpenPlay,Head,Aerial,h,understat,31217
+696157,31227,47,5,2026-09-19 16:30:00,57,173,Thomas,Jack Rudoni,0.911,0.547,0.0431,MissedShots,SetPiece,Head,Aerial,a,understat,31227
+700149,31249,70,7,2026-10-19 19:00:00,67,173,Thomas,Frank Onyeka,0.931,0.577,0.0408,BlockedShot,OpenPlay,Head,Aerial,a,understat,31249
+700154,31249,70,7,2026-10-19 19:00:00,89,173,Thomas,Gustavo Hamer,0.874,0.561,0.0109,MissedShots,SetPiece,Head,Aerial,a,understat,31249
+700628,31253,74,8,2026-10-24 14:00:00,2,173,Thomas,Jack Rudoni,0.908,0.409,0.0141,MissedShots,FromCorner,Head,Aerial,h,understat,31253
+700635,31253,74,8,2026-10-24 14:00:00,19,173,Thomas,Jack Rudoni,0.87,0.468,0.0117,MissedShots,SetPiece,Head,Aerial,h,understat,31253
+9913626,,137,14,2026-12-05,89,173,Thomas,,24.5,49.0,0.0291,shot,assisted,right-foot,,a,sofascore,16363705

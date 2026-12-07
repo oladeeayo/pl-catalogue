@@ -1,1 +1,5 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+9388926,,89,9,2026-11-02,45,232,O'Brien,,3.0,59.4,0.1134,shot,assisted,head,,a,sofascore,16363909
+9389566,,89,9,2026-11-02,63,232,O'Brien,,5.1,56.8,0.0854,shot,corner,head,,a,sofascore,16363909
+9808460,,114,12,2026-11-29,52,232,O'Brien,,9.3,35.2,0.0193,shot,corner,right-foot,,h,sofascore,16363668
+9875442,,121,13,2026-12-02,7,232,O'Brien,,1.7,46.4,0.2881,shot,corner,head,,a,sofascore,16363676

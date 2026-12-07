@@ -1,9 +1,16 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689243,31187,8,1,2026-08-23 13:00:00,66,397,Semenyo,,0.927,0.677,0.0513,SavedShot,OpenPlay,LeftFoot,None,h
-690085,31190,11,2,2026-08-28 19:00:00,37,397,Semenyo,Josko Gvardiol,0.889,0.742,0.0437,SavedShot,OpenPlay,LeftFoot,Pass,a
-690090,31190,11,2,2026-08-28 19:00:00,46,397,Semenyo,Mathis Cherki,0.932,0.682,0.084,BlockedShot,OpenPlay,LeftFoot,Pass,a
-692317,31202,26,3,2026-09-05 14:00:00,15,397,Semenyo,,0.917,0.267,0.0265,BlockedShot,SetPiece,RightFoot,Rebound,h
-692336,31202,26,3,2026-09-05 14:00:00,77,397,Semenyo,Phil Foden,0.857,0.322,0.0563,MissedShots,OpenPlay,LeftFoot,Pass,h
-696474,31222,45,5,2026-09-20 13:00:00,42,397,Semenyo,Marc Guehi,0.872,0.585,0.0652,Goal,FromCorner,RightFoot,None,h
-696479,31222,45,5,2026-09-20 13:00:00,56,397,Semenyo,,0.88,0.662,0.0707,Goal,OpenPlay,LeftFoot,None,h
-698248,31238,58,6,2026-10-11 15:30:00,39,397,Semenyo,Marc Guehi,0.782,0.742,0.0194,MissedShots,OpenPlay,RightFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689243,31187,8,1,2026-08-23 13:00:00,66,397,Semenyo,,0.927,0.677,0.0513,SavedShot,OpenPlay,LeftFoot,None,h,understat,31187
+690085,31190,11,2,2026-08-28 19:00:00,37,397,Semenyo,Josko Gvardiol,0.889,0.742,0.0437,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31190
+690090,31190,11,2,2026-08-28 19:00:00,46,397,Semenyo,Mathis Cherki,0.932,0.682,0.084,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31190
+692317,31202,26,3,2026-09-05 14:00:00,15,397,Semenyo,,0.917,0.267,0.0265,BlockedShot,SetPiece,RightFoot,Rebound,h,understat,31202
+692336,31202,26,3,2026-09-05 14:00:00,77,397,Semenyo,Phil Foden,0.857,0.322,0.0563,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31202
+696474,31222,45,5,2026-09-20 13:00:00,42,397,Semenyo,Marc Guehi,0.872,0.585,0.0652,Goal,FromCorner,RightFoot,None,h,understat,31222
+696479,31222,45,5,2026-09-20 13:00:00,56,397,Semenyo,,0.88,0.662,0.0707,Goal,OpenPlay,LeftFoot,None,h,understat,31222
+698248,31238,58,6,2026-10-11 15:30:00,39,397,Semenyo,Marc Guehi,0.782,0.742,0.0194,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31238
+9876229,,128,13,2026-12-02,85,397,Semenyo,,9.4,29.7,0.0212,shot,assisted,right-foot,,h,sofascore,16363689
+9876551,,128,13,2026-12-02,90,397,Semenyo,,10.2,29.5,0.0288,shot,fast-break,right-foot,,h,sofascore,16363689
+9914878,,133,14,2026-12-05,6,397,Semenyo,,8.4,31.3,0.035,shot,fast-break,right-foot,,a,sofascore,16363700
+9914883,,133,14,2026-12-05,6,397,Semenyo,,9.6,45.2,0.2288,shot,fast-break,right-foot,,a,sofascore,16363700
+9914977,,133,14,2026-12-05,16,397,Semenyo,,21.2,37.6,0.0347,shot,regular,right-foot,,a,sofascore,16363700
+9915133,,133,14,2026-12-05,31,397,Semenyo,,17.9,42.7,0.0467,shot,corner,right-foot,,a,sofascore,16363700
+9915693,,133,14,2026-12-05,57,397,Semenyo,,11.7,32.1,0.0612,shot,fast-break,right-foot,,a,sofascore,16363700

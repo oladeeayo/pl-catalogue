@@ -1,7 +1,15 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688496,31180,1,1,2026-08-21 19:00:00,8,13,Rice,Christos Tzolis,0.718,0.661,0.0123,MissedShots,OpenPlay,RightFoot,Pass,h
-688504,31180,1,1,2026-08-21 19:00:00,46,13,Rice,Bukayo Saka,0.794,0.393,0.0276,MissedShots,FromCorner,LeftFoot,Pass,h
-693072,31209,29,3,2026-09-06 15:30:00,55,13,Rice,Bukayo Saka,0.771,0.473,0.0429,BlockedShot,OpenPlay,RightFoot,LayOff,h
-695965,31224,42,5,2026-09-19 14:00:00,92,13,Rice,Riccardo Calafiori,0.7,0.381,0.0076,MissedShots,OpenPlay,LeftFoot,None,a
-699910,31248,69,7,2026-10-18 15:30:00,71,13,Rice,Jurriën Timber,0.886,0.416,0.1103,MissedShots,OpenPlay,RightFoot,Pass,a
-700652,31254,71,8,2026-10-24 14:00:00,3,13,Rice,Ben White,0.804,0.342,0.0262,BlockedShot,OpenPlay,RightFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688496,31180,1,1,2026-08-21 19:00:00,8,13,Rice,Christos Tzolis,0.718,0.661,0.0123,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31180
+688504,31180,1,1,2026-08-21 19:00:00,46,13,Rice,Bukayo Saka,0.794,0.393,0.0276,MissedShots,FromCorner,LeftFoot,Pass,h,understat,31180
+693072,31209,29,3,2026-09-06 15:30:00,55,13,Rice,Bukayo Saka,0.771,0.473,0.0429,BlockedShot,OpenPlay,RightFoot,LayOff,h,understat,31209
+695965,31224,42,5,2026-09-19 14:00:00,92,13,Rice,Riccardo Calafiori,0.7,0.381,0.0076,MissedShots,OpenPlay,LeftFoot,None,a,understat,31224
+699910,31248,69,7,2026-10-18 15:30:00,71,13,Rice,Jurriën Timber,0.886,0.416,0.1103,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31248
+700652,31254,71,8,2026-10-24 14:00:00,3,13,Rice,Ben White,0.804,0.342,0.0262,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31254
+9361173,,87,9,2026-11-01,15,13,Rice,,25.6,31.1,0.0217,shot,assisted,right-foot,,a,sofascore,16363907
+9361392,,87,9,2026-11-01,25,13,Rice,,15.8,64.6,0.0552,shot,assisted,right-foot,,a,sofascore,16363907
+9361907,,87,9,2026-11-01,45,13,Rice,,24.3,53.6,0.0467,shot,assisted,right-foot,,a,sofascore,16363907
+9466438,,91,10,2026-11-07,28,13,Rice,,21.2,60.5,0.0521,shot,regular,right-foot,,h,sofascore,16363911
+9466670,,91,10,2026-11-07,35,13,Rice,,21.4,26.2,0.0159,shot,set-piece,right-foot,,h,sofascore,16363911
+9466904,,91,10,2026-11-07,45,13,Rice,,9.6,49.0,0.0589,shot,assisted,head,,h,sofascore,16363911
+9689777,,109,11,2026-11-21,29,13,Rice,,27.8,51.3,0.0218,shot,set-piece,right-foot,,a,sofascore,16363662
+9932835,,140,14,2026-12-06,49,13,Rice,,18.8,50.7,0.0248,shot,corner,right-foot,,a,sofascore,16363708

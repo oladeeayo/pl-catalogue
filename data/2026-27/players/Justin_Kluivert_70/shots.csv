@@ -1,14 +1,25 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689240,31187,8,1,2026-08-23 13:00:00,40,70,Kluivert,Rayan,0.855,0.632,0.0786,SavedShot,OpenPlay,RightFoot,Pass,a
-690400,31193,12,2,2026-08-29 14:00:00,3,70,Kluivert,Adam Smith,0.857,0.428,0.0555,MissedShots,OpenPlay,RightFoot,Cross,h
-690410,31193,12,2,2026-08-29 14:00:00,24,70,Kluivert,Marcus Tavernier,0.811,0.362,0.0378,SavedShot,OpenPlay,RightFoot,Pass,h
-690417,31193,12,2,2026-08-29 14:00:00,56,70,Kluivert,Adrien Truffert,0.844,0.442,0.0909,BlockedShot,OpenPlay,LeftFoot,Pass,h
-690420,31193,12,2,2026-08-29 14:00:00,75,70,Kluivert,James Hill,0.973,0.515,0.6309,SavedShot,FromCorner,OtherBodyPart,BallTouch,h
-692060,31201,27,3,2026-09-05 11:30:00,30,70,Kluivert,Tyler Adams,0.767,0.321,0.0245,BlockedShot,OpenPlay,RightFoot,BallRecovery,a
-692062,31201,27,3,2026-09-05 11:30:00,34,70,Kluivert,Marcus Tavernier,0.7,0.403,0.0295,ShotOnPost,OpenPlay,RightFoot,Pass,a
-693943,31210,32,4,2026-09-12 14:00:00,36,70,Kluivert,Alex Scott,0.873,0.677,0.0406,SavedShot,OpenPlay,RightFoot,Pass,h
-693945,31210,32,4,2026-09-12 14:00:00,37,70,Kluivert,,0.838,0.54,0.0551,Goal,OpenPlay,LeftFoot,None,h
-693948,31210,32,4,2026-09-12 14:00:00,47,70,Kluivert,Marcus Tavernier,0.819,0.325,0.0332,SavedShot,OpenPlay,RightFoot,Pass,h
-699584,31246,61,7,2026-10-18 13:00:00,89,70,Kluivert,Ben Doak,0.913,0.447,0.1442,BlockedShot,OpenPlay,RightFoot,Pass,h
-699585,31246,61,7,2026-10-18 13:00:00,90,70,Kluivert,,0.957,0.658,0.0784,MissedShots,OpenPlay,RightFoot,None,h
-699586,31246,61,7,2026-10-18 13:00:00,91,70,Kluivert,,0.872,0.609,0.4137,MissedShots,OpenPlay,LeftFoot,None,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689240,31187,8,1,2026-08-23 13:00:00,40,70,Kluivert,Rayan,0.855,0.632,0.0786,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31187
+690400,31193,12,2,2026-08-29 14:00:00,3,70,Kluivert,Adam Smith,0.857,0.428,0.0555,MissedShots,OpenPlay,RightFoot,Cross,h,understat,31193
+690410,31193,12,2,2026-08-29 14:00:00,24,70,Kluivert,Marcus Tavernier,0.811,0.362,0.0378,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31193
+690417,31193,12,2,2026-08-29 14:00:00,56,70,Kluivert,Adrien Truffert,0.844,0.442,0.0909,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31193
+690420,31193,12,2,2026-08-29 14:00:00,75,70,Kluivert,James Hill,0.973,0.515,0.6309,SavedShot,FromCorner,OtherBodyPart,BallTouch,h,understat,31193
+692060,31201,27,3,2026-09-05 11:30:00,30,70,Kluivert,Tyler Adams,0.767,0.321,0.0245,BlockedShot,OpenPlay,RightFoot,BallRecovery,a,understat,31201
+692062,31201,27,3,2026-09-05 11:30:00,34,70,Kluivert,Marcus Tavernier,0.7,0.403,0.0295,ShotOnPost,OpenPlay,RightFoot,Pass,a,understat,31201
+693943,31210,32,4,2026-09-12 14:00:00,36,70,Kluivert,Alex Scott,0.873,0.677,0.0406,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31210
+693945,31210,32,4,2026-09-12 14:00:00,37,70,Kluivert,,0.838,0.54,0.0551,Goal,OpenPlay,LeftFoot,None,h,understat,31210
+693948,31210,32,4,2026-09-12 14:00:00,47,70,Kluivert,Marcus Tavernier,0.819,0.325,0.0332,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31210
+699584,31246,61,7,2026-10-18 13:00:00,89,70,Kluivert,Ben Doak,0.913,0.447,0.1442,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31246
+699585,31246,61,7,2026-10-18 13:00:00,90,70,Kluivert,,0.957,0.658,0.0784,MissedShots,OpenPlay,RightFoot,None,h,understat,31246
+699586,31246,61,7,2026-10-18 13:00:00,91,70,Kluivert,,0.872,0.609,0.4137,MissedShots,OpenPlay,LeftFoot,None,h,understat,31246
+9339181,,82,9,2026-10-31,66,70,Kluivert,,12.5,58.3,0.0405,shot,assisted,left-foot,,h,sofascore,16363902
+9484166,,96,10,2026-11-08,39,70,Kluivert,,31.5,59.1,0.0162,shot,assisted,right-foot,,a,sofascore,16363916
+9484932,,96,10,2026-11-08,47,70,Kluivert,,3.8,70.0,0.016,shot,assisted,right-foot,,a,sofascore,16363916
+9686970,,102,11,2026-11-21,33,70,Kluivert,,24.8,61.7,0.0364,shot,fast-break,right-foot,,h,sofascore,16363655
+9687496,,102,11,2026-11-21,45,70,Kluivert,,5.1,52.6,0.6994,shot,fast-break,right-foot,,h,sofascore,16363655
+9688236,,102,11,2026-11-21,67,70,Kluivert,,14.8,48.3,0.1059,shot,assisted,right-foot,,h,sofascore,16363655
+9811138,,115,12,2026-11-29,62,70,Kluivert,,3.6,46.4,0.4404,shot,assisted,right-foot,,a,sofascore,16363669
+9910077,,132,14,2026-12-05,20,70,Kluivert,,18.9,45.9,0.0352,shot,assisted,right-foot,,h,sofascore,16363698
+9910745,,132,14,2026-12-05,45,70,Kluivert,,11.9,58.5,0.0671,shot,assisted,right-foot,,h,sofascore,16363698
+9910777,,132,14,2026-12-05,45,70,Kluivert,,21.6,75.6,0.0076,shot,corner,right-foot,,h,sofascore,16363698
+9911190,,132,14,2026-12-05,61,70,Kluivert,,27.3,56.8,0.0274,shot,assisted,right-foot,,h,sofascore,16363698

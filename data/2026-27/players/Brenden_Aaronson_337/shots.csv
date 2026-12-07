@@ -1,2 +1,5 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688641,31184,6,1,2026-08-22 14:00:00,46,337,Aaronson,Harry Wilson,0.782,0.735,0.0185,SavedShot,OpenPlay,RightFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688641,31184,6,1,2026-08-22 14:00:00,46,337,Aaronson,Harry Wilson,0.782,0.735,0.0185,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31184
+9688860,,104,11,2026-11-21,90,337,Aaronson,,4.2,66.0,0.1422,shot,fast-break,left-foot,,a,sofascore,16363657
+9911204,,136,14,2026-12-05,62,337,Aaronson,,19.1,42.7,0.059,shot,assisted,right-foot,,h,sofascore,16363703
+9911761,,136,14,2026-12-05,85,337,Aaronson,,10.8,41.1,0.0255,shot,assisted,head,,h,sofascore,16363703

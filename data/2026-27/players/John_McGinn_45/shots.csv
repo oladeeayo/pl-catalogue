@@ -1,8 +1,14 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689209,31186,7,1,2026-08-23 13:00:00,16,45,McGinn,João Gomes,0.796,0.385,0.0346,MissedShots,OpenPlay,LeftFoot,Pass,a
-691696,31199,20,2,2026-08-31 19:00:00,6,45,McGinn,Emiliano Buendía,0.746,0.433,0.0207,MissedShots,OpenPlay,LeftFoot,Pass,h
-691708,31199,20,2,2026-08-31 19:00:00,69,45,McGinn,,0.818,0.372,0.037,MissedShots,OpenPlay,LeftFoot,BallTouch,h
-692579,31207,25,3,2026-09-05 16:30:00,49,45,McGinn,Nicolas Jackson,0.906,0.484,0.4635,MissedShots,OpenPlay,LeftFoot,Pass,a
-697320,31231,52,6,2026-10-10 14:00:00,49,45,McGinn,,0.91,0.499,0.4294,SavedShot,OpenPlay,LeftFoot,Rebound,h
-697331,31231,52,6,2026-10-10 14:00:00,76,45,McGinn,Johan Manzambi,0.851,0.67,0.0509,Goal,OpenPlay,RightFoot,Pass,h
-697335,31231,52,6,2026-10-10 14:00:00,83,45,McGinn,Ibrahim Mbaye,0.86,0.618,0.0666,SavedShot,OpenPlay,LeftFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689209,31186,7,1,2026-08-23 13:00:00,16,45,McGinn,João Gomes,0.796,0.385,0.0346,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31186
+691696,31199,20,2,2026-08-31 19:00:00,6,45,McGinn,Emiliano Buendía,0.746,0.433,0.0207,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31199
+691708,31199,20,2,2026-08-31 19:00:00,69,45,McGinn,,0.818,0.372,0.037,MissedShots,OpenPlay,LeftFoot,BallTouch,h,understat,31199
+692579,31207,25,3,2026-09-05 16:30:00,49,45,McGinn,Nicolas Jackson,0.906,0.484,0.4635,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31207
+697320,31231,52,6,2026-10-10 14:00:00,49,45,McGinn,,0.91,0.499,0.4294,SavedShot,OpenPlay,LeftFoot,Rebound,h,understat,31231
+697331,31231,52,6,2026-10-10 14:00:00,76,45,McGinn,Johan Manzambi,0.851,0.67,0.0509,Goal,OpenPlay,RightFoot,Pass,h,understat,31231
+697335,31231,52,6,2026-10-10 14:00:00,83,45,McGinn,Ibrahim Mbaye,0.86,0.618,0.0666,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31231
+9344079,,81,9,2026-10-31,16,45,McGinn,,11.5,50.0,0.7884,shot,penalty,left-foot,,h,sofascore,16363901
+9487865,,98,10,2026-11-08,48,45,McGinn,,11.5,50.0,0.7884,shot,penalty,left-foot,,a,sofascore,16363918
+9688229,,101,11,2026-11-21,68,45,McGinn,,15.4,40.3,0.0964,shot,assisted,left-foot,,h,sofascore,16363654
+9795401,,116,12,2026-11-28,13,45,McGinn,,9.5,48.2,0.0632,shot,assisted,head,,a,sofascore,16363670
+9796563,,116,12,2026-11-28,66,45,McGinn,,18.1,63.4,0.0464,shot,regular,left-foot,,a,sofascore,16363670
+9910945,,131,14,2026-12-05,48,45,McGinn,,20.9,71.2,0.0295,shot,assisted,left-foot,,h,sofascore,16363695

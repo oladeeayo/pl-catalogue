@@ -1,7 +1,12 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688560,31181,4,1,2026-08-22 11:30:00,83,432,Mainoo,Marcus Rashford,0.812,0.657,0.0263,BlockedShot,OpenPlay,RightFoot,Pass,a
-691330,31198,18,2,2026-08-30 15:30:00,52,432,Mainoo,,0.861,0.512,0.0698,BlockedShot,FromCorner,RightFoot,None,h
-691332,31198,18,2,2026-08-30 15:30:00,52,432,Mainoo,Marcus Rashford,0.812,0.525,0.0359,BlockedShot,FromCorner,LeftFoot,TakeOn,h
-691340,31198,18,2,2026-08-30 15:30:00,67,432,Mainoo,,0.774,0.636,0.0226,BlockedShot,OpenPlay,RightFoot,None,h
-694682,31218,39,4,2026-09-13 15:30:00,50,432,Mainoo,Bruno Fernandes,0.766,0.579,0.0227,ShotOnPost,OpenPlay,RightFoot,Pass,h
-696668,31229,50,5,2026-09-20 15:30:00,30,432,Mainoo,,0.834,0.501,0.0586,BlockedShot,FromCorner,RightFoot,Rebound,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688560,31181,4,1,2026-08-22 11:30:00,83,432,Mainoo,Marcus Rashford,0.812,0.657,0.0263,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31181
+691330,31198,18,2,2026-08-30 15:30:00,52,432,Mainoo,,0.861,0.512,0.0698,BlockedShot,FromCorner,RightFoot,None,h,understat,31198
+691332,31198,18,2,2026-08-30 15:30:00,52,432,Mainoo,Marcus Rashford,0.812,0.525,0.0359,BlockedShot,FromCorner,LeftFoot,TakeOn,h,understat,31198
+691340,31198,18,2,2026-08-30 15:30:00,67,432,Mainoo,,0.774,0.636,0.0226,BlockedShot,OpenPlay,RightFoot,None,h,understat,31198
+694682,31218,39,4,2026-09-13 15:30:00,50,432,Mainoo,Bruno Fernandes,0.766,0.579,0.0227,ShotOnPost,OpenPlay,RightFoot,Pass,h,understat,31218
+696668,31229,50,5,2026-09-20 15:30:00,30,432,Mainoo,,0.834,0.501,0.0586,BlockedShot,FromCorner,RightFoot,Rebound,a,understat,31229
+9486890,,98,10,2026-11-08,27,432,Mainoo,,18.9,53.4,0.1195,shot,regular,right-foot,,h,sofascore,16363918
+9703341,,107,11,2026-11-22,12,432,Mainoo,,23.8,40.0,0.012,shot,throw-in-set-piece,right-foot,,a,sofascore,16363660
+9792577,,118,12,2026-11-28,40,432,Mainoo,,21.2,59.3,0.0228,shot,set-piece,right-foot,,h,sofascore,16363672
+9794008,,118,12,2026-11-28,79,432,Mainoo,,23.7,47.9,0.0331,shot,assisted,left-foot,,h,sofascore,16363672
+9876918,,129,13,2026-12-02,70,432,Mainoo,,20.1,40.0,0.0184,shot,corner,right-foot,,a,sofascore,16363691

@@ -1,18 +1,31 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689236,31187,8,1,2026-08-23 13:00:00,25,68,Tavernier,Evanilson,0.926,0.57,0.4408,Goal,OpenPlay,LeftFoot,Pass,a
-689239,31187,8,1,2026-08-23 13:00:00,39,68,Tavernier,Justin Kluivert,0.746,0.425,0.0386,MissedShots,OpenPlay,LeftFoot,Pass,a
-690413,31193,12,2,2026-08-29 14:00:00,33,68,Tavernier,Alex Scott,0.841,0.651,0.0777,MissedShots,OpenPlay,RightFoot,Pass,h
-690419,31193,12,2,2026-08-29 14:00:00,74,68,Tavernier,Adrien Truffert,0.854,0.694,0.0478,BlockedShot,OpenPlay,LeftFoot,Pass,h
-692050,31201,27,3,2026-09-05 11:30:00,3,68,Tavernier,,0.758,0.385,0.0609,SavedShot,DirectFreekick,LeftFoot,Standard,a
-692053,31201,27,3,2026-09-05 11:30:00,8,68,Tavernier,,0.951,0.534,0.6284,Goal,OpenPlay,LeftFoot,Rebound,a
-692056,31201,27,3,2026-09-05 11:30:00,15,68,Tavernier,Adam Smith,0.882,0.637,0.0146,SavedShot,OpenPlay,Head,Aerial,a
-692058,31201,27,3,2026-09-05 11:30:00,25,68,Tavernier,Adrien Truffert,0.861,0.485,0.1422,SavedShot,OpenPlay,LeftFoot,Pass,a
-692071,31201,27,3,2026-09-05 11:30:00,83,68,Tavernier,Alex Scott,0.732,0.347,0.0195,MissedShots,SetPiece,LeftFoot,Pass,a
-693947,31210,32,4,2026-09-12 14:00:00,46,68,Tavernier,Adrien Truffert,0.895,0.617,0.0929,MissedShots,OpenPlay,LeftFoot,Pass,h
-693951,31210,32,4,2026-09-12 14:00:00,51,68,Tavernier,Evanilson,0.887,0.662,0.066,Goal,OpenPlay,LeftFoot,Pass,h
-693954,31210,32,4,2026-09-12 14:00:00,65,68,Tavernier,,0.736,0.63,0.0157,SavedShot,OpenPlay,LeftFoot,BallRecovery,h
-693955,31210,32,4,2026-09-12 14:00:00,67,68,Tavernier,,0.756,0.324,0.0496,SavedShot,DirectFreekick,LeftFoot,Standard,h
-699557,31246,61,7,2026-10-18 13:00:00,5,68,Tavernier,Evanilson,0.914,0.518,0.3423,Goal,OpenPlay,Head,Pass,h
-699559,31246,61,7,2026-10-18 13:00:00,19,68,Tavernier,,0.775,0.379,0.0722,MissedShots,DirectFreekick,LeftFoot,Standard,h
-699576,31246,61,7,2026-10-18 13:00:00,60,68,Tavernier,Ryan Christie,0.912,0.592,0.4159,SavedShot,OpenPlay,RightFoot,Pass,h
-701151,31256,79,8,2026-10-25 14:00:00,42,68,Tavernier,Adrien Truffert,0.924,0.512,0.5505,Goal,OpenPlay,LeftFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689236,31187,8,1,2026-08-23 13:00:00,25,68,Tavernier,Evanilson,0.926,0.57,0.4408,Goal,OpenPlay,LeftFoot,Pass,a,understat,31187
+689239,31187,8,1,2026-08-23 13:00:00,39,68,Tavernier,Justin Kluivert,0.746,0.425,0.0386,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31187
+690413,31193,12,2,2026-08-29 14:00:00,33,68,Tavernier,Alex Scott,0.841,0.651,0.0777,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31193
+690419,31193,12,2,2026-08-29 14:00:00,74,68,Tavernier,Adrien Truffert,0.854,0.694,0.0478,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31193
+692050,31201,27,3,2026-09-05 11:30:00,3,68,Tavernier,,0.758,0.385,0.0609,SavedShot,DirectFreekick,LeftFoot,Standard,a,understat,31201
+692053,31201,27,3,2026-09-05 11:30:00,8,68,Tavernier,,0.951,0.534,0.6284,Goal,OpenPlay,LeftFoot,Rebound,a,understat,31201
+692056,31201,27,3,2026-09-05 11:30:00,15,68,Tavernier,Adam Smith,0.882,0.637,0.0146,SavedShot,OpenPlay,Head,Aerial,a,understat,31201
+692058,31201,27,3,2026-09-05 11:30:00,25,68,Tavernier,Adrien Truffert,0.861,0.485,0.1422,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31201
+692071,31201,27,3,2026-09-05 11:30:00,83,68,Tavernier,Alex Scott,0.732,0.347,0.0195,MissedShots,SetPiece,LeftFoot,Pass,a,understat,31201
+693947,31210,32,4,2026-09-12 14:00:00,46,68,Tavernier,Adrien Truffert,0.895,0.617,0.0929,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31210
+693951,31210,32,4,2026-09-12 14:00:00,51,68,Tavernier,Evanilson,0.887,0.662,0.066,Goal,OpenPlay,LeftFoot,Pass,h,understat,31210
+693954,31210,32,4,2026-09-12 14:00:00,65,68,Tavernier,,0.736,0.63,0.0157,SavedShot,OpenPlay,LeftFoot,BallRecovery,h,understat,31210
+693955,31210,32,4,2026-09-12 14:00:00,67,68,Tavernier,,0.756,0.324,0.0496,SavedShot,DirectFreekick,LeftFoot,Standard,h,understat,31210
+699557,31246,61,7,2026-10-18 13:00:00,5,68,Tavernier,Evanilson,0.914,0.518,0.3423,Goal,OpenPlay,Head,Pass,h,understat,31246
+699559,31246,61,7,2026-10-18 13:00:00,19,68,Tavernier,,0.775,0.379,0.0722,MissedShots,DirectFreekick,LeftFoot,Standard,h,understat,31246
+699576,31246,61,7,2026-10-18 13:00:00,60,68,Tavernier,Ryan Christie,0.912,0.592,0.4159,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31246
+701151,31256,79,8,2026-10-25 14:00:00,42,68,Tavernier,Adrien Truffert,0.924,0.512,0.5505,Goal,OpenPlay,LeftFoot,Pass,a,understat,31256
+9338056,,82,9,2026-10-31,43,68,Tavernier,,19.5,47.6,0.0622,shot,assisted,right-foot,,h,sofascore,16363902
+9339138,,82,9,2026-10-31,64,68,Tavernier,,27.2,49.7,0.041,shot,free-kick,left-foot,,h,sofascore,16363902
+9483609,,96,10,2026-11-08,7,68,Tavernier,,4.8,50.1,0.5002,shot,regular,left-foot,,a,sofascore,16363916
+9686450,,102,11,2026-11-21,13,68,Tavernier,,22.6,69.3,0.0212,shot,assisted,left-foot,,h,sofascore,16363655
+9687449,,102,11,2026-11-21,45,68,Tavernier,,20.8,37.3,0.0386,shot,assisted,left-foot,,h,sofascore,16363655
+9810024,,115,12,2026-11-29,21,68,Tavernier,,8.6,43.9,0.3094,shot,assisted,left-foot,,a,sofascore,16363669
+9810480,,115,12,2026-11-29,42,68,Tavernier,,27.1,55.1,0.0395,shot,free-kick,left-foot,,a,sofascore,16363669
+9811039,,115,12,2026-11-29,55,68,Tavernier,,25.6,62.3,0.0204,shot,regular,left-foot,,a,sofascore,16363669
+9909946,,132,14,2026-12-05,13,68,Tavernier,,14.4,35.6,0.0402,shot,assisted,left-foot,,h,sofascore,16363698
+9910780,,132,14,2026-12-05,45,68,Tavernier,,13.4,82.6,0.0217,shot,corner,left-foot,,h,sofascore,16363698
+9910985,,132,14,2026-12-05,51,68,Tavernier,,16.3,28.4,0.0547,shot,fast-break,left-foot,,h,sofascore,16363698
+9911042,,132,14,2026-12-05,55,68,Tavernier,,21.6,57.3,0.0254,shot,assisted,left-foot,,h,sofascore,16363698
+9911440,,132,14,2026-12-05,74,68,Tavernier,,27.1,61.7,0.037,shot,free-kick,left-foot,,h,sofascore,16363698

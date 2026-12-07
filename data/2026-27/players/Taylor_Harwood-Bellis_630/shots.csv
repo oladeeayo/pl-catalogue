@@ -1,1 +1,4 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+9688571,,101,11,2026-11-21,84,630,Harwood-Bellis,,8.8,49.1,0.0777,shot,corner,head,,h,sofascore,16363654
+9795871,,116,12,2026-11-28,30,630,Harwood-Bellis,,7.4,48.5,0.0959,shot,corner,head,,a,sofascore,16363670
+9910802,,131,14,2026-12-05,45,630,Harwood-Bellis,,7.4,37.4,0.0144,shot,corner,head,,h,sofascore,16363695

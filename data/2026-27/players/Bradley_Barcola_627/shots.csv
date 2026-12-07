@@ -1,9 +1,22 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-694053,31214,35,4,2026-09-12 14:00:00,42,627,Barcola,Dominik Szoboszlai,0.915,0.567,0.3173,MissedShots,OpenPlay,RightFoot,Cross,h
-696422,31228,49,5,2026-09-20 13:00:00,32,627,Barcola,Alexander Isak,0.85,0.666,0.0479,SavedShot,OpenPlay,RightFoot,Pass,a
-698251,31238,58,6,2026-10-11 15:30:00,47,627,Barcola,,0.84,0.459,0.0592,BlockedShot,OpenPlay,RightFoot,Rebound,h
-698997,31242,62,7,2026-10-17 14:00:00,19,627,Barcola,,0.806,0.528,0.4552,MissedShots,OpenPlay,RightFoot,BallRecovery,a
-699001,31242,62,7,2026-10-17 14:00:00,36,627,Barcola,Florian Wirtz,0.806,0.582,0.0454,MissedShots,OpenPlay,RightFoot,Pass,a
-699015,31242,62,7,2026-10-17 14:00:00,65,627,Barcola,Florian Wirtz,0.866,0.493,0.0916,MissedShots,OpenPlay,RightFoot,BallTouch,a
-699021,31242,62,7,2026-10-17 14:00:00,78,627,Barcola,,0.872,0.684,0.0337,ShotOnPost,FromCorner,RightFoot,None,a
-701137,31252,78,8,2026-10-25 14:00:00,72,627,Barcola,Cody Gakpo,0.777,0.473,0.046,MissedShots,OpenPlay,LeftFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+694053,31214,35,4,2026-09-12 14:00:00,42,627,Barcola,Dominik Szoboszlai,0.915,0.567,0.3173,MissedShots,OpenPlay,RightFoot,Cross,h,understat,31214
+696422,31228,49,5,2026-09-20 13:00:00,32,627,Barcola,Alexander Isak,0.85,0.666,0.0479,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31228
+698251,31238,58,6,2026-10-11 15:30:00,47,627,Barcola,,0.84,0.459,0.0592,BlockedShot,OpenPlay,RightFoot,Rebound,h,understat,31238
+698997,31242,62,7,2026-10-17 14:00:00,19,627,Barcola,,0.806,0.528,0.4552,MissedShots,OpenPlay,RightFoot,BallRecovery,a,understat,31242
+699001,31242,62,7,2026-10-17 14:00:00,36,627,Barcola,Florian Wirtz,0.806,0.582,0.0454,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31242
+699015,31242,62,7,2026-10-17 14:00:00,65,627,Barcola,Florian Wirtz,0.866,0.493,0.0916,MissedShots,OpenPlay,RightFoot,BallTouch,a,understat,31242
+699021,31242,62,7,2026-10-17 14:00:00,78,627,Barcola,,0.872,0.684,0.0337,ShotOnPost,FromCorner,RightFoot,None,a,understat,31242
+701137,31252,78,8,2026-10-25 14:00:00,72,627,Barcola,Cody Gakpo,0.777,0.473,0.046,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31252
+9363343,,87,9,2026-11-01,90,627,Barcola,,10.1,39.1,0.0745,shot,assisted,right-foot,,h,sofascore,16363907
+9483824,,93,10,2026-11-08,20,627,Barcola,,8.0,34.2,0.1041,shot,assisted,left-foot,,a,sofascore,16363913
+9484147,,93,10,2026-11-08,37,627,Barcola,,6.9,42.5,0.2778,shot,throw-in-set-piece,right-foot,,a,sofascore,16363913
+9484816,,93,10,2026-11-08,58,627,Barcola,,9.2,65.8,0.0647,shot,assisted,right-foot,,a,sofascore,16363913
+9703115,,107,11,2026-11-22,2,627,Barcola,,18.1,65.6,0.0767,shot,assisted,left-foot,,h,sofascore,16363660
+9704728,,107,11,2026-11-22,65,627,Barcola,,8.5,41.4,0.2353,shot,assisted,left-foot,,h,sofascore,16363660
+9704784,,107,11,2026-11-22,68,627,Barcola,,9.1,54.6,0.3908,shot,fast-break,right-foot,,h,sofascore,16363660
+9808481,,114,12,2026-11-29,55,627,Barcola,,24.1,40.7,0.0391,shot,regular,right-foot,,a,sofascore,16363668
+9808490,,114,12,2026-11-29,56,627,Barcola,,19.5,31.5,0.0257,shot,assisted,right-foot,,a,sofascore,16363668
+9876174,,127,13,2026-12-02,81,627,Barcola,,8.8,32.7,0.1041,shot,regular,right-foot,,h,sofascore,16363687
+9876559,,127,13,2026-12-02,90,627,Barcola,,14.4,29.7,0.03,shot,assisted,right-foot,,h,sofascore,16363687
+9876578,,127,13,2026-12-02,90,627,Barcola,,4.8,44.0,0.507,shot,regular,right-foot,,h,sofascore,16363687
+9908371,,134,14,2026-12-05,43,627,Barcola,,14.0,64.1,0.0264,shot,corner,right-foot,,a,sofascore,16363701

@@ -1,2 +1,4 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-695623,31220,41,5,2026-09-18 19:00:00,79,164,Quenda,Morgan Rogers,0.771,0.509,0.0316,BlockedShot,FromCorner,RightFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+695623,31220,41,5,2026-09-18 19:00:00,79,164,Quenda,Morgan Rogers,0.771,0.509,0.0316,BlockedShot,FromCorner,RightFoot,Pass,a,understat,31220
+9485385,,100,10,2026-11-08,81,164,Quenda,,12.8,30.0,0.0375,shot,regular,left-foot,,a,sofascore,16363920
+9784422,,119,12,2026-11-27,90,164,Quenda,,7.7,43.2,0.0585,shot,assisted,head,,a,sofascore,16363673

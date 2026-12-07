@@ -1,2 +1,5 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-698267,31238,58,6,2026-10-11 15:30:00,88,616,Bouaddi,,0.787,0.515,0.0249,MissedShots,OpenPlay,RightFoot,Rebound,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+698267,31238,58,6,2026-10-11 15:30:00,88,616,Bouaddi,,0.787,0.515,0.0249,MissedShots,OpenPlay,RightFoot,Rebound,a,understat,31238
+9685011,,108,11,2026-11-21,57,616,Bouaddi,,21.9,49.5,0.0301,shot,assisted,right-foot,,h,sofascore,16363661
+9814153,,111,12,2026-11-29,74,616,Bouaddi,,21.3,69.7,0.0157,shot,set-piece,right-foot,,a,sofascore,16363664
+9874896,,128,13,2026-12-02,9,616,Bouaddi,,19.4,37.8,0.0277,shot,set-piece,left-foot,,h,sofascore,16363689

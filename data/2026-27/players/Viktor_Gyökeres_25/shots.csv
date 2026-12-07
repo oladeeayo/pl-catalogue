@@ -1,2 +1,9 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-699911,31248,69,7,2026-10-18 15:30:00,78,25,Gyökeres,Bukayo Saka,0.914,0.489,0.0538,MissedShots,OpenPlay,Head,Aerial,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+699911,31248,69,7,2026-10-18 15:30:00,78,25,Gyökeres,Bukayo Saka,0.914,0.489,0.0538,MissedShots,OpenPlay,Head,Aerial,a,understat,31248
+9468107,,91,10,2026-11-07,81,25,Gyökeres,,9.6,29.0,0.0273,shot,corner,right-foot,,h,sofascore,16363911
+9691005,,109,11,2026-11-21,90,25,Gyökeres,,15.4,29.0,0.019,shot,assisted,right-foot,,a,sofascore,16363662
+9813940,,111,12,2026-11-29,63,25,Gyökeres,,7.7,49.3,0.3027,shot,assisted,head,,h,sofascore,16363664
+9814003,,111,12,2026-11-29,69,25,Gyökeres,,9.5,49.5,0.4415,shot,assisted,right-foot,,h,sofascore,16363664
+9876934,,123,13,2026-12-02,74,25,Gyökeres,,11.7,33.1,0.0879,shot,assisted,right-foot,,a,sofascore,16363679
+9877144,,123,13,2026-12-02,78,25,Gyökeres,,3.2,44.8,0.1886,shot,corner,right-foot,,a,sofascore,16363679
+9933515,,140,14,2026-12-06,73,25,Gyökeres,,4.6,60.3,0.2424,shot,assisted,right-foot,,a,sofascore,16363708

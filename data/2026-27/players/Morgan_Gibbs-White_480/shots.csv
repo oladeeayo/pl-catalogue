@@ -1,14 +1,29 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688636,31184,6,1,2026-08-22 14:00:00,28,480,Gibbs-White,,0.743,0.64,0.014,MissedShots,SetPiece,RightFoot,BallTouch,h
-688648,31184,6,1,2026-08-22 14:00:00,63,480,Gibbs-White,,0.882,0.534,0.0559,MissedShots,OpenPlay,RightFoot,Aerial,h
-688654,31184,6,1,2026-08-22 14:00:00,92,480,Gibbs-White,,0.761,0.471,0.0736,MissedShots,DirectFreekick,RightFoot,Standard,h
-690179,31191,14,2,2026-08-29 11:30:00,69,480,Gibbs-White,,0.885,0.5,0.7612,Goal,Penalty,RightFoot,Standard,a
-692347,31203,28,3,2026-09-05 14:00:00,25,480,Gibbs-White,James McAtee,0.871,0.495,0.0853,MissedShots,OpenPlay,RightFoot,HeadPass,h
-692357,31203,28,3,2026-09-05 14:00:00,64,480,Gibbs-White,James McAtee,0.908,0.372,0.2897,BlockedShot,OpenPlay,RightFoot,Pass,h
-692363,31203,28,3,2026-09-05 14:00:00,85,480,Gibbs-White,James McAtee,0.875,0.324,0.0601,BlockedShot,OpenPlay,RightFoot,Pass,h
-693971,31211,31,4,2026-09-12 14:00:00,22,480,Gibbs-White,Daniel Muñoz,0.903,0.321,0.0615,SavedShot,OpenPlay,RightFoot,BallTouch,a
-693993,31211,31,4,2026-09-12 14:00:00,95,480,Gibbs-White,,0.74,0.399,0.052,MissedShots,DirectFreekick,RightFoot,Standard,a
-697935,31236,55,6,2026-10-11 13:00:00,31,480,Gibbs-White,Xaver Schlager,0.864,0.313,0.0812,MissedShots,OpenPlay,RightFoot,Pass,a
-697936,31236,55,6,2026-10-11 13:00:00,34,480,Gibbs-White,Daniel Muñoz,0.79,0.34,0.0284,BlockedShot,OpenPlay,RightFoot,Pass,a
-700335,31250,77,8,2026-10-23 19:00:00,24,480,Gibbs-White,Xaver Schlager,0.864,0.693,0.1115,MissedShots,OpenPlay,RightFoot,Chipped,a
-700338,31250,77,8,2026-10-23 19:00:00,30,480,Gibbs-White,Dan Ndoye,0.929,0.539,0.6621,BlockedShot,OpenPlay,LeftFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688636,31184,6,1,2026-08-22 14:00:00,28,480,Gibbs-White,,0.743,0.64,0.014,MissedShots,SetPiece,RightFoot,BallTouch,h,understat,31184
+688648,31184,6,1,2026-08-22 14:00:00,63,480,Gibbs-White,,0.882,0.534,0.0559,MissedShots,OpenPlay,RightFoot,Aerial,h,understat,31184
+688654,31184,6,1,2026-08-22 14:00:00,92,480,Gibbs-White,,0.761,0.471,0.0736,MissedShots,DirectFreekick,RightFoot,Standard,h,understat,31184
+690179,31191,14,2,2026-08-29 11:30:00,69,480,Gibbs-White,,0.885,0.5,0.7612,Goal,Penalty,RightFoot,Standard,a,understat,31191
+692347,31203,28,3,2026-09-05 14:00:00,25,480,Gibbs-White,James McAtee,0.871,0.495,0.0853,MissedShots,OpenPlay,RightFoot,HeadPass,h,understat,31203
+692357,31203,28,3,2026-09-05 14:00:00,64,480,Gibbs-White,James McAtee,0.908,0.372,0.2897,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31203
+692363,31203,28,3,2026-09-05 14:00:00,85,480,Gibbs-White,James McAtee,0.875,0.324,0.0601,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31203
+693971,31211,31,4,2026-09-12 14:00:00,22,480,Gibbs-White,Daniel Muñoz,0.903,0.321,0.0615,SavedShot,OpenPlay,RightFoot,BallTouch,a,understat,31211
+693993,31211,31,4,2026-09-12 14:00:00,95,480,Gibbs-White,,0.74,0.399,0.052,MissedShots,DirectFreekick,RightFoot,Standard,a,understat,31211
+697935,31236,55,6,2026-10-11 13:00:00,31,480,Gibbs-White,Xaver Schlager,0.864,0.313,0.0812,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31236
+697936,31236,55,6,2026-10-11 13:00:00,34,480,Gibbs-White,Daniel Muñoz,0.79,0.34,0.0284,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31236
+700335,31250,77,8,2026-10-23 19:00:00,24,480,Gibbs-White,Xaver Schlager,0.864,0.693,0.1115,MissedShots,OpenPlay,RightFoot,Chipped,a,understat,31250
+700338,31250,77,8,2026-10-23 19:00:00,30,480,Gibbs-White,Dan Ndoye,0.929,0.539,0.6621,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31250
+9337437,,83,9,2026-10-31,18,480,Gibbs-White,,28.2,53.2,0.0178,shot,assisted,right-foot,,a,sofascore,16363903
+9338115,,83,9,2026-10-31,44,480,Gibbs-White,,13.2,61.5,0.0547,shot,set-piece,right-foot,,a,sofascore,16363903
+9338634,,83,9,2026-10-31,47,480,Gibbs-White,,12.1,57.1,0.054,shot,assisted,right-foot,,a,sofascore,16363903
+9686839,,102,11,2026-11-21,28,480,Gibbs-White,,22.5,56.9,0.0629,shot,regular,right-foot,,a,sofascore,16363655
+9687891,,102,11,2026-11-21,56,480,Gibbs-White,,8.4,46.3,0.1686,shot,assisted,head,,a,sofascore,16363655
+9783701,,119,12,2026-11-27,9,480,Gibbs-White,,27.4,46.8,0.0397,shot,free-kick,right-foot,,h,sofascore,16363673
+9784018,,119,12,2026-11-27,41,480,Gibbs-White,,26.8,60.9,0.026,shot,assisted,right-foot,,h,sofascore,16363673
+9784023,,119,12,2026-11-27,41,480,Gibbs-White,,22.1,39.9,0.0211,shot,assisted,right-foot,,h,sofascore,16363673
+9784200,,119,12,2026-11-27,51,480,Gibbs-White,,11.5,50.0,0.7884,shot,penalty,right-foot,,h,sofascore,16363673
+9784331,,119,12,2026-11-27,73,480,Gibbs-White,,9.0,55.1,0.1319,shot,assisted,right-foot,,h,sofascore,16363673
+9874899,,126,13,2026-12-02,13,480,Gibbs-White,,11.1,46.0,0.478,shot,regular,right-foot,,a,sofascore,16363685
+9875433,,126,13,2026-12-02,45,480,Gibbs-White,,21.8,60.9,0.0564,shot,assisted,left-foot,,a,sofascore,16363685
+9912743,,139,14,2026-12-05,2,480,Gibbs-White,,14.7,29.7,0.0526,shot,assisted,right-foot,,h,sofascore,16363707
+9913090,,139,14,2026-12-05,25,480,Gibbs-White,,13.6,44.4,0.2601,shot,assisted,right-foot,,h,sofascore,16363707
+9913759,,139,14,2026-12-05,52,480,Gibbs-White,,9.5,33.6,0.2244,shot,fast-break,left-foot,,h,sofascore,16363707

@@ -1,7 +1,15 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-690075,31190,11,2,2026-08-28 19:00:00,6,481,Anderson,Mathis Cherki,0.812,0.688,0.0268,SavedShot,FromCorner,RightFoot,Pass,a
-690093,31190,11,2,2026-08-28 19:00:00,52,481,Anderson,,0.873,0.363,0.0229,MissedShots,FromCorner,RightFoot,Aerial,a
-692328,31202,26,3,2026-09-05 14:00:00,51,481,Anderson,Antoine Semenyo,0.725,0.361,0.0175,MissedShots,OpenPlay,LeftFoot,Pass,h
-696469,31222,45,5,2026-09-20 13:00:00,19,481,Anderson,,0.746,0.48,0.0166,MissedShots,FromCorner,RightFoot,None,h
-698262,31238,58,6,2026-10-11 15:30:00,71,481,Anderson,,0.812,0.417,0.0316,MissedShots,FromCorner,LeftFoot,None,a
-698269,31238,58,6,2026-10-11 15:30:00,93,481,Anderson,Mathis Cherki,0.776,0.595,0.0153,MissedShots,FromCorner,RightFoot,TakeOn,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+690075,31190,11,2,2026-08-28 19:00:00,6,481,Anderson,Mathis Cherki,0.812,0.688,0.0268,SavedShot,FromCorner,RightFoot,Pass,a,understat,31190
+690093,31190,11,2,2026-08-28 19:00:00,52,481,Anderson,,0.873,0.363,0.0229,MissedShots,FromCorner,RightFoot,Aerial,a,understat,31190
+692328,31202,26,3,2026-09-05 14:00:00,51,481,Anderson,Antoine Semenyo,0.725,0.361,0.0175,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31202
+696469,31222,45,5,2026-09-20 13:00:00,19,481,Anderson,,0.746,0.48,0.0166,MissedShots,FromCorner,RightFoot,None,h,understat,31222
+698262,31238,58,6,2026-10-11 15:30:00,71,481,Anderson,,0.812,0.417,0.0316,MissedShots,FromCorner,LeftFoot,None,a,understat,31238
+698269,31238,58,6,2026-10-11 15:30:00,93,481,Anderson,Mathis Cherki,0.776,0.595,0.0153,MissedShots,FromCorner,RightFoot,TakeOn,a,understat,31238
+9469558,,99,10,2026-11-07,42,481,Anderson,,15.7,45.8,0.0886,shot,corner,right-foot,,a,sofascore,16363919
+9684447,,108,11,2026-11-21,40,481,Anderson,,18.5,64.0,0.0269,shot,assisted,right-foot,,h,sofascore,16363661
+9685031,,108,11,2026-11-21,57,481,Anderson,,18.5,54.2,0.0279,shot,corner,right-foot,,h,sofascore,16363661
+9685078,,108,11,2026-11-21,63,481,Anderson,,8.8,33.9,0.0244,shot,corner,left-foot,,h,sofascore,16363661
+9685101,,108,11,2026-11-21,65,481,Anderson,,8.0,39.7,0.0886,shot,assisted,left-foot,,h,sofascore,16363661
+9813741,,111,12,2026-11-29,51,481,Anderson,,25.1,65.0,0.0273,shot,assisted,right-foot,,a,sofascore,16363664
+9814338,,111,12,2026-11-29,90,481,Anderson,,24.1,28.9,0.0358,shot,free-kick,right-foot,,a,sofascore,16363664
+9875181,,128,13,2026-12-02,33,481,Anderson,,17.8,64.8,0.0532,shot,regular,right-foot,,h,sofascore,16363689

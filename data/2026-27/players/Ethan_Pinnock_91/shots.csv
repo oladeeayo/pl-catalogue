@@ -1,5 +1,7 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-692331,31202,26,3,2026-09-05 14:00:00,63,91,Pinnock,Bobby Thomas,0.861,0.397,0.0588,MissedShots,SetPiece,LeftFoot,Rebound,a
-694499,31217,38,4,2026-09-13 13:00:00,38,91,Pinnock,,0.881,0.569,0.0276,MissedShots,FromCorner,Head,TakeOn,h
-700150,31249,70,7,2026-10-19 19:00:00,71,91,Pinnock,Milan van Ewijk,0.859,0.601,0.0168,MissedShots,OpenPlay,Head,Pass,a
-700629,31253,74,8,2026-10-24 14:00:00,2,91,Pinnock,Matt Grimes,0.882,0.541,0.0463,MissedShots,FromCorner,Head,Cross,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+692331,31202,26,3,2026-09-05 14:00:00,63,91,Pinnock,Bobby Thomas,0.861,0.397,0.0588,MissedShots,SetPiece,LeftFoot,Rebound,a,understat,31202
+694499,31217,38,4,2026-09-13 13:00:00,38,91,Pinnock,,0.881,0.569,0.0276,MissedShots,FromCorner,Head,TakeOn,h,understat,31217
+700150,31249,70,7,2026-10-19 19:00:00,71,91,Pinnock,Milan van Ewijk,0.859,0.601,0.0168,MissedShots,OpenPlay,Head,Pass,a,understat,31249
+700629,31253,74,8,2026-10-24 14:00:00,2,91,Pinnock,Matt Grimes,0.882,0.541,0.0463,MissedShots,FromCorner,Head,Cross,h,understat,31253
+9687949,,105,11,2026-11-21,54,91,Pinnock,,5.8,39.5,0.0304,shot,corner,head,,h,sofascore,16363658
+9857701,,125,13,2026-12-01,70,91,Pinnock,,6.7,38.0,0.1549,shot,set-piece,left-foot,,h,sofascore,16363682

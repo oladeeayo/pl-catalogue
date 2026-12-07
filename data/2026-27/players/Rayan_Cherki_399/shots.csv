@@ -1,16 +1,21 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-690089,31190,11,2,2026-08-28 19:00:00,46,399,Cherki,Antoine Semenyo,0.828,0.568,0.0767,SavedShot,OpenPlay,RightFoot,Pass,a
-690094,31190,11,2,2026-08-28 19:00:00,53,399,Cherki,Phil Foden,0.931,0.451,0.4972,Goal,OpenPlay,LeftFoot,TakeOn,a
-690097,31190,11,2,2026-08-28 19:00:00,58,399,Cherki,Josko Gvardiol,0.773,0.349,0.0284,Goal,OpenPlay,RightFoot,Pass,a
-692319,31202,26,3,2026-09-05 14:00:00,22,399,Cherki,Enzo Fernández,0.859,0.444,0.0994,ShotOnPost,OpenPlay,LeftFoot,Pass,h
-692323,31202,26,3,2026-09-05 14:00:00,30,399,Cherki,Iliman Ndiaye,0.855,0.318,0.0597,BlockedShot,FromCorner,LeftFoot,TakeOn,h
-692329,31202,26,3,2026-09-05 14:00:00,55,399,Cherki,,0.835,0.523,0.0789,BlockedShot,OpenPlay,LeftFoot,None,h
-694678,31218,39,4,2026-09-13 15:30:00,26,399,Cherki,,0.798,0.52,0.0177,BlockedShot,FromCorner,LeftFoot,Aerial,a
-696471,31222,45,5,2026-09-20 13:00:00,28,399,Cherki,Antoine Semenyo,0.868,0.47,0.1115,Goal,OpenPlay,RightFoot,Pass,h
-696484,31222,45,5,2026-09-20 13:00:00,65,399,Cherki,Antoine Semenyo,0.882,0.616,0.0894,MissedShots,OpenPlay,LeftFoot,Pass,h
-698247,31238,58,6,2026-10-11 15:30:00,37,399,Cherki,Elliot Anderson,0.929,0.271,0.043,MissedShots,OpenPlay,LeftFoot,Pass,a
-698261,31238,58,6,2026-10-11 15:30:00,69,399,Cherki,Jéremy Doku,0.807,0.657,0.0357,BlockedShot,OpenPlay,RightFoot,Pass,a
-698264,31238,58,6,2026-10-11 15:30:00,77,399,Cherki,Josko Gvardiol,0.956,0.526,0.7523,Goal,OpenPlay,RightFoot,TakeOn,a
-698266,31238,58,6,2026-10-11 15:30:00,88,399,Cherki,Ayyoub Bouaddi,0.813,0.563,0.0794,BlockedShot,OpenPlay,LeftFoot,Pass,a
-698268,31238,58,6,2026-10-11 15:30:00,92,399,Cherki,Ayyoub Bouaddi,0.855,0.264,0.0423,BlockedShot,OpenPlay,LeftFoot,Pass,a
-700395,31251,72,8,2026-10-24 11:30:00,20,399,Cherki,Jéremy Doku,0.89,0.566,0.3948,SavedShot,OpenPlay,LeftFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+690089,31190,11,2,2026-08-28 19:00:00,46,399,Cherki,Antoine Semenyo,0.828,0.568,0.0767,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31190
+690094,31190,11,2,2026-08-28 19:00:00,53,399,Cherki,Phil Foden,0.931,0.451,0.4972,Goal,OpenPlay,LeftFoot,TakeOn,a,understat,31190
+690097,31190,11,2,2026-08-28 19:00:00,58,399,Cherki,Josko Gvardiol,0.773,0.349,0.0284,Goal,OpenPlay,RightFoot,Pass,a,understat,31190
+692319,31202,26,3,2026-09-05 14:00:00,22,399,Cherki,Enzo Fernández,0.859,0.444,0.0994,ShotOnPost,OpenPlay,LeftFoot,Pass,h,understat,31202
+692323,31202,26,3,2026-09-05 14:00:00,30,399,Cherki,Iliman Ndiaye,0.855,0.318,0.0597,BlockedShot,FromCorner,LeftFoot,TakeOn,h,understat,31202
+692329,31202,26,3,2026-09-05 14:00:00,55,399,Cherki,,0.835,0.523,0.0789,BlockedShot,OpenPlay,LeftFoot,None,h,understat,31202
+694678,31218,39,4,2026-09-13 15:30:00,26,399,Cherki,,0.798,0.52,0.0177,BlockedShot,FromCorner,LeftFoot,Aerial,a,understat,31218
+696471,31222,45,5,2026-09-20 13:00:00,28,399,Cherki,Antoine Semenyo,0.868,0.47,0.1115,Goal,OpenPlay,RightFoot,Pass,h,understat,31222
+696484,31222,45,5,2026-09-20 13:00:00,65,399,Cherki,Antoine Semenyo,0.882,0.616,0.0894,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31222
+698247,31238,58,6,2026-10-11 15:30:00,37,399,Cherki,Elliot Anderson,0.929,0.271,0.043,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31238
+698261,31238,58,6,2026-10-11 15:30:00,69,399,Cherki,Jéremy Doku,0.807,0.657,0.0357,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31238
+698264,31238,58,6,2026-10-11 15:30:00,77,399,Cherki,Josko Gvardiol,0.956,0.526,0.7523,Goal,OpenPlay,RightFoot,TakeOn,a,understat,31238
+698266,31238,58,6,2026-10-11 15:30:00,88,399,Cherki,Ayyoub Bouaddi,0.813,0.563,0.0794,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31238
+698268,31238,58,6,2026-10-11 15:30:00,92,399,Cherki,Ayyoub Bouaddi,0.855,0.264,0.0423,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31238
+700395,31251,72,8,2026-10-24 11:30:00,20,399,Cherki,Jéremy Doku,0.89,0.566,0.3948,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31251
+9339024,,88,9,2026-10-31,59,399,Cherki,,16.3,45.6,0.0498,shot,assisted,left-foot,,h,sofascore,16363908
+9339780,,88,9,2026-10-31,90,399,Cherki,,21.9,32.3,0.0238,shot,set-piece,right-foot,,h,sofascore,16363908
+9470019,,99,10,2026-11-07,52,399,Cherki,,14.5,45.8,0.1577,shot,regular,left-foot,,a,sofascore,16363919
+9685416,,108,11,2026-11-21,83,399,Cherki,,10.9,67.3,0.0539,shot,assisted,right-foot,,h,sofascore,16363661
+9915826,,133,14,2026-12-05,83,399,Cherki,,1.0,59.9,0.0679,shot,assisted,left-foot,,a,sofascore,16363700

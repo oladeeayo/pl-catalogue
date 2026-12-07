@@ -1,2 +1,11 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-699280,31244,68,7,2026-10-17 16:30:00,77,618,Goretzka,,0.798,0.387,0.05,BlockedShot,OpenPlay,RightFoot,None,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+699280,31244,68,7,2026-10-17 16:30:00,77,618,Goretzka,,0.798,0.387,0.05,BlockedShot,OpenPlay,RightFoot,None,a,understat,31244
+9343908,,81,9,2026-10-31,7,618,Goretzka,,10.1,54.6,0.0374,shot,corner,head,,h,sofascore,16363901
+9344070,,81,9,2026-10-31,12,618,Goretzka,,9.6,51.9,0.044,shot,corner,head,,h,sofascore,16363901
+9344210,,81,9,2026-10-31,22,618,Goretzka,,19.1,63.0,0.0424,shot,assisted,right-foot,,h,sofascore,16363901
+9488009,,98,10,2026-11-08,53,618,Goretzka,,2.5,53.2,0.2663,shot,set-piece,left-foot,,a,sofascore,16363918
+9686660,,101,11,2026-11-21,21,618,Goretzka,,10.8,56.1,0.0757,shot,set-piece,left-foot,,h,sofascore,16363654
+9686941,,101,11,2026-11-21,32,618,Goretzka,,12.6,47.4,0.096,shot,assisted,right-foot,,h,sofascore,16363654
+9796812,,116,12,2026-11-28,90,618,Goretzka,,18.4,44.7,0.0164,shot,set-piece,right-foot,,a,sofascore,16363670
+9911222,,131,14,2026-12-05,63,618,Goretzka,,7.4,55.6,0.0699,shot,corner,head,,h,sofascore,16363695
+9911435,,131,14,2026-12-05,74,618,Goretzka,,15.9,55.3,0.122,shot,assisted,right-foot,,h,sofascore,16363695

@@ -1,27 +1,38 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688536,31181,4,1,2026-08-22 11:30:00,12,427,Mbeumo,Luke Shaw,0.899,0.315,0.0238,SavedShot,OpenPlay,RightFoot,Cross,a
-688545,31181,4,1,2026-08-22 11:30:00,34,427,Mbeumo,Luke Shaw,0.906,0.352,0.0498,BlockedShot,OpenPlay,LeftFoot,Cross,a
-688557,31181,4,1,2026-08-22 11:30:00,75,427,Mbeumo,Noussair Mazraoui,0.883,0.299,0.0488,MissedShots,OpenPlay,LeftFoot,Pass,a
-688558,31181,4,1,2026-08-22 11:30:00,77,427,Mbeumo,Matheus Cunha,0.855,0.436,0.4282,SavedShot,OpenPlay,RightFoot,Throughball,a
-691328,31198,18,2,2026-08-30 15:30:00,51,427,Mbeumo,,0.988,0.469,0.9381,ShotOnPost,OpenPlay,RightFoot,None,h
-691334,31198,18,2,2026-08-30 15:30:00,55,427,Mbeumo,Bruno Fernandes,0.917,0.499,0.0679,BlockedShot,OpenPlay,Head,Aerial,h
-691341,31198,18,2,2026-08-30 15:30:00,67,427,Mbeumo,,0.859,0.419,0.061,BlockedShot,OpenPlay,LeftFoot,Rebound,h
-691344,31198,18,2,2026-08-30 15:30:00,75,427,Mbeumo,Youri Tielemans,0.886,0.276,0.05,BlockedShot,OpenPlay,LeftFoot,Pass,h
-691348,31198,18,2,2026-08-30 15:30:00,81,427,Mbeumo,Bruno Fernandes,0.772,0.329,0.3359,Goal,OpenPlay,LeftFoot,Chipped,h
-692863,31208,30,3,2026-09-06 13:00:00,46,427,Mbeumo,Kobbie Mainoo,0.818,0.331,0.0389,Goal,OpenPlay,LeftFoot,TakeOn,a
-692875,31208,30,3,2026-09-06 13:00:00,73,427,Mbeumo,,0.855,0.348,0.0689,BlockedShot,OpenPlay,LeftFoot,BallRecovery,a
-694684,31218,39,4,2026-09-13 15:30:00,54,427,Mbeumo,Youri Tielemans,0.813,0.272,0.0242,MissedShots,OpenPlay,LeftFoot,Pass,h
-694690,31218,39,4,2026-09-13 15:30:00,72,427,Mbeumo,,0.911,0.44,0.0394,MissedShots,OpenPlay,Head,Aerial,h
-694695,31218,39,4,2026-09-13 15:30:00,94,427,Mbeumo,,0.881,0.425,0.3834,SavedShot,OpenPlay,RightFoot,None,h
-696655,31229,50,5,2026-09-20 15:30:00,10,427,Mbeumo,Marcus Rashford,0.868,0.452,0.0291,MissedShots,FromCorner,Head,Cross,a
-696661,31229,50,5,2026-09-20 15:30:00,25,427,Mbeumo,Diogo Dalot,0.837,0.352,0.0583,BlockedShot,OpenPlay,LeftFoot,TakeOn,a
-696675,31229,50,5,2026-09-20 15:30:00,43,427,Mbeumo,Matheus Cunha,0.919,0.407,0.1263,MissedShots,OpenPlay,LeftFoot,Pass,a
-696680,31229,50,5,2026-09-20 15:30:00,66,427,Mbeumo,Marcus Rashford,0.776,0.363,0.0295,SavedShot,FromCorner,LeftFoot,Pass,a
-696687,31229,50,5,2026-09-20 15:30:00,77,427,Mbeumo,Joshua Zirkzee,0.822,0.37,0.0674,BlockedShot,OpenPlay,LeftFoot,Pass,a
-697639,31235,59,6,2026-10-10 16:30:00,72,427,Mbeumo,Matheus Cunha,0.925,0.648,0.0897,Goal,OpenPlay,LeftFoot,Pass,h
-697640,31235,59,6,2026-10-10 16:30:00,85,427,Mbeumo,Carlos Baleba,0.883,0.301,0.3346,SavedShot,OpenPlay,RightFoot,Chipped,h
-699509,31247,66,7,2026-10-18 13:00:00,26,427,Mbeumo,Youri Tielemans,0.91,0.476,0.2934,MissedShots,OpenPlay,Head,Cross,a
-699510,31247,66,7,2026-10-18 13:00:00,32,427,Mbeumo,Youri Tielemans,0.848,0.631,0.0542,SavedShot,OpenPlay,RightFoot,Chipped,a
-699511,31247,66,7,2026-10-18 13:00:00,34,427,Mbeumo,Youri Tielemans,0.926,0.481,0.409,Goal,OpenPlay,LeftFoot,Cross,a
-701150,31256,79,8,2026-10-25 14:00:00,39,427,Mbeumo,Mason Mount,0.904,0.654,0.1149,SavedShot,OpenPlay,LeftFoot,Pass,h
-701156,31256,79,8,2026-10-25 14:00:00,59,427,Mbeumo,Leny Yoro,0.88,0.345,0.0918,MissedShots,OpenPlay,RightFoot,Throughball,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688536,31181,4,1,2026-08-22 11:30:00,12,427,Mbeumo,Luke Shaw,0.899,0.315,0.0238,SavedShot,OpenPlay,RightFoot,Cross,a,understat,31181
+688545,31181,4,1,2026-08-22 11:30:00,34,427,Mbeumo,Luke Shaw,0.906,0.352,0.0498,BlockedShot,OpenPlay,LeftFoot,Cross,a,understat,31181
+688557,31181,4,1,2026-08-22 11:30:00,75,427,Mbeumo,Noussair Mazraoui,0.883,0.299,0.0488,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31181
+688558,31181,4,1,2026-08-22 11:30:00,77,427,Mbeumo,Matheus Cunha,0.855,0.436,0.4282,SavedShot,OpenPlay,RightFoot,Throughball,a,understat,31181
+691328,31198,18,2,2026-08-30 15:30:00,51,427,Mbeumo,,0.988,0.469,0.9381,ShotOnPost,OpenPlay,RightFoot,None,h,understat,31198
+691334,31198,18,2,2026-08-30 15:30:00,55,427,Mbeumo,Bruno Fernandes,0.917,0.499,0.0679,BlockedShot,OpenPlay,Head,Aerial,h,understat,31198
+691341,31198,18,2,2026-08-30 15:30:00,67,427,Mbeumo,,0.859,0.419,0.061,BlockedShot,OpenPlay,LeftFoot,Rebound,h,understat,31198
+691344,31198,18,2,2026-08-30 15:30:00,75,427,Mbeumo,Youri Tielemans,0.886,0.276,0.05,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31198
+691348,31198,18,2,2026-08-30 15:30:00,81,427,Mbeumo,Bruno Fernandes,0.772,0.329,0.3359,Goal,OpenPlay,LeftFoot,Chipped,h,understat,31198
+692863,31208,30,3,2026-09-06 13:00:00,46,427,Mbeumo,Kobbie Mainoo,0.818,0.331,0.0389,Goal,OpenPlay,LeftFoot,TakeOn,a,understat,31208
+692875,31208,30,3,2026-09-06 13:00:00,73,427,Mbeumo,,0.855,0.348,0.0689,BlockedShot,OpenPlay,LeftFoot,BallRecovery,a,understat,31208
+694684,31218,39,4,2026-09-13 15:30:00,54,427,Mbeumo,Youri Tielemans,0.813,0.272,0.0242,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31218
+694690,31218,39,4,2026-09-13 15:30:00,72,427,Mbeumo,,0.911,0.44,0.0394,MissedShots,OpenPlay,Head,Aerial,h,understat,31218
+694695,31218,39,4,2026-09-13 15:30:00,94,427,Mbeumo,,0.881,0.425,0.3834,SavedShot,OpenPlay,RightFoot,None,h,understat,31218
+696655,31229,50,5,2026-09-20 15:30:00,10,427,Mbeumo,Marcus Rashford,0.868,0.452,0.0291,MissedShots,FromCorner,Head,Cross,a,understat,31229
+696661,31229,50,5,2026-09-20 15:30:00,25,427,Mbeumo,Diogo Dalot,0.837,0.352,0.0583,BlockedShot,OpenPlay,LeftFoot,TakeOn,a,understat,31229
+696675,31229,50,5,2026-09-20 15:30:00,43,427,Mbeumo,Matheus Cunha,0.919,0.407,0.1263,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31229
+696680,31229,50,5,2026-09-20 15:30:00,66,427,Mbeumo,Marcus Rashford,0.776,0.363,0.0295,SavedShot,FromCorner,LeftFoot,Pass,a,understat,31229
+696687,31229,50,5,2026-09-20 15:30:00,77,427,Mbeumo,Joshua Zirkzee,0.822,0.37,0.0674,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31229
+697639,31235,59,6,2026-10-10 16:30:00,72,427,Mbeumo,Matheus Cunha,0.925,0.648,0.0897,Goal,OpenPlay,LeftFoot,Pass,h,understat,31235
+697640,31235,59,6,2026-10-10 16:30:00,85,427,Mbeumo,Carlos Baleba,0.883,0.301,0.3346,SavedShot,OpenPlay,RightFoot,Chipped,h,understat,31235
+699509,31247,66,7,2026-10-18 13:00:00,26,427,Mbeumo,Youri Tielemans,0.91,0.476,0.2934,MissedShots,OpenPlay,Head,Cross,a,understat,31247
+699510,31247,66,7,2026-10-18 13:00:00,32,427,Mbeumo,Youri Tielemans,0.848,0.631,0.0542,SavedShot,OpenPlay,RightFoot,Chipped,a,understat,31247
+699511,31247,66,7,2026-10-18 13:00:00,34,427,Mbeumo,Youri Tielemans,0.926,0.481,0.409,Goal,OpenPlay,LeftFoot,Cross,a,understat,31247
+701150,31256,79,8,2026-10-25 14:00:00,39,427,Mbeumo,Mason Mount,0.904,0.654,0.1149,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31256
+701156,31256,79,8,2026-10-25 14:00:00,59,427,Mbeumo,Leny Yoro,0.88,0.345,0.0918,MissedShots,OpenPlay,RightFoot,Throughball,h,understat,31256
+9336284,,84,9,2026-10-31,90,427,Mbeumo,,22.8,52.2,0.0249,shot,corner,left-foot,,a,sofascore,16363904
+9488057,,98,10,2026-11-08,59,427,Mbeumo,,9.5,39.9,0.3248,shot,assisted,left-foot,,h,sofascore,16363918
+9488223,,98,10,2026-11-08,68,427,Mbeumo,,18.2,70.1,0.0269,shot,assisted,left-foot,,h,sofascore,16363918
+9488392,,98,10,2026-11-08,77,427,Mbeumo,,16.4,62.0,0.0354,shot,assisted,left-foot,,h,sofascore,16363918
+9793288,,118,12,2026-11-28,48,427,Mbeumo,,21.2,60.0,0.043,shot,assisted,left-foot,,h,sofascore,16363672
+9793639,,118,12,2026-11-28,69,427,Mbeumo,,19.7,60.9,0.1059,shot,free-kick,left-foot,,h,sofascore,16363672
+9876603,,129,13,2026-12-02,57,427,Mbeumo,,13.7,43.5,0.0488,shot,set-piece,left-foot,,a,sofascore,16363691
+9876788,,129,13,2026-12-02,64,427,Mbeumo,,13.8,50.6,0.3605,shot,assisted,left-foot,,a,sofascore,16363691
+9911651,,137,14,2026-12-05,2,427,Mbeumo,,10.2,73.0,0.0304,shot,assisted,left-foot,,h,sofascore,16363705
+9911808,,137,14,2026-12-05,9,427,Mbeumo,,12.6,70.8,0.037,shot,assisted,right-foot,,h,sofascore,16363705
+9912946,,137,14,2026-12-05,50,427,Mbeumo,,7.6,49.9,0.2424,shot,regular,left-foot,,h,sofascore,16363705

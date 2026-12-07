@@ -1,3 +1,5 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-697349,31232,53,6,2026-10-10 14:00:00,42,159,Caicedo,Jordan Henderson,0.861,0.498,0.0314,MissedShots,SetPiece,Head,Cross,h
-698796,31240,64,7,2026-10-17 11:30:00,39,159,Caicedo,Jordan Henderson,0.866,0.367,0.0236,ShotOnPost,FromCorner,RightFoot,Chipped,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+697349,31232,53,6,2026-10-10 14:00:00,42,159,Caicedo,Jordan Henderson,0.861,0.498,0.0314,MissedShots,SetPiece,Head,Cross,h,understat,31232
+698796,31240,64,7,2026-10-17 11:30:00,39,159,Caicedo,Jordan Henderson,0.866,0.367,0.0236,ShotOnPost,FromCorner,RightFoot,Chipped,a,understat,31240
+9875900,,124,13,2026-12-02,72,159,Caicedo,,14.2,60.1,0.0475,shot,assisted,right-foot,,h,sofascore,16363680
+9908069,,134,14,2026-12-05,17,159,Caicedo,,7.7,53.2,0.0857,shot,corner,head,,h,sofascore,16363701

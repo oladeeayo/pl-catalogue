@@ -1,3 +1,7 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-699560,31246,61,7,2026-10-18 13:00:00,21,60,Hill,António Silva,0.766,0.243,0.0182,MissedShots,OpenPlay,RightFoot,Pass,h
-699561,31246,61,7,2026-10-18 13:00:00,21,60,Hill,Marcus Tavernier,0.772,0.413,0.0329,MissedShots,OpenPlay,RightFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+699560,31246,61,7,2026-10-18 13:00:00,21,60,Hill,António Silva,0.766,0.243,0.0182,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31246
+699561,31246,61,7,2026-10-18 13:00:00,21,60,Hill,Marcus Tavernier,0.772,0.413,0.0329,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31246
+9337997,,82,9,2026-10-31,40,60,Hill,,5.5,66.0,0.0136,shot,corner,head,,h,sofascore,16363902
+9484771,,96,10,2026-11-08,59,60,Hill,,2.3,59.5,0.3484,shot,set-piece,head,,a,sofascore,16363916
+9910730,,132,14,2026-12-05,45,60,Hill,,15.9,52.3,0.0145,shot,assisted,head,,h,sofascore,16363698
+9912058,,132,14,2026-12-05,90,60,Hill,,9.8,59.5,0.0273,shot,assisted,head,,h,sofascore,16363698

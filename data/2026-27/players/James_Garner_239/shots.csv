@@ -1,6 +1,17 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-694171,31215,37,4,2026-09-12 16:30:00,45,239,Garner,,0.753,0.636,0.0546,SavedShot,DirectFreekick,RightFoot,Standard,a
-696004,31226,43,5,2026-09-19 14:00:00,32,239,Garner,,0.811,0.524,0.051,BlockedShot,OpenPlay,RightFoot,Rebound,h
-696008,31226,43,5,2026-09-19 14:00:00,43,239,Garner,Harrison Armstrong,0.782,0.354,0.0333,BlockedShot,OpenPlay,RightFoot,Pass,h
-697959,31237,56,6,2026-10-11 13:00:00,4,239,Garner,,0.711,0.532,0.0419,MissedShots,DirectFreekick,RightFoot,Standard,a
-700656,31254,71,8,2026-10-24 14:00:00,10,239,Garner,Thierno Barry,0.763,0.361,0.0233,SavedShot,OpenPlay,RightFoot,LayOff,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+694171,31215,37,4,2026-09-12 16:30:00,45,239,Garner,,0.753,0.636,0.0546,SavedShot,DirectFreekick,RightFoot,Standard,a,understat,31215
+696004,31226,43,5,2026-09-19 14:00:00,32,239,Garner,,0.811,0.524,0.051,BlockedShot,OpenPlay,RightFoot,Rebound,h,understat,31226
+696008,31226,43,5,2026-09-19 14:00:00,43,239,Garner,Harrison Armstrong,0.782,0.354,0.0333,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31226
+697959,31237,56,6,2026-10-11 13:00:00,4,239,Garner,,0.711,0.532,0.0419,MissedShots,DirectFreekick,RightFoot,Standard,a,understat,31237
+700656,31254,71,8,2026-10-24 14:00:00,10,239,Garner,Thierno Barry,0.763,0.361,0.0233,SavedShot,OpenPlay,RightFoot,LayOff,a,understat,31254
+9387782,,89,9,2026-11-02,5,239,Garner,,25.6,56.6,0.0164,shot,regular,right-foot,,a,sofascore,16363909
+9388361,,89,9,2026-11-02,34,239,Garner,,19.0,44.8,0.1731,shot,free-kick,right-foot,,a,sofascore,16363909
+9389569,,89,9,2026-11-02,63,239,Garner,,13.5,65.8,0.0202,shot,corner,right-foot,,a,sofascore,16363909
+9807109,,114,12,2026-11-29,3,239,Garner,,21.0,28.4,0.0459,shot,free-kick,right-foot,,h,sofascore,16363668
+9807370,,114,12,2026-11-29,11,239,Garner,,23.1,41.4,0.0379,shot,assisted,right-foot,,h,sofascore,16363668
+9807835,,114,12,2026-11-29,37,239,Garner,,24.7,51.2,0.0334,shot,assisted,right-foot,,h,sofascore,16363668
+9875732,,121,13,2026-12-02,26,239,Garner,,19.8,35.1,0.022,shot,corner,right-foot,,a,sofascore,16363676
+9927238,,135,14,2026-12-06,43,239,Garner,,22.9,47.4,0.0287,shot,assisted,right-foot,,h,sofascore,16363702
+9927620,,135,14,2026-12-06,53,239,Garner,,17.8,62.4,0.0464,shot,regular,right-foot,,h,sofascore,16363702
+9927823,,135,14,2026-12-06,57,239,Garner,,18.2,36.4,0.0501,shot,assisted,right-foot,,h,sofascore,16363702
+9928608,,135,14,2026-12-06,87,239,Garner,,8.5,19.8,0.0397,shot,free-kick,right-foot,,h,sofascore,16363702

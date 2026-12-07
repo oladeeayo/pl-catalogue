@@ -1,10 +1,20 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688602,31182,3,1,2026-08-22 14:00:00,61,211,Yeremy,Adam Wharton,0.742,0.563,0.0194,BlockedShot,OpenPlay,RightFoot,BallRecovery,a
-688610,31182,3,1,2026-08-22 14:00:00,95,211,Yeremy,Tyrick Mitchell,0.863,0.726,0.0287,MissedShots,OpenPlay,RightFoot,Pass,a
-690095,31190,11,2,2026-08-28 19:00:00,55,211,Yeremy,,0.744,0.395,0.0537,ShotOnPost,DirectFreekick,RightFoot,Standard,h
-692387,31204,24,3,2026-09-05 14:00:00,53,211,Yeremy,,0.899,0.528,0.4146,MissedShots,OpenPlay,RightFoot,Rebound,a
-696453,31225,44,5,2026-09-20 13:00:00,48,211,Yeremy,,0.795,0.432,0.1091,SavedShot,DirectFreekick,RightFoot,Standard,a
-696459,31225,44,5,2026-09-20 13:00:00,70,211,Yeremy,Adam Wharton,0.727,0.568,0.0193,MissedShots,OpenPlay,RightFoot,Pass,a
-697950,31236,55,6,2026-10-11 13:00:00,58,211,Yeremy,,0.921,0.563,0.4048,Goal,OpenPlay,RightFoot,Rebound,h
-699537,31245,63,7,2026-10-18 13:00:00,19,211,Yeremy,,0.751,0.627,0.0548,BlockedShot,DirectFreekick,RightFoot,Standard,a
-701317,31257,75,8,2026-10-25 14:00:00,90,211,Yeremy,Darío Osorio,0.766,0.542,0.0292,BlockedShot,OpenPlay,RightFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688602,31182,3,1,2026-08-22 14:00:00,61,211,Yeremy,Adam Wharton,0.742,0.563,0.0194,BlockedShot,OpenPlay,RightFoot,BallRecovery,a,understat,31182
+688610,31182,3,1,2026-08-22 14:00:00,95,211,Yeremy,Tyrick Mitchell,0.863,0.726,0.0287,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31182
+690095,31190,11,2,2026-08-28 19:00:00,55,211,Yeremy,,0.744,0.395,0.0537,ShotOnPost,DirectFreekick,RightFoot,Standard,h,understat,31190
+692387,31204,24,3,2026-09-05 14:00:00,53,211,Yeremy,,0.899,0.528,0.4146,MissedShots,OpenPlay,RightFoot,Rebound,a,understat,31204
+696453,31225,44,5,2026-09-20 13:00:00,48,211,Yeremy,,0.795,0.432,0.1091,SavedShot,DirectFreekick,RightFoot,Standard,a,understat,31225
+696459,31225,44,5,2026-09-20 13:00:00,70,211,Yeremy,Adam Wharton,0.727,0.568,0.0193,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31225
+697950,31236,55,6,2026-10-11 13:00:00,58,211,Yeremy,,0.921,0.563,0.4048,Goal,OpenPlay,RightFoot,Rebound,h,understat,31236
+699537,31245,63,7,2026-10-18 13:00:00,19,211,Yeremy,,0.751,0.627,0.0548,BlockedShot,DirectFreekick,RightFoot,Standard,a,understat,31245
+701317,31257,75,8,2026-10-25 14:00:00,90,211,Yeremy,Darío Osorio,0.766,0.542,0.0292,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31257
+9483798,,93,10,2026-11-08,18,211,Yeremy,,6.7,39.1,0.0395,shot,assisted,head,,h,sofascore,16363913
+9483802,,93,10,2026-11-08,18,211,Yeremy,,10.6,41.1,0.0826,shot,assisted,left-foot,,h,sofascore,16363913
+9484106,,93,10,2026-11-08,33,211,Yeremy,,11.4,31.5,0.058,shot,throw-in-set-piece,left-foot,,h,sofascore,16363913
+9484345,,93,10,2026-11-08,44,211,Yeremy,,17.2,30.3,0.0197,shot,corner,left-foot,,h,sofascore,16363913
+9485116,,93,10,2026-11-08,74,211,Yeremy,,23.5,37.2,0.0253,shot,assisted,right-foot,,h,sofascore,16363913
+9485169,,93,10,2026-11-08,77,211,Yeremy,,8.5,52.2,0.3957,shot,assisted,right-foot,,h,sofascore,16363913
+9686383,,105,11,2026-11-21,9,211,Yeremy,,10.1,52.1,0.2516,shot,regular,right-foot,,a,sofascore,16363658
+9686495,,105,11,2026-11-21,13,211,Yeremy,,9.7,54.2,0.2515,shot,throw-in-set-piece,left-foot,,a,sofascore,16363658
+9875665,,124,13,2026-12-02,49,211,Yeremy,,17.5,48.8,0.0739,shot,assisted,right-foot,,a,sofascore,16363680
+9910597,,131,14,2026-12-05,35,211,Yeremy,,6.3,67.4,0.0429,shot,assisted,right-foot,,a,sofascore,16363695

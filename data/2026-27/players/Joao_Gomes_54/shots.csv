@@ -1,1 +1,6 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+9795760,,116,12,2026-11-28,27,54,Gomes,,6.9,47.8,0.3095,shot,corner,right-foot,,a,sofascore,16363670
+9875683,,121,13,2026-12-02,18,54,Gomes,,7.1,58.4,0.0243,shot,corner,other,,h,sofascore,16363676
+9876765,,121,13,2026-12-02,59,54,Gomes,,23.5,58.8,0.027,shot,assisted,right-foot,,h,sofascore,16363676
+9876774,,121,13,2026-12-02,60,54,Gomes,,14.3,54.5,0.0673,shot,regular,right-foot,,h,sofascore,16363676
+9910961,,131,14,2026-12-05,49,54,Gomes,,16.3,49.6,0.1146,shot,assisted,right-foot,,h,sofascore,16363695

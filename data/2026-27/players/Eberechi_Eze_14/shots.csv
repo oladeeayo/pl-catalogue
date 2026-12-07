@@ -1,4 +1,14 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688516,31180,1,1,2026-08-21 19:00:00,94,14,Eze,,0.699,0.526,0.0375,MissedShots,DirectFreekick,RightFoot,Standard,h
-700660,31254,71,8,2026-10-24 14:00:00,23,14,Eze,Myles Lewis-Skelly,0.863,0.718,0.0463,MissedShots,OpenPlay,RightFoot,Pass,h
-700664,31254,71,8,2026-10-24 14:00:00,34,14,Eze,Martin Odegaard,0.735,0.531,0.0244,BlockedShot,OpenPlay,RightFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688516,31180,1,1,2026-08-21 19:00:00,94,14,Eze,,0.699,0.526,0.0375,MissedShots,DirectFreekick,RightFoot,Standard,h,understat,31180
+700660,31254,71,8,2026-10-24 14:00:00,23,14,Eze,Myles Lewis-Skelly,0.863,0.718,0.0463,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31254
+700664,31254,71,8,2026-10-24 14:00:00,34,14,Eze,Martin Odegaard,0.735,0.531,0.0244,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31254
+9467819,,91,10,2026-11-07,71,14,Eze,,22.2,38.5,0.0223,shot,assisted,right-foot,,h,sofascore,16363911
+9467987,,91,10,2026-11-07,80,14,Eze,,18.9,46.9,0.0815,shot,corner,left-foot,,h,sofascore,16363911
+9689804,,109,11,2026-11-21,33,14,Eze,,11.4,45.1,0.4897,shot,assisted,right-foot,,a,sofascore,16363662
+9689921,,109,11,2026-11-21,45,14,Eze,,23.4,28.4,0.0366,shot,free-kick,right-foot,,a,sofascore,16363662
+9875672,,123,13,2026-12-02,22,14,Eze,,7.9,49.5,0.2526,shot,assisted,right-foot,,a,sofascore,16363679
+9875751,,123,13,2026-12-02,29,14,Eze,,11.9,43.6,0.1323,shot,assisted,right-foot,,a,sofascore,16363679
+9875752,,123,13,2026-12-02,29,14,Eze,,14.4,45.2,0.1026,shot,regular,left-foot,,a,sofascore,16363679
+9875890,,123,13,2026-12-02,37,14,Eze,,2.7,41.5,0.1217,shot,assisted,left-foot,,a,sofascore,16363679
+9875877,,123,13,2026-12-02,40,14,Eze,,13.6,42.1,0.2704,shot,fast-break,left-foot,,a,sofascore,16363679
+9931896,,140,14,2026-12-06,45,14,Eze,,18.2,47.2,0.0459,shot,regular,right-foot,,a,sofascore,16363708

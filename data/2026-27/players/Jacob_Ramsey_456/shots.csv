@@ -1,3 +1,8 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689391,31188,9,1,2026-08-23 15:30:00,69,456,J.Ramsey,,0.85,0.537,0.0905,MissedShots,OpenPlay,LeftFoot,None,h
-692073,31201,27,3,2026-09-05 11:30:00,87,456,J.Ramsey,,0.844,0.551,0.0592,Goal,SetPiece,RightFoot,Rebound,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689391,31188,9,1,2026-08-23 15:30:00,69,456,J.Ramsey,,0.85,0.537,0.0905,MissedShots,OpenPlay,LeftFoot,None,h,understat,31188
+692073,31201,27,3,2026-09-05 11:30:00,87,456,J.Ramsey,,0.844,0.551,0.0592,Goal,SetPiece,RightFoot,Rebound,h,understat,31201
+9389742,,89,9,2026-11-02,79,456,J.Ramsey,,23.2,48.1,0.0198,shot,assisted,right-foot,,h,sofascore,16363909
+9690999,,109,11,2026-11-21,90,456,J.Ramsey,,17.5,38.3,0.1124,shot,fast-break,right-foot,,h,sofascore,16363662
+9810042,,112,12,2026-11-29,23,456,J.Ramsey,,19.3,45.9,0.0426,shot,corner,left-foot,,a,sofascore,16363666
+9927629,,138,14,2026-12-06,48,456,J.Ramsey,,18.5,54.6,0.0301,shot,corner,right-foot,,h,sofascore,16363706
+9928305,,138,14,2026-12-06,73,456,J.Ramsey,,22.3,46.0,0.0518,shot,assisted,right-foot,,h,sofascore,16363706

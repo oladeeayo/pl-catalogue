@@ -1,3 +1,8 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689763,31189,10,1,2026-08-24 19:00:00,35,161,Lavia,Jorrel Hato,0.954,0.541,0.5851,SavedShot,FromCorner,RightFoot,Rebound,a
-691578,31196,16,2,2026-08-30 13:00:00,3,161,Lavia,,0.961,0.528,0.6449,Goal,FromCorner,RightFoot,Rebound,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689763,31189,10,1,2026-08-24 19:00:00,35,161,Lavia,Jorrel Hato,0.954,0.541,0.5851,SavedShot,FromCorner,RightFoot,Rebound,a,understat,31189
+691578,31196,16,2,2026-08-30 13:00:00,3,161,Lavia,,0.961,0.528,0.6449,Goal,FromCorner,RightFoot,Rebound,h,understat,31196
+9484321,,100,10,2026-11-08,41,161,Lavia,,28.4,49.6,0.018,shot,assisted,right-foot,,a,sofascore,16363920
+9783862,,119,12,2026-11-27,24,161,Lavia,,18.7,68.5,0.064,shot,regular,right-foot,,a,sofascore,16363673
+9784339,,119,12,2026-11-27,76,161,Lavia,,21.6,61.3,0.0232,shot,assisted,right-foot,,a,sofascore,16363673
+9784386,,119,12,2026-11-27,84,161,Lavia,,8.1,58.8,0.0717,shot,set-piece,right-foot,,a,sofascore,16363673
+9874684,,124,13,2026-12-02,8,161,Lavia,,19.1,36.4,0.0254,shot,regular,right-foot,,h,sofascore,16363680

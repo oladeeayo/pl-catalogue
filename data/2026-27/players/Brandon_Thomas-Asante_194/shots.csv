@@ -1,12 +1,24 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-694508,31217,38,4,2026-09-13 13:00:00,77,194,Thomas-Asante,Aurèle Amenda,0.884,0.391,0.0709,SavedShot,OpenPlay,RightFoot,BallTouch,h
-694516,31217,38,4,2026-09-13 13:00:00,92,194,Thomas-Asante,Caleb Yirenkyi,0.786,0.385,0.0303,SavedShot,OpenPlay,RightFoot,Pass,h
-696138,31227,47,5,2026-09-19 16:30:00,15,194,Thomas-Asante,Ephron Mason-Clark,0.805,0.514,0.0531,SavedShot,OpenPlay,LeftFoot,Pass,a
-696142,31227,47,5,2026-09-19 16:30:00,27,194,Thomas-Asante,Jay Dasilva,0.868,0.475,0.0284,MissedShots,OpenPlay,Head,Cross,a
-696164,31227,47,5,2026-09-19 16:30:00,79,194,Thomas-Asante,Matt Grimes,0.906,0.57,0.0742,MissedShots,SetPiece,Head,Cross,a
-698549,31239,54,6,2026-10-12 19:00:00,83,194,Thomas-Asante,,0.745,0.403,0.0199,BlockedShot,OpenPlay,RightFoot,TakeOn,h
-700130,31249,70,7,2026-10-19 19:00:00,0,194,Thomas-Asante,Sidiki Chérif,0.968,0.303,0.0585,MissedShots,OpenPlay,RightFoot,HeadPass,a
-700131,31249,70,7,2026-10-19 19:00:00,7,194,Thomas-Asante,,0.906,0.603,0.0751,BlockedShot,SetPiece,RightFoot,None,a
-700627,31253,74,8,2026-10-24 14:00:00,1,194,Thomas-Asante,,0.716,0.521,0.0126,BlockedShot,OpenPlay,LeftFoot,None,h
-700636,31253,74,8,2026-10-24 14:00:00,20,194,Thomas-Asante,Jay Dasilva,0.919,0.546,0.0549,MissedShots,OpenPlay,Head,Aerial,h
-700639,31253,74,8,2026-10-24 14:00:00,28,194,Thomas-Asante,,0.853,0.351,0.0494,SavedShot,OpenPlay,RightFoot,None,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+694508,31217,38,4,2026-09-13 13:00:00,77,194,Thomas-Asante,Aurèle Amenda,0.884,0.391,0.0709,SavedShot,OpenPlay,RightFoot,BallTouch,h,understat,31217
+694516,31217,38,4,2026-09-13 13:00:00,92,194,Thomas-Asante,Caleb Yirenkyi,0.786,0.385,0.0303,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31217
+696138,31227,47,5,2026-09-19 16:30:00,15,194,Thomas-Asante,Ephron Mason-Clark,0.805,0.514,0.0531,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31227
+696142,31227,47,5,2026-09-19 16:30:00,27,194,Thomas-Asante,Jay Dasilva,0.868,0.475,0.0284,MissedShots,OpenPlay,Head,Cross,a,understat,31227
+696164,31227,47,5,2026-09-19 16:30:00,79,194,Thomas-Asante,Matt Grimes,0.906,0.57,0.0742,MissedShots,SetPiece,Head,Cross,a,understat,31227
+698549,31239,54,6,2026-10-12 19:00:00,83,194,Thomas-Asante,,0.745,0.403,0.0199,BlockedShot,OpenPlay,RightFoot,TakeOn,h,understat,31239
+700130,31249,70,7,2026-10-19 19:00:00,0,194,Thomas-Asante,Sidiki Chérif,0.968,0.303,0.0585,MissedShots,OpenPlay,RightFoot,HeadPass,a,understat,31249
+700131,31249,70,7,2026-10-19 19:00:00,7,194,Thomas-Asante,,0.906,0.603,0.0751,BlockedShot,SetPiece,RightFoot,None,a,understat,31249
+700627,31253,74,8,2026-10-24 14:00:00,1,194,Thomas-Asante,,0.716,0.521,0.0126,BlockedShot,OpenPlay,LeftFoot,None,h,understat,31253
+700636,31253,74,8,2026-10-24 14:00:00,20,194,Thomas-Asante,Jay Dasilva,0.919,0.546,0.0549,MissedShots,OpenPlay,Head,Aerial,h,understat,31253
+700639,31253,74,8,2026-10-24 14:00:00,28,194,Thomas-Asante,,0.853,0.351,0.0494,SavedShot,OpenPlay,RightFoot,None,h,understat,31253
+9456213,,94,10,2026-11-06,74,194,Thomas-Asante,,10.2,48.1,0.0423,shot,assisted,head,,a,sofascore,16363914
+9688609,,105,11,2026-11-21,81,194,Thomas-Asante,,13.9,33.6,0.0486,shot,assisted,right-foot,,h,sofascore,16363658
+9688713,,105,11,2026-11-21,85,194,Thomas-Asante,,3.5,49.7,0.6396,shot,throw-in-set-piece,head,,h,sofascore,16363658
+9793681,,117,12,2026-11-28,73,194,Thomas-Asante,,2.4,60.9,0.0421,shot,regular,right-foot,,a,sofascore,16363671
+9856173,,125,13,2026-12-01,9,194,Thomas-Asante,,13.8,47.4,0.0804,shot,assisted,right-foot,,h,sofascore,16363682
+9856291,,125,13,2026-12-01,23,194,Thomas-Asante,,7.0,50.3,0.254,shot,assisted,other,,h,sofascore,16363682
+9856710,,125,13,2026-12-01,39,194,Thomas-Asante,,7.3,46.6,0.2338,shot,assisted,head,,h,sofascore,16363682
+9856730,,125,13,2026-12-01,42,194,Thomas-Asante,,8.3,65.6,0.2102,shot,regular,right-foot,,h,sofascore,16363682
+9857819,,125,13,2026-12-01,79,194,Thomas-Asante,,18.7,44.3,0.0447,shot,assisted,right-foot,,h,sofascore,16363682
+9857881,,125,13,2026-12-01,88,194,Thomas-Asante,,7.5,52.0,0.5433,shot,assisted,left-foot,,h,sofascore,16363682
+9912232,,137,14,2026-12-05,35,194,Thomas-Asante,,6.2,69.2,0.0749,shot,assisted,right-foot,,a,sofascore,16363705
+9913435,,137,14,2026-12-05,75,194,Thomas-Asante,,13.2,51.1,0.0841,shot,assisted,right-foot,,a,sofascore,16363705

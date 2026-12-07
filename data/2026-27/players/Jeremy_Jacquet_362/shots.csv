@@ -1,3 +1,8 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-698243,31238,58,6,2026-10-11 15:30:00,20,362,Jacquet,,0.957,0.515,0.1329,SavedShot,FromCorner,RightFoot,None,h
-699006,31242,62,7,2026-10-17 14:00:00,45,362,Jacquet,Jeremie Frimpong,0.772,0.334,0.0185,MissedShots,OpenPlay,RightFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+698243,31238,58,6,2026-10-11 15:30:00,20,362,Jacquet,,0.957,0.515,0.1329,SavedShot,FromCorner,RightFoot,None,h,understat,31238
+699006,31242,62,7,2026-10-17 14:00:00,45,362,Jacquet,Jeremie Frimpong,0.772,0.334,0.0185,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31242
+9484011,,93,10,2026-11-08,29,362,Jacquet,,6.4,58.7,0.0545,shot,corner,head,,a,sofascore,16363913
+9484412,,93,10,2026-11-08,45,362,Jacquet,,4.6,53.4,0.1782,shot,corner,head,,a,sofascore,16363913
+9808759,,114,12,2026-11-29,77,362,Jacquet,,8.6,48.1,0.0638,shot,corner,head,,a,sofascore,16363668
+9876263,,127,13,2026-12-02,89,362,Jacquet,,4.8,46.2,0.2696,shot,corner,right-foot,,h,sofascore,16363687
+9876566,,127,13,2026-12-02,90,362,Jacquet,,26.3,56.8,0.0325,shot,assisted,right-foot,,h,sofascore,16363687

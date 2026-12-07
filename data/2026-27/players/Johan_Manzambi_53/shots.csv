@@ -1,16 +1,30 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-695664,31221,48,5,2026-09-19 11:30:00,14,53,Manzambi,Victor Lindelöf,0.842,0.291,0.0335,SavedShot,OpenPlay,LeftFoot,Chipped,a
-695670,31221,48,5,2026-09-19 11:30:00,30,53,Manzambi,Emiliano Buendía,0.729,0.481,0.0249,MissedShots,OpenPlay,RightFoot,Pass,a
-695676,31221,48,5,2026-09-19 11:30:00,48,53,Manzambi,Boubacar Kamara,0.964,0.525,0.7033,Goal,OpenPlay,LeftFoot,Rebound,a
-695678,31221,48,5,2026-09-19 11:30:00,52,53,Manzambi,Emiliano Buendía,0.839,0.492,0.0985,BlockedShot,OpenPlay,RightFoot,Pass,a
-697308,31231,52,6,2026-10-10 14:00:00,8,53,Manzambi,Emiliano Buendía,0.716,0.643,0.0125,MissedShots,OpenPlay,RightFoot,Pass,h
-697313,31231,52,6,2026-10-10 14:00:00,30,53,Manzambi,Emiliano Buendía,0.856,0.541,0.0838,BlockedShot,OpenPlay,RightFoot,Pass,h
-697314,31231,52,6,2026-10-10 14:00:00,30,53,Manzambi,,0.855,0.528,0.071,SavedShot,OpenPlay,RightFoot,Rebound,h
-697326,31231,52,6,2026-10-10 14:00:00,59,53,Manzambi,John McGinn,0.814,0.51,0.0583,BlockedShot,OpenPlay,RightFoot,Pass,h
-697327,31231,52,6,2026-10-10 14:00:00,59,53,Manzambi,Aaron Wan-Bissaka,0.881,0.711,0.0411,MissedShots,OpenPlay,RightFoot,Pass,h
-697329,31231,52,6,2026-10-10 14:00:00,69,53,Manzambi,Nicolas Jackson,0.868,0.666,0.0824,BlockedShot,OpenPlay,RightFoot,Pass,h
-697334,31231,52,6,2026-10-10 14:00:00,82,53,Manzambi,,0.737,0.577,0.0526,BlockedShot,DirectFreekick,RightFoot,Standard,h
-699262,31244,68,7,2026-10-17 16:30:00,15,53,Manzambi,Nicolas Jackson,0.84,0.354,0.0524,BlockedShot,OpenPlay,LeftFoot,Pass,a
-699269,31244,68,7,2026-10-17 16:30:00,35,53,Manzambi,João Gomes,0.943,0.546,0.4279,Goal,OpenPlay,Head,Cross,a
-699272,31244,68,7,2026-10-17 16:30:00,53,53,Manzambi,,0.877,0.309,0.0607,BlockedShot,OpenPlay,LeftFoot,None,a
-700398,31251,72,8,2026-10-24 11:30:00,33,53,Manzambi,,0.811,0.669,0.0873,MissedShots,DirectFreekick,RightFoot,Standard,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+695664,31221,48,5,2026-09-19 11:30:00,14,53,Manzambi,Victor Lindelöf,0.842,0.291,0.0335,SavedShot,OpenPlay,LeftFoot,Chipped,a,understat,31221
+695670,31221,48,5,2026-09-19 11:30:00,30,53,Manzambi,Emiliano Buendía,0.729,0.481,0.0249,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31221
+695676,31221,48,5,2026-09-19 11:30:00,48,53,Manzambi,Boubacar Kamara,0.964,0.525,0.7033,Goal,OpenPlay,LeftFoot,Rebound,a,understat,31221
+695678,31221,48,5,2026-09-19 11:30:00,52,53,Manzambi,Emiliano Buendía,0.839,0.492,0.0985,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31221
+697308,31231,52,6,2026-10-10 14:00:00,8,53,Manzambi,Emiliano Buendía,0.716,0.643,0.0125,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31231
+697313,31231,52,6,2026-10-10 14:00:00,30,53,Manzambi,Emiliano Buendía,0.856,0.541,0.0838,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31231
+697314,31231,52,6,2026-10-10 14:00:00,30,53,Manzambi,,0.855,0.528,0.071,SavedShot,OpenPlay,RightFoot,Rebound,h,understat,31231
+697326,31231,52,6,2026-10-10 14:00:00,59,53,Manzambi,John McGinn,0.814,0.51,0.0583,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31231
+697327,31231,52,6,2026-10-10 14:00:00,59,53,Manzambi,Aaron Wan-Bissaka,0.881,0.711,0.0411,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31231
+697329,31231,52,6,2026-10-10 14:00:00,69,53,Manzambi,Nicolas Jackson,0.868,0.666,0.0824,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31231
+697334,31231,52,6,2026-10-10 14:00:00,82,53,Manzambi,,0.737,0.577,0.0526,BlockedShot,DirectFreekick,RightFoot,Standard,h,understat,31231
+699262,31244,68,7,2026-10-17 16:30:00,15,53,Manzambi,Nicolas Jackson,0.84,0.354,0.0524,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31244
+699269,31244,68,7,2026-10-17 16:30:00,35,53,Manzambi,João Gomes,0.943,0.546,0.4279,Goal,OpenPlay,Head,Cross,a,understat,31244
+699272,31244,68,7,2026-10-17 16:30:00,53,53,Manzambi,,0.877,0.309,0.0607,BlockedShot,OpenPlay,LeftFoot,None,a,understat,31244
+700398,31251,72,8,2026-10-24 11:30:00,33,53,Manzambi,,0.811,0.669,0.0873,MissedShots,DirectFreekick,RightFoot,Standard,h,understat,31251
+9343911,,81,9,2026-10-31,7,53,Manzambi,,15.7,39.9,0.0779,shot,regular,right-foot,,h,sofascore,16363901
+9344381,,81,9,2026-10-31,35,53,Manzambi,,23.5,32.7,0.021,shot,assisted,right-foot,,h,sofascore,16363901
+9488187,,98,10,2026-11-08,60,53,Manzambi,,17.3,43.6,0.072,shot,fast-break,right-foot,,a,sofascore,16363918
+9686316,,101,11,2026-11-21,5,53,Manzambi,,4.9,57.3,0.0926,shot,corner,head,,h,sofascore,16363654
+9686620,,101,11,2026-11-21,19,53,Manzambi,,24.7,57.7,0.0434,shot,fast-break,right-foot,,h,sofascore,16363654
+9795416,,116,12,2026-11-28,14,53,Manzambi,,8.8,31.3,0.0402,shot,corner,left-foot,,a,sofascore,16363670
+9795736,,116,12,2026-11-28,25,53,Manzambi,,27.9,55.8,0.0189,shot,assisted,right-foot,,a,sofascore,16363670
+9796603,,116,12,2026-11-28,72,53,Manzambi,,23.2,43.6,0.0595,shot,assisted,left-foot,,a,sofascore,16363670
+9796707,,116,12,2026-11-28,79,53,Manzambi,,22.2,35.0,0.0218,shot,assisted,right-foot,,a,sofascore,16363670
+9796772,,116,12,2026-11-28,87,53,Manzambi,,18.8,49.8,0.0459,shot,assisted,right-foot,,a,sofascore,16363670
+9875358,,121,13,2026-12-02,4,53,Manzambi,,11.3,66.9,0.1401,shot,regular,right-foot,,h,sofascore,16363676
+9875649,,121,13,2026-12-02,18,53,Manzambi,,7.7,45.0,0.1307,shot,corner,right-foot,,h,sofascore,16363676
+9876921,,121,13,2026-12-02,68,53,Manzambi,,19.4,48.1,0.0965,shot,fast-break,right-foot,,h,sofascore,16363676
+9910416,,131,14,2026-12-05,26,53,Manzambi,,17.0,69.5,0.0317,shot,assisted,right-foot,,h,sofascore,16363695

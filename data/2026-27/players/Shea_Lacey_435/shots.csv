@@ -1,3 +1,5 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-701165,31256,79,8,2026-10-25 14:00:00,84,435,Lacey,,0.822,0.267,0.0194,BlockedShot,FromCorner,LeftFoot,Dispossessed,h
-701168,31256,79,8,2026-10-25 14:00:00,92,435,Lacey,Diogo Dalot,0.758,0.484,0.0244,BlockedShot,OpenPlay,RightFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+701165,31256,79,8,2026-10-25 14:00:00,84,435,Lacey,,0.822,0.267,0.0194,BlockedShot,FromCorner,LeftFoot,Dispossessed,h,understat,31256
+701168,31256,79,8,2026-10-25 14:00:00,92,435,Lacey,Diogo Dalot,0.758,0.484,0.0244,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31256
+9793962,,118,12,2026-11-28,77,435,Lacey,,12.3,67.5,0.0633,shot,corner,left-foot,,h,sofascore,16363672
+9794019,,118,12,2026-11-28,80,435,Lacey,,16.9,75.0,0.0322,shot,assisted,left-foot,,h,sofascore,16363672

@@ -1,3 +1,8 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689379,31188,9,1,2026-08-23 15:30:00,47,459,L.Miley,,0.798,0.6,0.0499,MissedShots,OpenPlay,RightFoot,None,h
-695022,31219,40,4,2026-09-14 19:00:00,31,459,L.Miley,,0.147,0.466,0.0,OwnGoal,OpenPlay,LeftFoot,BallTouch,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689379,31188,9,1,2026-08-23 15:30:00,47,459,L.Miley,,0.798,0.6,0.0499,MissedShots,OpenPlay,RightFoot,None,h,understat,31188
+695022,31219,40,4,2026-09-14 19:00:00,31,459,L.Miley,,0.147,0.466,0.0,OwnGoal,OpenPlay,LeftFoot,BallTouch,a,understat,31219
+9690317,,109,11,2026-11-21,60,459,L.Miley,,26.6,56.4,0.0286,shot,assisted,right-foot,,h,sofascore,16363662
+9875729,,129,13,2026-12-02,26,459,L.Miley,,26.5,49.3,0.0328,shot,assisted,right-foot,,h,sofascore,16363691
+9927131,,138,14,2026-12-06,34,459,L.Miley,,8.5,51.0,0.0951,shot,corner,head,,h,sofascore,16363706
+9927897,,138,14,2026-12-06,57,459,L.Miley,,18.4,47.6,0.0514,shot,corner,right-foot,,h,sofascore,16363706
+9928600,,138,14,2026-12-06,81,459,L.Miley,,3.7,40.9,0.0697,shot,corner,head,,h,sofascore,16363706

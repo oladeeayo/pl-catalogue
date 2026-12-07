@@ -1,23 +1,33 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688542,31181,4,1,2026-08-22 11:30:00,20,286,Belloumi,,0.854,0.339,0.0173,MissedShots,SetPiece,LeftFoot,Aerial,h
-688552,31181,4,1,2026-08-22 11:30:00,61,286,Belloumi,Lewie Coyle,0.777,0.277,0.029,MissedShots,OpenPlay,LeftFoot,Pass,h
-690396,31192,13,2,2026-08-29 14:00:00,78,286,Belloumi,Ryan John Giles,0.984,0.406,0.072,MissedShots,OpenPlay,RightFoot,Cross,a
-692574,31207,25,3,2026-09-05 16:30:00,36,286,Belloumi,Lucas Gourna Douath,0.755,0.384,0.0207,SavedShot,OpenPlay,LeftFoot,Pass,h
-692582,31207,25,3,2026-09-05 16:30:00,64,286,Belloumi,Regan Slater,0.881,0.113,0.0222,ShotOnPost,FromCorner,LeftFoot,Pass,h
-693995,31212,33,4,2026-09-12 14:00:00,5,286,Belloumi,Regan Slater,0.903,0.294,0.0469,BlockedShot,OpenPlay,LeftFoot,Pass,a
-693998,31212,33,4,2026-09-12 14:00:00,27,286,Belloumi,Ryan John Giles,0.893,0.443,0.2825,Goal,OpenPlay,LeftFoot,Cross,a
-694001,31212,33,4,2026-09-12 14:00:00,33,286,Belloumi,Oliver McBurnie,0.828,0.456,0.0375,Goal,FromCorner,LeftFoot,Pass,a
-695910,31223,46,5,2026-09-19 14:00:00,15,286,Belloumi,,0.945,0.328,0.2836,SavedShot,OpenPlay,LeftFoot,Tackle,a
-695918,31223,46,5,2026-09-19 14:00:00,52,286,Belloumi,Regan Slater,0.87,0.289,0.0449,MissedShots,OpenPlay,LeftFoot,Pass,a
-695920,31223,46,5,2026-09-19 14:00:00,58,286,Belloumi,Oliver McBurnie,0.773,0.469,0.0352,MissedShots,OpenPlay,LeftFoot,Pass,a
-695925,31223,46,5,2026-09-19 14:00:00,72,286,Belloumi,Tim Iroegbunam,0.745,0.49,0.0211,SavedShot,OpenPlay,LeftFoot,Pass,a
-695927,31223,46,5,2026-09-19 14:00:00,79,286,Belloumi,Lucas Gourna Douath,0.773,0.357,0.0397,BlockedShot,OpenPlay,LeftFoot,Pass,a
-697980,31237,56,6,2026-10-11 13:00:00,73,286,Belloumi,Elliot Stroud,0.863,0.538,0.0915,Goal,OpenPlay,LeftFoot,TakeOn,h
-697981,31237,56,6,2026-10-11 13:00:00,79,286,Belloumi,Sorba Thomas,0.846,0.528,0.09,BlockedShot,OpenPlay,LeftFoot,Pass,h
-699056,31241,65,7,2026-10-17 14:00:00,25,286,Belloumi,,0.755,0.483,0.0208,BlockedShot,OpenPlay,LeftFoot,None,a
-699071,31241,65,7,2026-10-17 14:00:00,78,286,Belloumi,Hidemasa Morita,0.746,0.313,0.0119,MissedShots,OpenPlay,LeftFoot,TakeOn,a
-699072,31241,65,7,2026-10-17 14:00:00,90,286,Belloumi,,0.676,0.52,0.0311,MissedShots,DirectFreekick,LeftFoot,Standard,a
-701174,31258,76,8,2026-10-25 14:00:00,7,286,Belloumi,,0.745,0.437,0.0586,MissedShots,DirectFreekick,LeftFoot,Standard,h
-701181,31258,76,8,2026-10-25 14:00:00,51,286,Belloumi,,0.952,0.679,0.1196,BlockedShot,OpenPlay,RightFoot,TakeOn,h
-701185,31258,76,8,2026-10-25 14:00:00,64,286,Belloumi,,0.96,0.643,0.0972,MissedShots,OpenPlay,LeftFoot,TakeOn,h
-701193,31258,76,8,2026-10-25 14:00:00,77,286,Belloumi,Semi Ajayi,0.732,0.549,0.0916,MissedShots,OpenPlay,LeftFoot,TakeOn,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688542,31181,4,1,2026-08-22 11:30:00,20,286,Belloumi,,0.854,0.339,0.0173,MissedShots,SetPiece,LeftFoot,Aerial,h,understat,31181
+688552,31181,4,1,2026-08-22 11:30:00,61,286,Belloumi,Lewie Coyle,0.777,0.277,0.029,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31181
+690396,31192,13,2,2026-08-29 14:00:00,78,286,Belloumi,Ryan John Giles,0.984,0.406,0.072,MissedShots,OpenPlay,RightFoot,Cross,a,understat,31192
+692574,31207,25,3,2026-09-05 16:30:00,36,286,Belloumi,Lucas Gourna Douath,0.755,0.384,0.0207,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31207
+692582,31207,25,3,2026-09-05 16:30:00,64,286,Belloumi,Regan Slater,0.881,0.113,0.0222,ShotOnPost,FromCorner,LeftFoot,Pass,h,understat,31207
+693995,31212,33,4,2026-09-12 14:00:00,5,286,Belloumi,Regan Slater,0.903,0.294,0.0469,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31212
+693998,31212,33,4,2026-09-12 14:00:00,27,286,Belloumi,Ryan John Giles,0.893,0.443,0.2825,Goal,OpenPlay,LeftFoot,Cross,a,understat,31212
+694001,31212,33,4,2026-09-12 14:00:00,33,286,Belloumi,Oliver McBurnie,0.828,0.456,0.0375,Goal,FromCorner,LeftFoot,Pass,a,understat,31212
+695910,31223,46,5,2026-09-19 14:00:00,15,286,Belloumi,,0.945,0.328,0.2836,SavedShot,OpenPlay,LeftFoot,Tackle,a,understat,31223
+695918,31223,46,5,2026-09-19 14:00:00,52,286,Belloumi,Regan Slater,0.87,0.289,0.0449,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31223
+695920,31223,46,5,2026-09-19 14:00:00,58,286,Belloumi,Oliver McBurnie,0.773,0.469,0.0352,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31223
+695925,31223,46,5,2026-09-19 14:00:00,72,286,Belloumi,Tim Iroegbunam,0.745,0.49,0.0211,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31223
+695927,31223,46,5,2026-09-19 14:00:00,79,286,Belloumi,Lucas Gourna Douath,0.773,0.357,0.0397,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31223
+697980,31237,56,6,2026-10-11 13:00:00,73,286,Belloumi,Elliot Stroud,0.863,0.538,0.0915,Goal,OpenPlay,LeftFoot,TakeOn,h,understat,31237
+697981,31237,56,6,2026-10-11 13:00:00,79,286,Belloumi,Sorba Thomas,0.846,0.528,0.09,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31237
+699056,31241,65,7,2026-10-17 14:00:00,25,286,Belloumi,,0.755,0.483,0.0208,BlockedShot,OpenPlay,LeftFoot,None,a,understat,31241
+699071,31241,65,7,2026-10-17 14:00:00,78,286,Belloumi,Hidemasa Morita,0.746,0.313,0.0119,MissedShots,OpenPlay,LeftFoot,TakeOn,a,understat,31241
+699072,31241,65,7,2026-10-17 14:00:00,90,286,Belloumi,,0.676,0.52,0.0311,MissedShots,DirectFreekick,LeftFoot,Standard,a,understat,31241
+701174,31258,76,8,2026-10-25 14:00:00,7,286,Belloumi,,0.745,0.437,0.0586,MissedShots,DirectFreekick,LeftFoot,Standard,h,understat,31258
+701181,31258,76,8,2026-10-25 14:00:00,51,286,Belloumi,,0.952,0.679,0.1196,BlockedShot,OpenPlay,RightFoot,TakeOn,h,understat,31258
+701185,31258,76,8,2026-10-25 14:00:00,64,286,Belloumi,,0.96,0.643,0.0972,MissedShots,OpenPlay,LeftFoot,TakeOn,h,understat,31258
+701193,31258,76,8,2026-10-25 14:00:00,77,286,Belloumi,Semi Ajayi,0.732,0.549,0.0916,MissedShots,OpenPlay,LeftFoot,TakeOn,h,understat,31258
+9339563,,86,9,2026-10-31,84,286,Belloumi,,20.1,59.4,0.0743,shot,fast-break,left-foot,,h,sofascore,16363906
+9701349,,106,11,2026-11-22,40,286,Belloumi,,28.4,31.5,0.0301,shot,free-kick,left-foot,,h,sofascore,16363659
+9701868,,106,11,2026-11-22,57,286,Belloumi,,14.8,66.9,0.0393,shot,assisted,left-foot,,h,sofascore,16363659
+9702021,,106,11,2026-11-22,65,286,Belloumi,,10.1,58.5,0.3217,shot,fast-break,left-foot,,h,sofascore,16363659
+9810044,,113,12,2026-11-29,22,286,Belloumi,,12.8,56.2,0.1928,shot,regular,left-foot,,a,sofascore,16363667
+9811046,,113,12,2026-11-29,56,286,Belloumi,,9.7,58.7,0.4466,shot,fast-break,right-foot,,a,sofascore,16363667
+9874676,,126,13,2026-12-02,4,286,Belloumi,,4.5,57.5,0.2592,shot,assisted,head,,h,sofascore,16363685
+9875045,,126,13,2026-12-02,18,286,Belloumi,,17.9,66.9,0.023,shot,assisted,left-foot,,h,sofascore,16363685
+9876017,,126,13,2026-12-02,68,286,Belloumi,,24.5,62.8,0.0394,shot,assisted,left-foot,,h,sofascore,16363685
+9911352,,132,14,2026-12-05,67,286,Belloumi,,14.6,43.7,0.4011,shot,regular,left-foot,,a,sofascore,16363698

@@ -1,31 +1,49 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689237,31187,8,1,2026-08-23 13:00:00,32,411,Haaland,,0.819,0.481,0.0482,BlockedShot,OpenPlay,LeftFoot,None,h
-689238,31187,8,1,2026-08-23 13:00:00,38,411,Haaland,Rúben Dias,0.889,0.479,0.0267,SavedShot,OpenPlay,Head,Aerial,h
-689241,31187,8,1,2026-08-23 13:00:00,43,411,Haaland,,0.914,0.495,0.1113,MissedShots,FromCorner,LeftFoot,None,h
-689245,31187,8,1,2026-08-23 13:00:00,71,411,Haaland,Mathis Cherki,0.895,0.611,0.0877,MissedShots,OpenPlay,LeftFoot,Pass,h
-689246,31187,8,1,2026-08-23 13:00:00,74,411,Haaland,Marc Guehi,0.918,0.462,0.4802,SavedShot,OpenPlay,RightFoot,Pass,h
-690077,31190,11,2,2026-08-28 19:00:00,6,411,Haaland,Rúben Dias,0.897,0.459,0.0881,BlockedShot,FromCorner,LeftFoot,Pass,a
-690078,31190,11,2,2026-08-28 19:00:00,7,411,Haaland,Antoine Semenyo,0.911,0.582,0.1273,MissedShots,OpenPlay,LeftFoot,Pass,a
-690079,31190,11,2,2026-08-28 19:00:00,16,411,Haaland,Antoine Semenyo,0.914,0.45,0.287,Goal,OpenPlay,Head,Cross,a
-690087,31190,11,2,2026-08-28 19:00:00,43,411,Haaland,Phil Foden,0.924,0.568,0.0597,MissedShots,OpenPlay,Head,Aerial,a
-690099,31190,11,2,2026-08-28 19:00:00,83,411,Haaland,Phil Foden,0.937,0.613,0.1246,Goal,OpenPlay,LeftFoot,Pass,a
-692316,31202,26,3,2026-09-05 14:00:00,15,411,Haaland,Mathis Cherki,0.869,0.624,0.1043,SavedShot,SetPiece,LeftFoot,Throughball,h
-692322,31202,26,3,2026-09-05 14:00:00,25,411,Haaland,Antoine Semenyo,0.932,0.547,0.3717,Goal,OpenPlay,Head,Cross,h
-692326,31202,26,3,2026-09-05 14:00:00,43,411,Haaland,Mathis Cherki,0.892,0.591,0.4197,SavedShot,OpenPlay,LeftFoot,TakeOn,h
-692334,31202,26,3,2026-09-05 14:00:00,72,411,Haaland,Antoine Semenyo,0.923,0.454,0.1245,MissedShots,OpenPlay,LeftFoot,Cross,h
-694686,31218,39,4,2026-09-13 15:30:00,59,411,Haaland,,0.975,0.433,0.5806,Goal,OpenPlay,LeftFoot,None,a
-694691,31218,39,4,2026-09-13 15:30:00,75,411,Haaland,Enzo Fernández,0.91,0.521,0.3822,MissedShots,SetPiece,LeftFoot,Cross,a
-696470,31222,45,5,2026-09-20 13:00:00,27,411,Haaland,Iliman Ndiaye,0.971,0.618,0.061,MissedShots,OpenPlay,LeftFoot,Cross,h
-696475,31222,45,5,2026-09-20 13:00:00,44,411,Haaland,Iliman Ndiaye,0.872,0.419,0.4904,MissedShots,OpenPlay,RightFoot,Pass,h
-696491,31222,45,5,2026-09-20 13:00:00,80,411,Haaland,Josko Gvardiol,0.967,0.468,0.7498,Goal,OpenPlay,RightFoot,Pass,h
-696493,31222,45,5,2026-09-20 13:00:00,86,411,Haaland,,0.86,0.336,0.0357,BlockedShot,FromCorner,LeftFoot,None,h
-698256,31238,58,6,2026-10-11 15:30:00,59,411,Haaland,Antoine Semenyo,0.895,0.354,0.2641,MissedShots,OpenPlay,RightFoot,Pass,a
-698259,31238,58,6,2026-10-11 15:30:00,64,411,Haaland,,0.889,0.419,0.0885,Goal,OpenPlay,LeftFoot,Rebound,a
-699030,31243,67,7,2026-10-17 14:00:00,32,411,Haaland,Phil Foden,0.917,0.644,0.1242,BlockedShot,OpenPlay,LeftFoot,Throughball,h
-699031,31243,67,7,2026-10-17 14:00:00,33,411,Haaland,Rúben Dias,0.88,0.394,0.0802,BlockedShot,OpenPlay,LeftFoot,Chipped,h
-699032,31243,67,7,2026-10-17 14:00:00,33,411,Haaland,Mateo Kovacic,0.916,0.54,0.3396,Goal,OpenPlay,Head,Cross,h
-699043,31243,67,7,2026-10-17 14:00:00,68,411,Haaland,Iliman Ndiaye,0.906,0.538,0.6521,Goal,OpenPlay,LeftFoot,TakeOn,h
-699050,31243,67,7,2026-10-17 14:00:00,100,411,Haaland,Enzo Fernández,0.876,0.339,0.1166,BlockedShot,OpenPlay,LeftFoot,Chipped,h
-700402,31251,72,8,2026-10-24 11:30:00,51,411,Haaland,Iliman Ndiaye,0.951,0.517,0.5311,Goal,SetPiece,Head,Aerial,a
-700409,31251,72,8,2026-10-24 11:30:00,88,411,Haaland,Phil Foden,0.923,0.462,0.0428,BlockedShot,OpenPlay,Head,Aerial,a
-700411,31251,72,8,2026-10-24 11:30:00,92,411,Haaland,Elliot Anderson,0.913,0.46,0.0444,SavedShot,OpenPlay,Head,Aerial,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689237,31187,8,1,2026-08-23 13:00:00,32,411,Haaland,,0.819,0.481,0.0482,BlockedShot,OpenPlay,LeftFoot,None,h,understat,31187
+689238,31187,8,1,2026-08-23 13:00:00,38,411,Haaland,Rúben Dias,0.889,0.479,0.0267,SavedShot,OpenPlay,Head,Aerial,h,understat,31187
+689241,31187,8,1,2026-08-23 13:00:00,43,411,Haaland,,0.914,0.495,0.1113,MissedShots,FromCorner,LeftFoot,None,h,understat,31187
+689245,31187,8,1,2026-08-23 13:00:00,71,411,Haaland,Mathis Cherki,0.895,0.611,0.0877,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31187
+689246,31187,8,1,2026-08-23 13:00:00,74,411,Haaland,Marc Guehi,0.918,0.462,0.4802,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31187
+690077,31190,11,2,2026-08-28 19:00:00,6,411,Haaland,Rúben Dias,0.897,0.459,0.0881,BlockedShot,FromCorner,LeftFoot,Pass,a,understat,31190
+690078,31190,11,2,2026-08-28 19:00:00,7,411,Haaland,Antoine Semenyo,0.911,0.582,0.1273,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31190
+690079,31190,11,2,2026-08-28 19:00:00,16,411,Haaland,Antoine Semenyo,0.914,0.45,0.287,Goal,OpenPlay,Head,Cross,a,understat,31190
+690087,31190,11,2,2026-08-28 19:00:00,43,411,Haaland,Phil Foden,0.924,0.568,0.0597,MissedShots,OpenPlay,Head,Aerial,a,understat,31190
+690099,31190,11,2,2026-08-28 19:00:00,83,411,Haaland,Phil Foden,0.937,0.613,0.1246,Goal,OpenPlay,LeftFoot,Pass,a,understat,31190
+692316,31202,26,3,2026-09-05 14:00:00,15,411,Haaland,Mathis Cherki,0.869,0.624,0.1043,SavedShot,SetPiece,LeftFoot,Throughball,h,understat,31202
+692322,31202,26,3,2026-09-05 14:00:00,25,411,Haaland,Antoine Semenyo,0.932,0.547,0.3717,Goal,OpenPlay,Head,Cross,h,understat,31202
+692326,31202,26,3,2026-09-05 14:00:00,43,411,Haaland,Mathis Cherki,0.892,0.591,0.4197,SavedShot,OpenPlay,LeftFoot,TakeOn,h,understat,31202
+692334,31202,26,3,2026-09-05 14:00:00,72,411,Haaland,Antoine Semenyo,0.923,0.454,0.1245,MissedShots,OpenPlay,LeftFoot,Cross,h,understat,31202
+694686,31218,39,4,2026-09-13 15:30:00,59,411,Haaland,,0.975,0.433,0.5806,Goal,OpenPlay,LeftFoot,None,a,understat,31218
+694691,31218,39,4,2026-09-13 15:30:00,75,411,Haaland,Enzo Fernández,0.91,0.521,0.3822,MissedShots,SetPiece,LeftFoot,Cross,a,understat,31218
+696470,31222,45,5,2026-09-20 13:00:00,27,411,Haaland,Iliman Ndiaye,0.971,0.618,0.061,MissedShots,OpenPlay,LeftFoot,Cross,h,understat,31222
+696475,31222,45,5,2026-09-20 13:00:00,44,411,Haaland,Iliman Ndiaye,0.872,0.419,0.4904,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31222
+696491,31222,45,5,2026-09-20 13:00:00,80,411,Haaland,Josko Gvardiol,0.967,0.468,0.7498,Goal,OpenPlay,RightFoot,Pass,h,understat,31222
+696493,31222,45,5,2026-09-20 13:00:00,86,411,Haaland,,0.86,0.336,0.0357,BlockedShot,FromCorner,LeftFoot,None,h,understat,31222
+698256,31238,58,6,2026-10-11 15:30:00,59,411,Haaland,Antoine Semenyo,0.895,0.354,0.2641,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31238
+698259,31238,58,6,2026-10-11 15:30:00,64,411,Haaland,,0.889,0.419,0.0885,Goal,OpenPlay,LeftFoot,Rebound,a,understat,31238
+699030,31243,67,7,2026-10-17 14:00:00,32,411,Haaland,Phil Foden,0.917,0.644,0.1242,BlockedShot,OpenPlay,LeftFoot,Throughball,h,understat,31243
+699031,31243,67,7,2026-10-17 14:00:00,33,411,Haaland,Rúben Dias,0.88,0.394,0.0802,BlockedShot,OpenPlay,LeftFoot,Chipped,h,understat,31243
+699032,31243,67,7,2026-10-17 14:00:00,33,411,Haaland,Mateo Kovacic,0.916,0.54,0.3396,Goal,OpenPlay,Head,Cross,h,understat,31243
+699043,31243,67,7,2026-10-17 14:00:00,68,411,Haaland,Iliman Ndiaye,0.906,0.538,0.6521,Goal,OpenPlay,LeftFoot,TakeOn,h,understat,31243
+699050,31243,67,7,2026-10-17 14:00:00,100,411,Haaland,Enzo Fernández,0.876,0.339,0.1166,BlockedShot,OpenPlay,LeftFoot,Chipped,h,understat,31243
+700402,31251,72,8,2026-10-24 11:30:00,51,411,Haaland,Iliman Ndiaye,0.951,0.517,0.5311,Goal,SetPiece,Head,Aerial,a,understat,31251
+700409,31251,72,8,2026-10-24 11:30:00,88,411,Haaland,Phil Foden,0.923,0.462,0.0428,BlockedShot,OpenPlay,Head,Aerial,a,understat,31251
+700411,31251,72,8,2026-10-24 11:30:00,92,411,Haaland,Elliot Anderson,0.913,0.46,0.0444,SavedShot,OpenPlay,Head,Aerial,a,understat,31251
+9337796,,88,9,2026-10-31,30,411,Haaland,,8.6,42.1,0.0929,shot,assisted,left-foot,,h,sofascore,16363908
+9338048,,88,9,2026-10-31,42,411,Haaland,,12.2,38.9,0.1286,shot,fast-break,left-foot,,h,sofascore,16363908
+9339085,,88,9,2026-10-31,62,411,Haaland,,14.7,42.7,0.0895,shot,regular,left-foot,,h,sofascore,16363908
+9339091,,88,9,2026-10-31,62,411,Haaland,,4.6,56.1,0.1629,shot,corner,head,,h,sofascore,16363908
+9469396,,99,10,2026-11-07,32,411,Haaland,,9.1,31.0,0.0835,shot,assisted,left-foot,,a,sofascore,16363919
+9469551,,99,10,2026-11-07,41,411,Haaland,,3.9,36.2,0.3362,shot,assisted,left-foot,,a,sofascore,16363919
+9469588,,99,10,2026-11-07,45,411,Haaland,,6.7,69.9,0.0082,shot,corner,left-foot,,a,sofascore,16363919
+9470190,,99,10,2026-11-07,57,411,Haaland,,14.6,47.3,0.0688,shot,assisted,right-foot,,a,sofascore,16363919
+9684061,,108,11,2026-11-21,7,411,Haaland,,10.6,30.7,0.0231,shot,assisted,left-foot,,h,sofascore,16363661
+9684257,,108,11,2026-11-21,24,411,Haaland,,3.5,46.6,0.6955,shot,assisted,left-foot,,h,sofascore,16363661
+9684388,,108,11,2026-11-21,35,411,Haaland,,9.5,31.7,0.1417,shot,assisted,left-foot,,h,sofascore,16363661
+9684472,,108,11,2026-11-21,41,411,Haaland,,13.9,48.3,0.1706,shot,fast-break,left-foot,,h,sofascore,16363661
+9812830,,111,12,2026-11-29,27,411,Haaland,,11.8,55.3,0.03,shot,assisted,head,,a,sofascore,16363664
+9812958,,111,12,2026-11-29,34,411,Haaland,,10.6,43.5,0.2165,shot,assisted,right-foot,,a,sofascore,16363664
+9813102,,111,12,2026-11-29,44,411,Haaland,,22.5,40.5,0.0356,shot,regular,left-foot,,a,sofascore,16363664
+9814362,,111,12,2026-11-29,90,411,Haaland,,9.8,64.6,0.0894,shot,assisted,right-foot,,a,sofascore,16363664
+9875311,,128,13,2026-12-02,40,411,Haaland,,12.9,49.9,0.5722,shot,assisted,left-foot,,h,sofascore,16363689
+9915452,,133,14,2026-12-05,45,411,Haaland,,11.5,50.0,0.7884,shot,penalty,left-foot,,a,sofascore,16363700

@@ -1,8 +1,12 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689249,31187,8,1,2026-08-23 13:00:00,90,391,Gvardiol,Mathis Cherki,0.892,0.458,0.4088,Goal,OpenPlay,RightFoot,Throughball,h
-692318,31202,26,3,2026-09-05 14:00:00,20,391,Gvardiol,Mathis Cherki,0.855,0.466,0.0088,BlockedShot,SetPiece,Head,Rebound,h
-694692,31218,39,4,2026-09-13 15:30:00,82,391,Gvardiol,,0.742,0.579,0.0155,BlockedShot,FromCorner,RightFoot,None,a
-698263,31238,58,6,2026-10-11 15:30:00,73,391,Gvardiol,Jéremy Doku,0.914,0.685,0.0779,MissedShots,OpenPlay,LeftFoot,Pass,a
-700403,31251,72,8,2026-10-24 11:30:00,55,391,Gvardiol,Jéremy Doku,0.926,0.658,0.3327,SavedShot,OpenPlay,LeftFoot,Throughball,a
-700406,31251,72,8,2026-10-24 11:30:00,64,391,Gvardiol,Enzo Fernández,0.918,0.458,0.0342,MissedShots,FromCorner,Head,Aerial,a
-700407,31251,72,8,2026-10-24 11:30:00,67,391,Gvardiol,,0.926,0.51,0.5323,SavedShot,OpenPlay,LeftFoot,None,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689249,31187,8,1,2026-08-23 13:00:00,90,391,Gvardiol,Mathis Cherki,0.892,0.458,0.4088,Goal,OpenPlay,RightFoot,Throughball,h,understat,31187
+692318,31202,26,3,2026-09-05 14:00:00,20,391,Gvardiol,Mathis Cherki,0.855,0.466,0.0088,BlockedShot,SetPiece,Head,Rebound,h,understat,31202
+694692,31218,39,4,2026-09-13 15:30:00,82,391,Gvardiol,,0.742,0.579,0.0155,BlockedShot,FromCorner,RightFoot,None,a,understat,31218
+698263,31238,58,6,2026-10-11 15:30:00,73,391,Gvardiol,Jéremy Doku,0.914,0.685,0.0779,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31238
+700403,31251,72,8,2026-10-24 11:30:00,55,391,Gvardiol,Jéremy Doku,0.926,0.658,0.3327,SavedShot,OpenPlay,LeftFoot,Throughball,a,understat,31251
+700406,31251,72,8,2026-10-24 11:30:00,64,391,Gvardiol,Enzo Fernández,0.918,0.458,0.0342,MissedShots,FromCorner,Head,Aerial,a,understat,31251
+700407,31251,72,8,2026-10-24 11:30:00,67,391,Gvardiol,,0.926,0.51,0.5323,SavedShot,OpenPlay,LeftFoot,None,a,understat,31251
+9337391,,88,9,2026-10-31,16,391,Gvardiol,,10.9,47.5,0.026,shot,corner,head,,h,sofascore,16363908
+9812931,,111,12,2026-11-29,32,391,Gvardiol,,9.5,56.4,0.0357,shot,corner,head,,a,sofascore,16363664
+9813144,,111,12,2026-11-29,45,391,Gvardiol,,9.0,39.8,0.0236,shot,set-piece,head,,a,sofascore,16363664
+9814371,,111,12,2026-11-29,90,391,Gvardiol,,5.5,45.2,0.1285,shot,corner,head,,a,sofascore,16363664

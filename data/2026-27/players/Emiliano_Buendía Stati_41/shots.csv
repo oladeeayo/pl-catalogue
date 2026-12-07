@@ -1,15 +1,25 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689204,31186,7,1,2026-08-23 13:00:00,3,41,Buendía,,0.772,0.553,0.0201,MissedShots,SetPiece,RightFoot,None,a
-689205,31186,7,1,2026-08-23 13:00:00,4,41,Buendía,Ross Barkley,0.823,0.361,0.0454,MissedShots,OpenPlay,LeftFoot,BlockedPass,a
-689206,31186,7,1,2026-08-23 13:00:00,6,41,Buendía,Ross Barkley,0.88,0.663,0.052,MissedShots,OpenPlay,LeftFoot,Chipped,a
-691699,31199,20,2,2026-08-31 19:00:00,11,41,Buendía,Boubacar Kamara,0.784,0.364,0.0274,ShotOnPost,OpenPlay,RightFoot,BallTouch,h
-692576,31207,25,3,2026-09-05 16:30:00,39,41,Buendía,,0.759,0.652,0.0552,MissedShots,DirectFreekick,RightFoot,Standard,a
-692581,31207,25,3,2026-09-05 16:30:00,52,41,Buendía,George Hemmings,0.914,0.58,0.3991,MissedShots,OpenPlay,RightFoot,Pass,a
-695668,31221,48,5,2026-09-19 11:30:00,26,41,Buendía,Nicolas Jackson,0.886,0.636,0.0739,SavedShot,OpenPlay,RightFoot,Pass,a
-695688,31221,48,5,2026-09-19 11:30:00,78,41,Buendía,John McGinn,0.738,0.487,0.0204,Goal,OpenPlay,RightFoot,Pass,a
-695691,31221,48,5,2026-09-19 11:30:00,87,41,Buendía,,0.912,0.642,0.0694,BlockedShot,OpenPlay,LeftFoot,TakeOn,a
-697310,31231,52,6,2026-10-10 14:00:00,11,41,Buendía,John McGinn,0.798,0.61,0.0323,BlockedShot,OpenPlay,LeftFoot,Pass,h
-697315,31231,52,6,2026-10-10 14:00:00,30,41,Buendía,,0.899,0.576,0.1018,MissedShots,OpenPlay,LeftFoot,Rebound,h
-697325,31231,52,6,2026-10-10 14:00:00,57,41,Buendía,Nicolas Jackson,0.899,0.714,0.0464,MissedShots,OpenPlay,RightFoot,Pass,h
-697328,31231,52,6,2026-10-10 14:00:00,61,41,Buendía,Boubacar Kamara,0.824,0.481,0.0715,BlockedShot,OpenPlay,RightFoot,Pass,h
-699270,31244,68,7,2026-10-17 16:30:00,37,41,Buendía,Nicolas Jackson,0.878,0.532,0.1233,BlockedShot,OpenPlay,RightFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689204,31186,7,1,2026-08-23 13:00:00,3,41,Buendía,,0.772,0.553,0.0201,MissedShots,SetPiece,RightFoot,None,a,understat,31186
+689205,31186,7,1,2026-08-23 13:00:00,4,41,Buendía,Ross Barkley,0.823,0.361,0.0454,MissedShots,OpenPlay,LeftFoot,BlockedPass,a,understat,31186
+689206,31186,7,1,2026-08-23 13:00:00,6,41,Buendía,Ross Barkley,0.88,0.663,0.052,MissedShots,OpenPlay,LeftFoot,Chipped,a,understat,31186
+691699,31199,20,2,2026-08-31 19:00:00,11,41,Buendía,Boubacar Kamara,0.784,0.364,0.0274,ShotOnPost,OpenPlay,RightFoot,BallTouch,h,understat,31199
+692576,31207,25,3,2026-09-05 16:30:00,39,41,Buendía,,0.759,0.652,0.0552,MissedShots,DirectFreekick,RightFoot,Standard,a,understat,31207
+692581,31207,25,3,2026-09-05 16:30:00,52,41,Buendía,George Hemmings,0.914,0.58,0.3991,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31207
+695668,31221,48,5,2026-09-19 11:30:00,26,41,Buendía,Nicolas Jackson,0.886,0.636,0.0739,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31221
+695688,31221,48,5,2026-09-19 11:30:00,78,41,Buendía,John McGinn,0.738,0.487,0.0204,Goal,OpenPlay,RightFoot,Pass,a,understat,31221
+695691,31221,48,5,2026-09-19 11:30:00,87,41,Buendía,,0.912,0.642,0.0694,BlockedShot,OpenPlay,LeftFoot,TakeOn,a,understat,31221
+697310,31231,52,6,2026-10-10 14:00:00,11,41,Buendía,John McGinn,0.798,0.61,0.0323,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31231
+697315,31231,52,6,2026-10-10 14:00:00,30,41,Buendía,,0.899,0.576,0.1018,MissedShots,OpenPlay,LeftFoot,Rebound,h,understat,31231
+697325,31231,52,6,2026-10-10 14:00:00,57,41,Buendía,Nicolas Jackson,0.899,0.714,0.0464,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31231
+697328,31231,52,6,2026-10-10 14:00:00,61,41,Buendía,Boubacar Kamara,0.824,0.481,0.0715,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31231
+699270,31244,68,7,2026-10-17 16:30:00,37,41,Buendía,Nicolas Jackson,0.878,0.532,0.1233,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31244
+9345617,,81,9,2026-10-31,88,41,Buendía,,9.7,40.2,0.0351,shot,assisted,head,,h,sofascore,16363901
+9687118,,101,11,2026-11-21,37,41,Buendía,,19.5,46.1,0.0547,shot,assisted,left-foot,,h,sofascore,16363654
+9687182,,101,11,2026-11-21,39,41,Buendía,,21.6,37.3,0.0313,shot,assisted,right-foot,,h,sofascore,16363654
+9687222,,101,11,2026-11-21,40,41,Buendía,,29.1,48.8,0.0206,shot,regular,right-foot,,h,sofascore,16363654
+9687973,,101,11,2026-11-21,59,41,Buendía,,14.5,58.2,0.0893,shot,assisted,left-foot,,h,sofascore,16363654
+9876914,,121,13,2026-12-02,66,41,Buendía,,21.9,39.0,0.0333,shot,assisted,right-foot,,h,sofascore,16363676
+9876924,,121,13,2026-12-02,70,41,Buendía,,14.5,48.7,0.1549,shot,assisted,right-foot,,h,sofascore,16363676
+9910087,,131,14,2026-12-05,21,41,Buendía,,14.7,50.5,0.1085,shot,throw-in-set-piece,right-foot,,h,sofascore,16363695
+9910477,,131,14,2026-12-05,31,41,Buendía,,28.4,46.8,0.0351,shot,free-kick,right-foot,,h,sofascore,16363695
+9910933,,131,14,2026-12-05,47,41,Buendía,,25.7,41.1,0.0237,shot,regular,right-foot,,h,sofascore,16363695

@@ -1,9 +1,9 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688621,31183,5,1,2026-08-22 14:00:00,37,541,Meunier,Noah Sadiki,0.823,0.421,0.0358,BlockedShot,OpenPlay,RightFoot,Cross,a
-688628,31183,5,1,2026-08-22 14:00:00,81,541,Meunier,Granit Xhaka,0.841,0.139,0.0105,SavedShot,OpenPlay,RightFoot,HeadPass,a
-691041,31195,19,2,2026-08-30 13:00:00,16,541,Meunier,Trai Hume,0.74,0.301,0.0136,SavedShot,OpenPlay,RightFoot,Pass,h
-692404,31205,22,3,2026-09-05 14:00:00,22,541,Meunier,Noah Sadiki,0.875,0.454,0.3508,BlockedShot,OpenPlay,RightFoot,Pass,a
-694267,31216,36,4,2026-09-12 19:00:00,41,541,Meunier,Enzo Le Fée,0.817,0.4,0.0505,BlockedShot,OpenPlay,LeftFoot,Pass,h
-694269,31216,36,4,2026-09-12 19:00:00,46,541,Meunier,,0.908,0.307,0.0514,BlockedShot,OpenPlay,RightFoot,None,h
-694273,31216,36,4,2026-09-12 19:00:00,63,541,Meunier,,0.845,0.358,0.0429,BlockedShot,SetPiece,RightFoot,None,h
-697459,31234,60,6,2026-10-10 14:00:00,28,541,Meunier,Noah Sadiki,0.904,0.391,0.3593,BlockedShot,OpenPlay,RightFoot,TakeOn,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688621,31183,5,1,2026-08-22 14:00:00,37,541,Meunier,Noah Sadiki,0.823,0.421,0.0358,BlockedShot,OpenPlay,RightFoot,Cross,a,understat,31183
+688628,31183,5,1,2026-08-22 14:00:00,81,541,Meunier,Granit Xhaka,0.841,0.139,0.0105,SavedShot,OpenPlay,RightFoot,HeadPass,a,understat,31183
+691041,31195,19,2,2026-08-30 13:00:00,16,541,Meunier,Trai Hume,0.74,0.301,0.0136,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31195
+692404,31205,22,3,2026-09-05 14:00:00,22,541,Meunier,Noah Sadiki,0.875,0.454,0.3508,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31205
+694267,31216,36,4,2026-09-12 19:00:00,41,541,Meunier,Enzo Le Fée,0.817,0.4,0.0505,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31216
+694269,31216,36,4,2026-09-12 19:00:00,46,541,Meunier,,0.908,0.307,0.0514,BlockedShot,OpenPlay,RightFoot,None,h,understat,31216
+694273,31216,36,4,2026-09-12 19:00:00,63,541,Meunier,,0.845,0.358,0.0429,BlockedShot,SetPiece,RightFoot,None,h,understat,31216
+697459,31234,60,6,2026-10-10 14:00:00,28,541,Meunier,Noah Sadiki,0.904,0.391,0.3593,BlockedShot,OpenPlay,RightFoot,TakeOn,h,understat,31234

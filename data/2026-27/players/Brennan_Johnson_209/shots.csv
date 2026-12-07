@@ -1,6 +1,8 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-692865,31208,30,3,2026-09-06 13:00:00,56,209,Johnson,Kiernan Dewsbury-Hall,0.863,0.396,0.071,BlockedShot,OpenPlay,RightFoot,Pass,h
-694180,31215,37,4,2026-09-12 16:30:00,74,209,Johnson,Kiernan Dewsbury-Hall,0.858,0.527,0.3461,MissedShots,OpenPlay,RightFoot,Pass,a
-695994,31226,43,5,2026-09-19 14:00:00,4,209,Johnson,Harrison Armstrong,0.885,0.449,0.3846,MissedShots,OpenPlay,RightFoot,Throughball,h
-696013,31226,43,5,2026-09-19 14:00:00,65,209,Johnson,Kiernan Dewsbury-Hall,0.86,0.442,0.1141,MissedShots,OpenPlay,RightFoot,Pass,h
-697973,31237,56,6,2026-10-11 13:00:00,48,209,Johnson,Harrison Armstrong,0.868,0.319,0.0442,BlockedShot,OpenPlay,LeftFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+692865,31208,30,3,2026-09-06 13:00:00,56,209,Johnson,Kiernan Dewsbury-Hall,0.863,0.396,0.071,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31208
+694180,31215,37,4,2026-09-12 16:30:00,74,209,Johnson,Kiernan Dewsbury-Hall,0.858,0.527,0.3461,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31215
+695994,31226,43,5,2026-09-19 14:00:00,4,209,Johnson,Harrison Armstrong,0.885,0.449,0.3846,MissedShots,OpenPlay,RightFoot,Throughball,h,understat,31226
+696013,31226,43,5,2026-09-19 14:00:00,65,209,Johnson,Kiernan Dewsbury-Hall,0.86,0.442,0.1141,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31226
+697973,31237,56,6,2026-10-11 13:00:00,48,209,Johnson,Harrison Armstrong,0.868,0.319,0.0442,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31237
+9724441,,103,11,2026-11-23,77,209,Johnson,,13.0,34.0,0.0804,shot,fast-break,right-foot,,a,sofascore,16363656
+9809273,,114,12,2026-11-29,90,209,Johnson,,32.4,20.8,0.0109,shot,assisted,left-foot,,h,sofascore,16363668

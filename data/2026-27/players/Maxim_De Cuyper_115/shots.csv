@@ -1,11 +1,23 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689207,31186,7,1,2026-08-23 13:00:00,7,115,De Cuyper,,0.936,0.297,0.3026,ShotOnPost,OpenPlay,RightFoot,BallRecovery,h
-689210,31186,7,1,2026-08-23 13:00:00,17,115,De Cuyper,Georginio Rutter,0.975,0.508,0.9076,Goal,OpenPlay,LeftFoot,Pass,h
-689216,31186,7,1,2026-08-23 13:00:00,42,115,De Cuyper,Pascal Groß,0.818,0.56,0.0756,MissedShots,OpenPlay,LeftFoot,Chipped,h
-689217,31186,7,1,2026-08-23 13:00:00,43,115,De Cuyper,Pascal Groß,0.874,0.652,0.0938,BlockedShot,OpenPlay,LeftFoot,Pass,h
-691580,31196,16,2,2026-08-30 13:00:00,23,115,De Cuyper,Charalampos Kostoulas,0.881,0.73,0.0438,BlockedShot,OpenPlay,LeftFoot,Pass,a
-694514,31217,38,4,2026-09-13 13:00:00,88,115,De Cuyper,Matt O&#039;Riley,0.75,0.469,0.0292,MissedShots,OpenPlay,LeftFoot,Pass,a
-695960,31224,42,5,2026-09-19 14:00:00,79,115,De Cuyper,,0.796,0.398,0.024,MissedShots,FromCorner,LeftFoot,None,h
-697463,31234,60,6,2026-10-10 14:00:00,52,115,De Cuyper,Pascal Groß,0.88,0.62,0.2838,Goal,OpenPlay,LeftFoot,Pass,a
-701140,31252,78,8,2026-10-25 14:00:00,86,115,De Cuyper,,0.818,0.154,0.0369,MissedShots,DirectFreekick,LeftFoot,Standard,a
-701143,31252,78,8,2026-10-25 14:00:00,94,115,De Cuyper,Pascal Groß,0.747,0.299,0.0147,BlockedShot,SetPiece,LeftFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689207,31186,7,1,2026-08-23 13:00:00,7,115,De Cuyper,,0.936,0.297,0.3026,ShotOnPost,OpenPlay,RightFoot,BallRecovery,h,understat,31186
+689210,31186,7,1,2026-08-23 13:00:00,17,115,De Cuyper,Georginio Rutter,0.975,0.508,0.9076,Goal,OpenPlay,LeftFoot,Pass,h,understat,31186
+689216,31186,7,1,2026-08-23 13:00:00,42,115,De Cuyper,Pascal Groß,0.818,0.56,0.0756,MissedShots,OpenPlay,LeftFoot,Chipped,h,understat,31186
+689217,31186,7,1,2026-08-23 13:00:00,43,115,De Cuyper,Pascal Groß,0.874,0.652,0.0938,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31186
+691580,31196,16,2,2026-08-30 13:00:00,23,115,De Cuyper,Charalampos Kostoulas,0.881,0.73,0.0438,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31196
+694514,31217,38,4,2026-09-13 13:00:00,88,115,De Cuyper,Matt O&#039;Riley,0.75,0.469,0.0292,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31217
+695960,31224,42,5,2026-09-19 14:00:00,79,115,De Cuyper,,0.796,0.398,0.024,MissedShots,FromCorner,LeftFoot,None,h,understat,31224
+697463,31234,60,6,2026-10-10 14:00:00,52,115,De Cuyper,Pascal Groß,0.88,0.62,0.2838,Goal,OpenPlay,LeftFoot,Pass,a,understat,31234
+701140,31252,78,8,2026-10-25 14:00:00,86,115,De Cuyper,,0.818,0.154,0.0369,MissedShots,DirectFreekick,LeftFoot,Standard,a,understat,31252
+701143,31252,78,8,2026-10-25 14:00:00,94,115,De Cuyper,Pascal Groß,0.747,0.299,0.0147,BlockedShot,SetPiece,LeftFoot,Pass,a,understat,31252
+9338651,,88,9,2026-10-31,48,115,De Cuyper,,12.2,40.3,0.2305,shot,assisted,left-foot,,a,sofascore,16363908
+9338871,,88,9,2026-10-31,54,115,De Cuyper,,9.9,44.9,0.0589,shot,fast-break,head,,a,sofascore,16363908
+9483485,,92,10,2026-11-08,4,115,De Cuyper,,4.4,41.2,0.0999,shot,assisted,head,,h,sofascore,16363912
+9484674,,92,10,2026-11-08,48,115,De Cuyper,,7.7,45.7,0.1691,shot,assisted,left-foot,,h,sofascore,16363912
+9484740,,92,10,2026-11-08,53,115,De Cuyper,,9.6,49.5,0.0791,shot,assisted,head,,h,sofascore,16363912
+9810149,,112,12,2026-11-29,26,115,De Cuyper,,15.9,60.5,0.0424,shot,corner,left-foot,,h,sofascore,16363666
+9810196,,112,12,2026-11-29,30,115,De Cuyper,,19.2,32.4,0.0326,shot,assisted,right-foot,,h,sofascore,16363666
+9811121,,112,12,2026-11-29,63,115,De Cuyper,,3.6,38.0,0.1015,shot,throw-in-set-piece,left-foot,,h,sofascore,16363666
+9876760,,122,13,2026-12-02,61,115,De Cuyper,,16.2,66.5,0.0196,shot,corner,left-foot,,a,sofascore,16363678
+9913134,,139,14,2026-12-05,31,115,De Cuyper,,7.9,47.7,0.2573,shot,regular,head,,a,sofascore,16363707
+9913805,,139,14,2026-12-05,56,115,De Cuyper,,3.3,40.7,0.1922,shot,assisted,head,,a,sofascore,16363707
+9913879,,139,14,2026-12-05,65,115,De Cuyper,,16.5,49.4,0.1693,shot,assisted,left-foot,,a,sofascore,16363707

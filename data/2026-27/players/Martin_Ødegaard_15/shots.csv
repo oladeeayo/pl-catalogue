@@ -1,15 +1,22 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688503,31180,1,1,2026-08-21 19:00:00,45,15,Ødegaard,Bukayo Saka,0.798,0.294,0.0193,BlockedShot,FromCorner,LeftFoot,Pass,h
-688505,31180,1,1,2026-08-21 19:00:00,48,15,Ødegaard,Ben White,0.911,0.401,0.1357,Goal,OpenPlay,RightFoot,Pass,h
-688511,31180,1,1,2026-08-21 19:00:00,71,15,Ødegaard,Noni Madueke,0.809,0.464,0.076,BlockedShot,OpenPlay,LeftFoot,Pass,h
-691704,31199,20,2,2026-08-31 19:00:00,56,15,Ødegaard,,0.816,0.329,0.0909,MissedShots,DirectFreekick,LeftFoot,Standard,a
-693063,31209,29,3,2026-09-06 15:30:00,22,15,Ødegaard,Kai Havertz,0.899,0.386,0.1296,BlockedShot,OpenPlay,LeftFoot,Pass,h
-693071,31209,29,3,2026-09-06 15:30:00,49,15,Ødegaard,Christos Tzolis,0.902,0.516,0.5587,Goal,OpenPlay,LeftFoot,Pass,h
-695947,31224,42,5,2026-09-19 14:00:00,44,15,Ødegaard,Riccardo Calafiori,0.85,0.333,0.072,BlockedShot,OpenPlay,LeftFoot,Pass,a
-697114,31230,51,6,2026-10-10 11:30:00,50,15,Ødegaard,Noni Madueke,0.844,0.545,0.084,SavedShot,OpenPlay,LeftFoot,Pass,h
-697124,31230,51,6,2026-10-10 11:30:00,82,15,Ødegaard,,0.97,0.517,0.6206,SavedShot,OpenPlay,RightFoot,Foul,h
-700658,31254,71,8,2026-10-24 14:00:00,19,15,Ødegaard,Noni Madueke,0.812,0.457,0.0667,BlockedShot,OpenPlay,LeftFoot,BallTouch,h
-700665,31254,71,8,2026-10-24 14:00:00,39,15,Ødegaard,Viktor Gyokeres,0.868,0.417,0.2549,BlockedShot,OpenPlay,RightFoot,TakeOn,h
-700668,31254,71,8,2026-10-24 14:00:00,50,15,Ødegaard,,0.675,0.513,0.0118,SavedShot,FromCorner,LeftFoot,None,h
-700676,31254,71,8,2026-10-24 14:00:00,90,15,Ødegaard,Bruno Guimarães,0.705,0.555,0.0148,MissedShots,OpenPlay,LeftFoot,Pass,h
-700678,31254,71,8,2026-10-24 14:00:00,94,15,Ødegaard,Ben White,0.795,0.243,0.0161,MissedShots,OpenPlay,LeftFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688503,31180,1,1,2026-08-21 19:00:00,45,15,Ødegaard,Bukayo Saka,0.798,0.294,0.0193,BlockedShot,FromCorner,LeftFoot,Pass,h,understat,31180
+688505,31180,1,1,2026-08-21 19:00:00,48,15,Ødegaard,Ben White,0.911,0.401,0.1357,Goal,OpenPlay,RightFoot,Pass,h,understat,31180
+688511,31180,1,1,2026-08-21 19:00:00,71,15,Ødegaard,Noni Madueke,0.809,0.464,0.076,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31180
+691704,31199,20,2,2026-08-31 19:00:00,56,15,Ødegaard,,0.816,0.329,0.0909,MissedShots,DirectFreekick,LeftFoot,Standard,a,understat,31199
+693063,31209,29,3,2026-09-06 15:30:00,22,15,Ødegaard,Kai Havertz,0.899,0.386,0.1296,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31209
+693071,31209,29,3,2026-09-06 15:30:00,49,15,Ødegaard,Christos Tzolis,0.902,0.516,0.5587,Goal,OpenPlay,LeftFoot,Pass,h,understat,31209
+695947,31224,42,5,2026-09-19 14:00:00,44,15,Ødegaard,Riccardo Calafiori,0.85,0.333,0.072,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31224
+697114,31230,51,6,2026-10-10 11:30:00,50,15,Ødegaard,Noni Madueke,0.844,0.545,0.084,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31230
+697124,31230,51,6,2026-10-10 11:30:00,82,15,Ødegaard,,0.97,0.517,0.6206,SavedShot,OpenPlay,RightFoot,Foul,h,understat,31230
+700658,31254,71,8,2026-10-24 14:00:00,19,15,Ødegaard,Noni Madueke,0.812,0.457,0.0667,BlockedShot,OpenPlay,LeftFoot,BallTouch,h,understat,31254
+700665,31254,71,8,2026-10-24 14:00:00,39,15,Ødegaard,Viktor Gyokeres,0.868,0.417,0.2549,BlockedShot,OpenPlay,RightFoot,TakeOn,h,understat,31254
+700668,31254,71,8,2026-10-24 14:00:00,50,15,Ødegaard,,0.675,0.513,0.0118,SavedShot,FromCorner,LeftFoot,None,h,understat,31254
+700676,31254,71,8,2026-10-24 14:00:00,90,15,Ødegaard,Bruno Guimarães,0.705,0.555,0.0148,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31254
+700678,31254,71,8,2026-10-24 14:00:00,94,15,Ødegaard,Ben White,0.795,0.243,0.0161,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31254
+9466780,,91,10,2026-11-07,38,15,Ødegaard,,27.9,62.4,0.0199,shot,assisted,left-foot,,h,sofascore,16363911
+9467858,,91,10,2026-11-07,72,15,Ødegaard,,3.6,56.4,0.2196,shot,regular,right-foot,,h,sofascore,16363911
+9875430,,123,13,2026-12-02,6,15,Ødegaard,,17.9,34.4,0.0444,shot,assisted,left-foot,,a,sofascore,16363679
+9875730,,123,13,2026-12-02,26,15,Ødegaard,,18.4,39.5,0.0557,shot,regular,left-foot,,a,sofascore,16363679
+9876557,,123,13,2026-12-02,49,15,Ødegaard,,18.7,47.9,0.0597,shot,assisted,left-foot,,a,sofascore,16363679
+9930441,,140,14,2026-12-06,12,15,Ødegaard,,13.4,43.8,0.0195,shot,assisted,head,,a,sofascore,16363708
+9932864,,140,14,2026-12-06,52,15,Ødegaard,,15.3,37.4,0.0701,shot,assisted,left-foot,,a,sofascore,16363708

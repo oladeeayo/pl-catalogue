@@ -1,15 +1,25 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-691609,31196,16,2,2026-08-30 13:00:00,95,124,Groß,,0.886,0.454,0.0453,Goal,OpenPlay,Head,Aerial,a
-692290,31206,23,3,2026-09-05 14:00:00,26,124,Groß,Olivier Boscagli,0.747,0.721,0.0156,MissedShots,SetPiece,RightFoot,Pass,h
-692295,31206,23,3,2026-09-05 14:00:00,54,124,Groß,Diego Gómez,0.808,0.487,0.0434,MissedShots,OpenPlay,RightFoot,BallTouch,h
-692299,31206,23,3,2026-09-05 14:00:00,64,124,Groß,,0.821,0.356,0.0308,MissedShots,SetPiece,RightFoot,None,h
-692311,31206,23,3,2026-09-05 14:00:00,88,124,Groß,Costinha,0.925,0.506,0.0699,BlockedShot,OpenPlay,Head,Aerial,h
-692312,31206,23,3,2026-09-05 14:00:00,88,124,Groß,,0.951,0.504,0.6549,MissedShots,OpenPlay,RightFoot,Rebound,h
-694497,31217,38,4,2026-09-13 13:00:00,36,124,Groß,Olivier Boscagli,0.757,0.601,0.0241,MissedShots,OpenPlay,RightFoot,Pass,a
-694506,31217,38,4,2026-09-13 13:00:00,69,124,Groß,,0.885,0.5,0.7612,Goal,Penalty,RightFoot,Standard,a
-695943,31224,42,5,2026-09-19 14:00:00,30,124,Groß,Charalampos Kostoulas,0.794,0.307,0.0251,Goal,OpenPlay,RightFoot,Pass,h
-695959,31224,42,5,2026-09-19 14:00:00,78,124,Groß,,0.919,0.673,0.0717,BlockedShot,OpenPlay,RightFoot,None,h
-697473,31234,60,6,2026-10-10 14:00:00,77,124,Groß,,0.399,0.416,0.0098,MissedShots,OpenPlay,RightFoot,BallRecovery,a
-699536,31245,63,7,2026-10-18 13:00:00,15,124,Groß,Olivier Boscagli,0.898,0.545,0.1407,BlockedShot,OpenPlay,RightFoot,Pass,h
-699541,31245,63,7,2026-10-18 13:00:00,33,124,Groß,,0.846,0.643,0.0359,MissedShots,FromCorner,LeftFoot,None,h
-701116,31252,78,8,2026-10-25 14:00:00,16,124,Groß,,0.108,0.589,0.0,OwnGoal,OpenPlay,LeftFoot,None,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+691609,31196,16,2,2026-08-30 13:00:00,95,124,Groß,,0.886,0.454,0.0453,Goal,OpenPlay,Head,Aerial,a,understat,31196
+692290,31206,23,3,2026-09-05 14:00:00,26,124,Groß,Olivier Boscagli,0.747,0.721,0.0156,MissedShots,SetPiece,RightFoot,Pass,h,understat,31206
+692295,31206,23,3,2026-09-05 14:00:00,54,124,Groß,Diego Gómez,0.808,0.487,0.0434,MissedShots,OpenPlay,RightFoot,BallTouch,h,understat,31206
+692299,31206,23,3,2026-09-05 14:00:00,64,124,Groß,,0.821,0.356,0.0308,MissedShots,SetPiece,RightFoot,None,h,understat,31206
+692311,31206,23,3,2026-09-05 14:00:00,88,124,Groß,Costinha,0.925,0.506,0.0699,BlockedShot,OpenPlay,Head,Aerial,h,understat,31206
+692312,31206,23,3,2026-09-05 14:00:00,88,124,Groß,,0.951,0.504,0.6549,MissedShots,OpenPlay,RightFoot,Rebound,h,understat,31206
+694497,31217,38,4,2026-09-13 13:00:00,36,124,Groß,Olivier Boscagli,0.757,0.601,0.0241,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31217
+694506,31217,38,4,2026-09-13 13:00:00,69,124,Groß,,0.885,0.5,0.7612,Goal,Penalty,RightFoot,Standard,a,understat,31217
+695943,31224,42,5,2026-09-19 14:00:00,30,124,Groß,Charalampos Kostoulas,0.794,0.307,0.0251,Goal,OpenPlay,RightFoot,Pass,h,understat,31224
+695959,31224,42,5,2026-09-19 14:00:00,78,124,Groß,,0.919,0.673,0.0717,BlockedShot,OpenPlay,RightFoot,None,h,understat,31224
+697473,31234,60,6,2026-10-10 14:00:00,77,124,Groß,,0.399,0.416,0.0098,MissedShots,OpenPlay,RightFoot,BallRecovery,a,understat,31234
+699536,31245,63,7,2026-10-18 13:00:00,15,124,Groß,Olivier Boscagli,0.898,0.545,0.1407,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31245
+699541,31245,63,7,2026-10-18 13:00:00,33,124,Groß,,0.846,0.643,0.0359,MissedShots,FromCorner,LeftFoot,None,h,understat,31245
+701116,31252,78,8,2026-10-25 14:00:00,16,124,Groß,,0.108,0.589,0.0,OwnGoal,OpenPlay,LeftFoot,None,a,understat,31252
+9484134,,92,10,2026-11-08,36,124,Groß,,13.9,46.8,0.078,shot,assisted,right-foot,,h,sofascore,16363912
+9484327,,92,10,2026-11-08,42,124,Groß,,11.5,50.0,0.7884,shot,penalty,right-foot,,h,sofascore,16363912
+9701729,,106,11,2026-11-22,51,124,Groß,,15.4,66.7,0.0439,shot,assisted,left-foot,,a,sofascore,16363659
+9810191,,112,12,2026-11-29,28,124,Groß,,10.4,52.1,0.3159,shot,regular,left-foot,,h,sofascore,16363666
+9810199,,112,12,2026-11-29,28,124,Groß,,9.4,52.1,0.1556,shot,regular,left-foot,,h,sofascore,16363666
+9811518,,112,12,2026-11-29,76,124,Groß,,23.4,69.5,0.0182,shot,assisted,right-foot,,h,sofascore,16363666
+9811526,,112,12,2026-11-29,77,124,Groß,,19.4,35.4,0.0178,shot,corner,right-foot,,h,sofascore,16363666
+9875864,,122,13,2026-12-02,38,124,Groß,,13.9,42.1,0.0899,shot,throw-in-set-piece,left-foot,,a,sofascore,16363678
+9913139,,139,14,2026-12-05,31,124,Groß,,23.4,53.8,0.0536,shot,assisted,right-foot,,a,sofascore,16363707
+9914331,,139,14,2026-12-05,89,124,Groß,,24.1,54.2,0.0288,shot,assisted,right-foot,,a,sofascore,16363707

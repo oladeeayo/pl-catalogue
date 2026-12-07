@@ -1,1 +1,13 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+9337813,,85,9,2026-10-31,31,655,Gboho,,22.8,69.1,0.0201,shot,assisted,left-foot,,h,sofascore,16363905
+9339143,,85,9,2026-10-31,59,655,Gboho,,7.3,71.1,0.0327,shot,assisted,right-foot,,h,sofascore,16363905
+9455538,,94,10,2026-11-06,25,655,Gboho,,30.2,32.9,0.0159,shot,assisted,right-foot,,a,sofascore,16363914
+9456026,,94,10,2026-11-06,46,655,Gboho,,24.0,47.0,0.0467,shot,assisted,left-foot,,a,sofascore,16363914
+9456111,,94,10,2026-11-06,52,655,Gboho,,7.1,44.6,0.1373,shot,regular,right-foot,,a,sofascore,16363914
+9687933,,105,11,2026-11-21,53,655,Gboho,,14.2,40.3,0.0416,shot,assisted,right-foot,,h,sofascore,16363658
+9793594,,117,12,2026-11-28,69,655,Gboho,,13.5,45.0,0.1304,shot,corner,left-foot,,a,sofascore,16363671
+9794330,,117,12,2026-11-28,90,655,Gboho,,25.9,55.8,0.0251,shot,assisted,right-foot,,a,sofascore,16363671
+9856197,,125,13,2026-12-01,14,655,Gboho,,24.4,70.3,0.016,shot,assisted,right-foot,,h,sofascore,16363682
+9856315,,125,13,2026-12-01,24,655,Gboho,,2.2,38.3,0.0777,shot,assisted,left-foot,,h,sofascore,16363682
+9856428,,125,13,2026-12-01,28,655,Gboho,,16.9,29.7,0.0366,shot,fast-break,right-foot,,h,sofascore,16363682
+9912454,,137,14,2026-12-05,40,655,Gboho,,26.8,39.9,0.019,shot,assisted,right-foot,,a,sofascore,16363705

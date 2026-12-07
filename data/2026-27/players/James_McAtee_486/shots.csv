@@ -1,14 +1,23 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-692343,31203,28,3,2026-09-05 14:00:00,13,486,McAtee,Liam Delap,0.678,0.451,0.0233,SavedShot,OpenPlay,LeftFoot,Pass,h
-692346,31203,28,3,2026-09-05 14:00:00,25,486,McAtee,,0.795,0.472,0.0411,MissedShots,OpenPlay,LeftFoot,None,h
-692362,31203,28,3,2026-09-05 14:00:00,81,486,McAtee,,0.804,0.444,0.0434,BlockedShot,OpenPlay,RightFoot,None,h
-693969,31211,31,4,2026-09-12 14:00:00,11,486,McAtee,Morgan Gibbs-White,0.705,0.411,0.0153,SavedShot,SetPiece,LeftFoot,Pass,a
-693985,31211,31,4,2026-09-12 14:00:00,76,486,McAtee,Morgan Gibbs-White,0.734,0.435,0.0178,MissedShots,SetPiece,LeftFoot,Pass,a
-696133,31227,47,5,2026-09-19 16:30:00,0,486,McAtee,Morgan Gibbs-White,0.725,0.588,0.0075,SavedShot,OpenPlay,LeftFoot,Chipped,h
-696136,31227,47,5,2026-09-19 16:30:00,12,486,McAtee,Dan Ndoye,0.823,0.411,0.0391,BlockedShot,OpenPlay,LeftFoot,Rebound,h
-696150,31227,47,5,2026-09-19 16:30:00,36,486,McAtee,Jair,0.71,0.297,0.0127,BlockedShot,OpenPlay,LeftFoot,Pass,h
-696153,31227,47,5,2026-09-19 16:30:00,45,486,McAtee,Liam Delap,0.88,0.493,0.1187,BlockedShot,OpenPlay,LeftFoot,Pass,h
-697928,31236,55,6,2026-10-11 13:00:00,17,486,McAtee,,0.756,0.658,0.0526,BlockedShot,DirectFreekick,LeftFoot,Standard,a
-699902,31248,69,7,2026-10-18 15:30:00,47,486,McAtee,,0.753,0.527,0.0234,MissedShots,OpenPlay,LeftFoot,BallTouch,h
-699903,31248,69,7,2026-10-18 15:30:00,48,486,McAtee,,0.757,0.531,0.0699,MissedShots,DirectFreekick,LeftFoot,Standard,h
-700349,31250,77,8,2026-10-23 19:00:00,75,486,McAtee,Xaver Schlager,0.696,0.38,0.0122,SavedShot,OpenPlay,LeftFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+692343,31203,28,3,2026-09-05 14:00:00,13,486,McAtee,Liam Delap,0.678,0.451,0.0233,SavedShot,OpenPlay,LeftFoot,Pass,h,understat,31203
+692346,31203,28,3,2026-09-05 14:00:00,25,486,McAtee,,0.795,0.472,0.0411,MissedShots,OpenPlay,LeftFoot,None,h,understat,31203
+692362,31203,28,3,2026-09-05 14:00:00,81,486,McAtee,,0.804,0.444,0.0434,BlockedShot,OpenPlay,RightFoot,None,h,understat,31203
+693969,31211,31,4,2026-09-12 14:00:00,11,486,McAtee,Morgan Gibbs-White,0.705,0.411,0.0153,SavedShot,SetPiece,LeftFoot,Pass,a,understat,31211
+693985,31211,31,4,2026-09-12 14:00:00,76,486,McAtee,Morgan Gibbs-White,0.734,0.435,0.0178,MissedShots,SetPiece,LeftFoot,Pass,a,understat,31211
+696133,31227,47,5,2026-09-19 16:30:00,0,486,McAtee,Morgan Gibbs-White,0.725,0.588,0.0075,SavedShot,OpenPlay,LeftFoot,Chipped,h,understat,31227
+696136,31227,47,5,2026-09-19 16:30:00,12,486,McAtee,Dan Ndoye,0.823,0.411,0.0391,BlockedShot,OpenPlay,LeftFoot,Rebound,h,understat,31227
+696150,31227,47,5,2026-09-19 16:30:00,36,486,McAtee,Jair,0.71,0.297,0.0127,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31227
+696153,31227,47,5,2026-09-19 16:30:00,45,486,McAtee,Liam Delap,0.88,0.493,0.1187,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31227
+697928,31236,55,6,2026-10-11 13:00:00,17,486,McAtee,,0.756,0.658,0.0526,BlockedShot,DirectFreekick,LeftFoot,Standard,a,understat,31236
+699902,31248,69,7,2026-10-18 15:30:00,47,486,McAtee,,0.753,0.527,0.0234,MissedShots,OpenPlay,LeftFoot,BallTouch,h,understat,31248
+699903,31248,69,7,2026-10-18 15:30:00,48,486,McAtee,,0.757,0.531,0.0699,MissedShots,DirectFreekick,LeftFoot,Standard,h,understat,31248
+700349,31250,77,8,2026-10-23 19:00:00,75,486,McAtee,Xaver Schlager,0.696,0.38,0.0122,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31250
+9337312,,83,9,2026-10-31,10,486,McAtee,,23.4,26.8,0.0235,shot,regular,left-foot,,a,sofascore,16363903
+9337539,,83,9,2026-10-31,24,486,McAtee,,14.9,63.5,0.094,shot,throw-in-set-piece,left-foot,,a,sofascore,16363903
+9339342,,83,9,2026-10-31,79,486,McAtee,,24.0,58.3,0.0277,shot,assisted,left-foot,,a,sofascore,16363903
+9469235,,99,10,2026-11-07,20,486,McAtee,,15.3,48.2,0.2062,shot,fast-break,left-foot,,h,sofascore,16363919
+9686258,,102,11,2026-11-21,2,486,McAtee,,3.6,58.3,0.2424,shot,regular,right-foot,,a,sofascore,16363655
+9687080,,102,11,2026-11-21,35,486,McAtee,,28.2,41.1,0.017,shot,assisted,left-foot,,a,sofascore,16363655
+9688023,,102,11,2026-11-21,61,486,McAtee,,12.5,47.0,0.1018,shot,assisted,right-foot,,a,sofascore,16363655
+9784216,,119,12,2026-11-27,53,486,McAtee,,20.7,51.3,0.0579,shot,assisted,left-foot,,h,sofascore,16363673
+9784240,,119,12,2026-11-27,59,486,McAtee,,12.2,54.2,0.0958,shot,assisted,left-foot,,h,sofascore,16363673

@@ -1,3 +1,5 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-701307,31257,75,8,2026-10-25 14:00:00,56,458,Joelinton,Jacob Murphy,0.92,0.471,0.0422,MissedShots,FromCorner,Head,Aerial,a
-701310,31257,75,8,2026-10-25 14:00:00,65,458,Joelinton,Fabian Schär,0.868,0.335,0.0486,MissedShots,SetPiece,RightFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+701307,31257,75,8,2026-10-25 14:00:00,56,458,Joelinton,Jacob Murphy,0.92,0.471,0.0422,MissedShots,FromCorner,Head,Aerial,a,understat,31257
+701310,31257,75,8,2026-10-25 14:00:00,65,458,Joelinton,Fabian Schär,0.868,0.335,0.0486,MissedShots,SetPiece,RightFoot,Pass,a,understat,31257
+9387887,,89,9,2026-11-02,16,458,Joelinton,,17.7,56.7,0.0576,shot,assisted,left-foot,,h,sofascore,16363909
+9388660,,89,9,2026-11-02,40,458,Joelinton,,25.6,67.5,0.0254,shot,assisted,right-foot,,h,sofascore,16363909

@@ -1,16 +1,21 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689219,31186,7,1,2026-08-23 13:00:00,48,504,Vuskovic,Maxim De Cuyper,0.692,0.539,0.014,MissedShots,OpenPlay,RightFoot,Pass,h
-689222,31186,7,1,2026-08-23 13:00:00,53,504,Vuskovic,,0.97,0.423,0.3532,MissedShots,FromCorner,LeftFoot,Aerial,h
-691591,31196,16,2,2026-08-30 13:00:00,46,504,Vuskovic,Ferdi Kadioglu,0.697,0.481,0.0098,MissedShots,OpenPlay,RightFoot,Pass,a
-691608,31196,16,2,2026-08-30 13:00:00,93,504,Vuskovic,Maxim De Cuyper,0.833,0.472,0.015,MissedShots,SetPiece,Head,Cross,a
-692304,31206,23,3,2026-09-05 14:00:00,70,504,Vuskovic,Maxim De Cuyper,0.976,0.569,0.3656,Goal,FromCorner,Head,Cross,h
-692310,31206,23,3,2026-09-05 14:00:00,86,504,Vuskovic,,0.844,0.37,0.0202,BlockedShot,OpenPlay,RightFoot,Aerial,h
-694501,31217,38,4,2026-09-13 13:00:00,45,504,Vuskovic,,0.864,0.487,0.0979,BlockedShot,OpenPlay,RightFoot,None,a
-694503,31217,38,4,2026-09-13 13:00:00,46,504,Vuskovic,Pascal Groß,0.921,0.64,0.0248,MissedShots,SetPiece,Head,Cross,a
-697454,31234,60,6,2026-10-10 14:00:00,9,504,Vuskovic,Pascal Groß,0.975,0.558,0.3756,MissedShots,FromCorner,Head,Aerial,a
-697472,31234,60,6,2026-10-10 14:00:00,75,504,Vuskovic,Lewis Dunk,0.885,0.431,0.0653,MissedShots,FromCorner,RightFoot,BallTouch,a
-699547,31245,63,7,2026-10-18 13:00:00,56,504,Vuskovic,,0.801,0.602,0.0287,MissedShots,SetPiece,RightFoot,None,h
-699550,31245,63,7,2026-10-18 13:00:00,68,504,Vuskovic,,0.879,0.388,0.0134,MissedShots,SetPiece,Head,Aerial,h
-699553,31245,63,7,2026-10-18 13:00:00,83,504,Vuskovic,Maxim De Cuyper,0.973,0.57,0.3538,SavedShot,FromCorner,Head,Cross,h
-701131,31252,78,8,2026-10-25 14:00:00,47,504,Vuskovic,Maxim De Cuyper,0.924,0.538,0.0975,MissedShots,FromCorner,Head,Cross,a
-701133,31252,78,8,2026-10-25 14:00:00,60,504,Vuskovic,,0.764,0.58,0.0709,MissedShots,DirectFreekick,RightFoot,Standard,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689219,31186,7,1,2026-08-23 13:00:00,48,504,Vuskovic,Maxim De Cuyper,0.692,0.539,0.014,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31186
+689222,31186,7,1,2026-08-23 13:00:00,53,504,Vuskovic,,0.97,0.423,0.3532,MissedShots,FromCorner,LeftFoot,Aerial,h,understat,31186
+691591,31196,16,2,2026-08-30 13:00:00,46,504,Vuskovic,Ferdi Kadioglu,0.697,0.481,0.0098,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31196
+691608,31196,16,2,2026-08-30 13:00:00,93,504,Vuskovic,Maxim De Cuyper,0.833,0.472,0.015,MissedShots,SetPiece,Head,Cross,a,understat,31196
+692304,31206,23,3,2026-09-05 14:00:00,70,504,Vuskovic,Maxim De Cuyper,0.976,0.569,0.3656,Goal,FromCorner,Head,Cross,h,understat,31206
+692310,31206,23,3,2026-09-05 14:00:00,86,504,Vuskovic,,0.844,0.37,0.0202,BlockedShot,OpenPlay,RightFoot,Aerial,h,understat,31206
+694501,31217,38,4,2026-09-13 13:00:00,45,504,Vuskovic,,0.864,0.487,0.0979,BlockedShot,OpenPlay,RightFoot,None,a,understat,31217
+694503,31217,38,4,2026-09-13 13:00:00,46,504,Vuskovic,Pascal Groß,0.921,0.64,0.0248,MissedShots,SetPiece,Head,Cross,a,understat,31217
+697454,31234,60,6,2026-10-10 14:00:00,9,504,Vuskovic,Pascal Groß,0.975,0.558,0.3756,MissedShots,FromCorner,Head,Aerial,a,understat,31234
+697472,31234,60,6,2026-10-10 14:00:00,75,504,Vuskovic,Lewis Dunk,0.885,0.431,0.0653,MissedShots,FromCorner,RightFoot,BallTouch,a,understat,31234
+699547,31245,63,7,2026-10-18 13:00:00,56,504,Vuskovic,,0.801,0.602,0.0287,MissedShots,SetPiece,RightFoot,None,h,understat,31245
+699550,31245,63,7,2026-10-18 13:00:00,68,504,Vuskovic,,0.879,0.388,0.0134,MissedShots,SetPiece,Head,Aerial,h,understat,31245
+699553,31245,63,7,2026-10-18 13:00:00,83,504,Vuskovic,Maxim De Cuyper,0.973,0.57,0.3538,SavedShot,FromCorner,Head,Cross,h,understat,31245
+701131,31252,78,8,2026-10-25 14:00:00,47,504,Vuskovic,Maxim De Cuyper,0.924,0.538,0.0975,MissedShots,FromCorner,Head,Cross,a,understat,31252
+701133,31252,78,8,2026-10-25 14:00:00,60,504,Vuskovic,,0.764,0.58,0.0709,MissedShots,DirectFreekick,RightFoot,Standard,a,understat,31252
+9484103,,92,10,2026-11-08,34,504,Vuskovic,,29.9,68.7,0.0148,shot,assisted,right-foot,,h,sofascore,16363912
+9809900,,112,12,2026-11-29,13,504,Vuskovic,,23.8,68.5,0.0177,shot,assisted,left-foot,,h,sofascore,16363666
+9810170,,112,12,2026-11-29,26,504,Vuskovic,,17.5,52.6,0.0502,shot,corner,right-foot,,h,sofascore,16363666
+9875856,,122,13,2026-12-02,35,504,Vuskovic,,12.8,52.1,0.0662,shot,set-piece,right-foot,,a,sofascore,16363678
+9876929,,122,13,2026-12-02,74,504,Vuskovic,,3.2,45.1,0.1932,shot,corner,left-foot,,a,sofascore,16363678

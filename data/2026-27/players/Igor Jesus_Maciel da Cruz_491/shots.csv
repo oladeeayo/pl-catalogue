@@ -1,10 +1,18 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688633,31184,6,1,2026-08-22 14:00:00,16,491,Igor Jesus,Ola Aina,0.903,0.483,0.0597,SavedShot,OpenPlay,Head,Pass,h
-688644,31184,6,1,2026-08-22 14:00:00,54,491,Igor Jesus,Ola Aina,0.933,0.53,0.1359,MissedShots,SetPiece,Head,Cross,h
-688651,31184,6,1,2026-08-22 14:00:00,73,491,Igor Jesus,James McAtee,0.918,0.455,0.0825,BlockedShot,FromCorner,Head,Cross,h
-690161,31191,14,2,2026-08-29 11:30:00,10,491,Igor Jesus,Dan Ndoye,0.977,0.511,0.8411,BlockedShot,OpenPlay,RightFoot,HeadPass,a
-690162,31191,14,2,2026-08-29 11:30:00,15,491,Igor Jesus,Dan Ndoye,0.893,0.351,0.094,BlockedShot,OpenPlay,RightFoot,LayOff,a
-690171,31191,14,2,2026-08-29 11:30:00,47,491,Igor Jesus,Ola Aina,0.873,0.426,0.1072,SavedShot,OpenPlay,RightFoot,Pass,a
-693991,31211,31,4,2026-09-12 14:00:00,87,491,Igor Jesus,Morgan Gibbs-White,0.918,0.496,0.5251,Goal,OpenPlay,RightFoot,Pass,a
-696161,31227,47,5,2026-09-19 16:30:00,75,491,Igor Jesus,Morgan Gibbs-White,0.952,0.382,0.3694,BlockedShot,OpenPlay,RightFoot,Throughball,h
-696163,31227,47,5,2026-09-19 16:30:00,78,491,Igor Jesus,Neco Williams,0.895,0.459,0.0286,BlockedShot,OpenPlay,Head,Aerial,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688633,31184,6,1,2026-08-22 14:00:00,16,491,Igor Jesus,Ola Aina,0.903,0.483,0.0597,SavedShot,OpenPlay,Head,Pass,h,understat,31184
+688644,31184,6,1,2026-08-22 14:00:00,54,491,Igor Jesus,Ola Aina,0.933,0.53,0.1359,MissedShots,SetPiece,Head,Cross,h,understat,31184
+688651,31184,6,1,2026-08-22 14:00:00,73,491,Igor Jesus,James McAtee,0.918,0.455,0.0825,BlockedShot,FromCorner,Head,Cross,h,understat,31184
+690161,31191,14,2,2026-08-29 11:30:00,10,491,Igor Jesus,Dan Ndoye,0.977,0.511,0.8411,BlockedShot,OpenPlay,RightFoot,HeadPass,a,understat,31191
+690162,31191,14,2,2026-08-29 11:30:00,15,491,Igor Jesus,Dan Ndoye,0.893,0.351,0.094,BlockedShot,OpenPlay,RightFoot,LayOff,a,understat,31191
+690171,31191,14,2,2026-08-29 11:30:00,47,491,Igor Jesus,Ola Aina,0.873,0.426,0.1072,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31191
+693991,31211,31,4,2026-09-12 14:00:00,87,491,Igor Jesus,Morgan Gibbs-White,0.918,0.496,0.5251,Goal,OpenPlay,RightFoot,Pass,a,understat,31211
+696161,31227,47,5,2026-09-19 16:30:00,75,491,Igor Jesus,Morgan Gibbs-White,0.952,0.382,0.3694,BlockedShot,OpenPlay,RightFoot,Throughball,h,understat,31227
+696163,31227,47,5,2026-09-19 16:30:00,78,491,Igor Jesus,Neco Williams,0.895,0.459,0.0286,BlockedShot,OpenPlay,Head,Aerial,h,understat,31227
+9687823,,102,11,2026-11-21,54,491,Igor Jesus,,21.5,75.3,0.0155,shot,assisted,right-foot,,a,sofascore,16363655
+9688002,,102,11,2026-11-21,60,491,Igor Jesus,,30.0,66.4,0.0129,shot,assisted,right-foot,,a,sofascore,16363655
+9688611,,102,11,2026-11-21,81,491,Igor Jesus,,2.4,50.3,0.5165,shot,corner,head,,a,sofascore,16363655
+9688682,,102,11,2026-11-21,88,491,Igor Jesus,,13.6,44.6,0.0562,shot,regular,right-foot,,a,sofascore,16363655
+9688845,,102,11,2026-11-21,90,491,Igor Jesus,,18.4,56.2,0.017,shot,set-piece,right-foot,,a,sofascore,16363655
+9783675,,119,12,2026-11-27,5,491,Igor Jesus,,13.0,46.2,0.0809,shot,assisted,right-foot,,h,sofascore,16363673
+9913745,,139,14,2026-12-05,50,491,Igor Jesus,,18.4,49.1,0.1653,shot,fast-break,left-foot,,h,sofascore,16363707
+9913864,,139,14,2026-12-05,64,491,Igor Jesus,,24.0,48.1,0.0216,shot,assisted,right-foot,,h,sofascore,16363707

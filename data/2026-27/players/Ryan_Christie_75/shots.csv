@@ -1,9 +1,14 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-696420,31228,49,5,2026-09-20 13:00:00,18,75,Christie,Alex Scott,0.959,0.682,0.0099,MissedShots,FromCorner,Head,Cross,h
-696426,31228,49,5,2026-09-20 13:00:00,35,75,Christie,Alex Scott,0.88,0.349,0.0644,BlockedShot,OpenPlay,RightFoot,HeadPass,h
-696428,31228,49,5,2026-09-20 13:00:00,52,75,Christie,Rayan,0.959,0.467,0.593,MissedShots,OpenPlay,LeftFoot,Cross,h
-696429,31228,49,5,2026-09-20 13:00:00,54,75,Christie,Alex Scott,0.83,0.715,0.0292,MissedShots,OpenPlay,LeftFoot,Pass,h
-697348,31232,53,6,2026-10-10 14:00:00,35,75,Christie,,0.713,0.606,0.0083,SavedShot,OpenPlay,LeftFoot,Rebound,a
-699572,31246,61,7,2026-10-18 13:00:00,51,75,Christie,Adrien Truffert,0.869,0.515,0.1196,BlockedShot,OpenPlay,RightFoot,Cross,h
-699574,31246,61,7,2026-10-18 13:00:00,56,75,Christie,Evanilson,0.878,0.601,0.0893,BlockedShot,OpenPlay,LeftFoot,None,h
-699577,31246,61,7,2026-10-18 13:00:00,61,75,Christie,Lewis Cook,0.941,0.652,0.0135,MissedShots,FromCorner,Head,Cross,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+696420,31228,49,5,2026-09-20 13:00:00,18,75,Christie,Alex Scott,0.959,0.682,0.0099,MissedShots,FromCorner,Head,Cross,h,understat,31228
+696426,31228,49,5,2026-09-20 13:00:00,35,75,Christie,Alex Scott,0.88,0.349,0.0644,BlockedShot,OpenPlay,RightFoot,HeadPass,h,understat,31228
+696428,31228,49,5,2026-09-20 13:00:00,52,75,Christie,Rayan,0.959,0.467,0.593,MissedShots,OpenPlay,LeftFoot,Cross,h,understat,31228
+696429,31228,49,5,2026-09-20 13:00:00,54,75,Christie,Alex Scott,0.83,0.715,0.0292,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31228
+697348,31232,53,6,2026-10-10 14:00:00,35,75,Christie,,0.713,0.606,0.0083,SavedShot,OpenPlay,LeftFoot,Rebound,a,understat,31232
+699572,31246,61,7,2026-10-18 13:00:00,51,75,Christie,Adrien Truffert,0.869,0.515,0.1196,BlockedShot,OpenPlay,RightFoot,Cross,h,understat,31246
+699574,31246,61,7,2026-10-18 13:00:00,56,75,Christie,Evanilson,0.878,0.601,0.0893,BlockedShot,OpenPlay,LeftFoot,None,h,understat,31246
+699577,31246,61,7,2026-10-18 13:00:00,61,75,Christie,Lewis Cook,0.941,0.652,0.0135,MissedShots,FromCorner,Head,Cross,h,understat,31246
+9337394,,82,9,2026-10-31,17,75,Christie,,19.3,53.3,0.0745,shot,regular,left-foot,,h,sofascore,16363902
+9483797,,96,10,2026-11-08,18,75,Christie,,3.9,61.2,0.0426,shot,corner,head,,a,sofascore,16363916
+9483972,,96,10,2026-11-08,25,75,Christie,,23.9,47.1,0.0306,shot,assisted,left-foot,,a,sofascore,16363916
+9484630,,96,10,2026-11-08,46,75,Christie,,10.1,36.6,0.0576,shot,regular,left-foot,,a,sofascore,16363916
+9687732,,102,11,2026-11-21,49,75,Christie,,18.7,46.8,0.0416,shot,assisted,left-foot,,h,sofascore,16363655

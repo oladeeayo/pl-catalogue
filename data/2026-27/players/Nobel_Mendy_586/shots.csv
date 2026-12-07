@@ -1,6 +1,9 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688546,31181,4,1,2026-08-22 11:30:00,37,586,Mendy,Regan Slater,0.948,0.503,0.5256,Goal,SetPiece,Head,Cross,h
-690392,31192,13,2,2026-08-29 14:00:00,49,586,Mendy,,0.732,0.533,0.011,SavedShot,OpenPlay,LeftFoot,Aerial,a
-692566,31207,25,3,2026-09-05 16:30:00,6,586,Mendy,,0.484,0.72,0.0098,SavedShot,OpenPlay,LeftFoot,BallRecovery,h
-692570,31207,25,3,2026-09-05 16:30:00,18,586,Mendy,Mohamed Belloumi,0.728,0.682,0.0137,MissedShots,OpenPlay,LeftFoot,Pass,h
-697969,31237,56,6,2026-10-11 13:00:00,43,586,Mendy,Sorba Thomas,0.957,0.517,0.4957,MissedShots,FromCorner,Head,Cross,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688546,31181,4,1,2026-08-22 11:30:00,37,586,Mendy,Regan Slater,0.948,0.503,0.5256,Goal,SetPiece,Head,Cross,h,understat,31181
+690392,31192,13,2,2026-08-29 14:00:00,49,586,Mendy,,0.732,0.533,0.011,SavedShot,OpenPlay,LeftFoot,Aerial,a,understat,31192
+692566,31207,25,3,2026-09-05 16:30:00,6,586,Mendy,,0.484,0.72,0.0098,SavedShot,OpenPlay,LeftFoot,BallRecovery,h,understat,31207
+692570,31207,25,3,2026-09-05 16:30:00,18,586,Mendy,Mohamed Belloumi,0.728,0.682,0.0137,MissedShots,OpenPlay,LeftFoot,Pass,h,understat,31207
+697969,31237,56,6,2026-10-11 13:00:00,43,586,Mendy,Sorba Thomas,0.957,0.517,0.4957,MissedShots,FromCorner,Head,Cross,h,understat,31237
+9701115,,106,11,2026-11-22,23,586,Mendy,,10.5,39.9,0.0181,shot,set-piece,head,,h,sofascore,16363659
+9701203,,106,11,2026-11-22,28,586,Mendy,,8.9,30.5,0.0206,shot,throw-in-set-piece,left-foot,,h,sofascore,16363659
+9875282,,126,13,2026-12-02,40,586,Mendy,,8.8,55.3,0.0433,shot,corner,head,,h,sofascore,16363685

@@ -1,22 +1,36 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-690422,31193,12,2,2026-08-29 14:00:00,78,79,Evanilson,,0.857,0.579,0.1356,BlockedShot,OpenPlay,LeftFoot,Rebound,h
-690423,31193,12,2,2026-08-29 14:00:00,79,79,Evanilson,James Hill,0.961,0.503,0.0617,BlockedShot,FromCorner,Head,CornerAwarded,h
-690424,31193,12,2,2026-08-29 14:00:00,79,79,Evanilson,Marcus Tavernier,0.962,0.425,0.0511,MissedShots,FromCorner,Head,Aerial,h
-692054,31201,27,3,2026-09-05 11:30:00,11,79,Evanilson,,0.846,0.509,0.3753,MissedShots,OpenPlay,LeftFoot,BallRecovery,a
-692057,31201,27,3,2026-09-05 11:30:00,16,79,Evanilson,,0.94,0.325,0.0737,BlockedShot,OpenPlay,RightFoot,None,a
-692068,31201,27,3,2026-09-05 11:30:00,51,79,Evanilson,,0.917,0.299,0.0632,MissedShots,OpenPlay,RightFoot,None,a
-696419,31228,49,5,2026-09-20 13:00:00,17,79,Evanilson,Marcus Tavernier,0.943,0.582,0.114,SavedShot,OpenPlay,LeftFoot,Cross,h
-696433,31228,49,5,2026-09-20 13:00:00,67,79,Evanilson,Tyler Adams,0.84,0.66,0.0451,SavedShot,OpenPlay,RightFoot,Pass,h
-697353,31232,53,6,2026-10-10 14:00:00,50,79,Evanilson,,0.975,0.498,0.7915,Goal,FromCorner,RightFoot,None,a
-697354,31232,53,6,2026-10-10 14:00:00,60,79,Evanilson,Ben Doak,0.767,0.587,0.0259,MissedShots,OpenPlay,LeftFoot,Pass,a
-697357,31232,53,6,2026-10-10 14:00:00,84,79,Evanilson,Ben Doak,0.885,0.436,0.0357,MissedShots,OpenPlay,Head,Aerial,a
-699556,31246,61,7,2026-10-18 13:00:00,1,79,Evanilson,Lewis Cook,0.753,0.462,0.0238,BlockedShot,OpenPlay,LeftFoot,Pass,h
-699564,31246,61,7,2026-10-18 13:00:00,32,79,Evanilson,James Hill,0.892,0.391,0.1165,BlockedShot,OpenPlay,RightFoot,Pass,h
-699568,31246,61,7,2026-10-18 13:00:00,45,79,Evanilson,Marcus Tavernier,0.859,0.82,0.113,MissedShots,OpenPlay,LeftFoot,Throughball,h
-699570,31246,61,7,2026-10-18 13:00:00,47,79,Evanilson,,0.888,0.593,0.6311,Goal,OpenPlay,LeftFoot,TakeOn,h
-699571,31246,61,7,2026-10-18 13:00:00,51,79,Evanilson,Adam Smith,0.949,0.57,0.0664,MissedShots,OpenPlay,Head,Aerial,h
-699578,31246,61,7,2026-10-18 13:00:00,68,79,Evanilson,,0.904,0.442,0.1193,MissedShots,OpenPlay,RightFoot,None,h
-701144,31256,79,8,2026-10-25 14:00:00,3,79,Evanilson,Marcus Tavernier,0.859,0.509,0.0204,MissedShots,OpenPlay,Head,CornerAwarded,a
-701148,31256,79,8,2026-10-25 14:00:00,28,79,Evanilson,Justin Kluivert,0.924,0.526,0.1264,MissedShots,OpenPlay,Head,Cross,a
-701154,31256,79,8,2026-10-25 14:00:00,53,79,Evanilson,Tyler Adams,0.922,0.696,0.0952,MissedShots,OpenPlay,LeftFoot,Chipped,a
-701159,31256,79,8,2026-10-25 14:00:00,70,79,Evanilson,Lewis Cook,0.923,0.188,0.3942,Goal,OpenPlay,RightFoot,TakeOn,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+690422,31193,12,2,2026-08-29 14:00:00,78,79,Evanilson,,0.857,0.579,0.1356,BlockedShot,OpenPlay,LeftFoot,Rebound,h,understat,31193
+690423,31193,12,2,2026-08-29 14:00:00,79,79,Evanilson,James Hill,0.961,0.503,0.0617,BlockedShot,FromCorner,Head,CornerAwarded,h,understat,31193
+690424,31193,12,2,2026-08-29 14:00:00,79,79,Evanilson,Marcus Tavernier,0.962,0.425,0.0511,MissedShots,FromCorner,Head,Aerial,h,understat,31193
+692054,31201,27,3,2026-09-05 11:30:00,11,79,Evanilson,,0.846,0.509,0.3753,MissedShots,OpenPlay,LeftFoot,BallRecovery,a,understat,31201
+692057,31201,27,3,2026-09-05 11:30:00,16,79,Evanilson,,0.94,0.325,0.0737,BlockedShot,OpenPlay,RightFoot,None,a,understat,31201
+692068,31201,27,3,2026-09-05 11:30:00,51,79,Evanilson,,0.917,0.299,0.0632,MissedShots,OpenPlay,RightFoot,None,a,understat,31201
+696419,31228,49,5,2026-09-20 13:00:00,17,79,Evanilson,Marcus Tavernier,0.943,0.582,0.114,SavedShot,OpenPlay,LeftFoot,Cross,h,understat,31228
+696433,31228,49,5,2026-09-20 13:00:00,67,79,Evanilson,Tyler Adams,0.84,0.66,0.0451,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31228
+697353,31232,53,6,2026-10-10 14:00:00,50,79,Evanilson,,0.975,0.498,0.7915,Goal,FromCorner,RightFoot,None,a,understat,31232
+697354,31232,53,6,2026-10-10 14:00:00,60,79,Evanilson,Ben Doak,0.767,0.587,0.0259,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31232
+697357,31232,53,6,2026-10-10 14:00:00,84,79,Evanilson,Ben Doak,0.885,0.436,0.0357,MissedShots,OpenPlay,Head,Aerial,a,understat,31232
+699556,31246,61,7,2026-10-18 13:00:00,1,79,Evanilson,Lewis Cook,0.753,0.462,0.0238,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31246
+699564,31246,61,7,2026-10-18 13:00:00,32,79,Evanilson,James Hill,0.892,0.391,0.1165,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31246
+699568,31246,61,7,2026-10-18 13:00:00,45,79,Evanilson,Marcus Tavernier,0.859,0.82,0.113,MissedShots,OpenPlay,LeftFoot,Throughball,h,understat,31246
+699570,31246,61,7,2026-10-18 13:00:00,47,79,Evanilson,,0.888,0.593,0.6311,Goal,OpenPlay,LeftFoot,TakeOn,h,understat,31246
+699571,31246,61,7,2026-10-18 13:00:00,51,79,Evanilson,Adam Smith,0.949,0.57,0.0664,MissedShots,OpenPlay,Head,Aerial,h,understat,31246
+699578,31246,61,7,2026-10-18 13:00:00,68,79,Evanilson,,0.904,0.442,0.1193,MissedShots,OpenPlay,RightFoot,None,h,understat,31246
+701144,31256,79,8,2026-10-25 14:00:00,3,79,Evanilson,Marcus Tavernier,0.859,0.509,0.0204,MissedShots,OpenPlay,Head,CornerAwarded,a,understat,31256
+701148,31256,79,8,2026-10-25 14:00:00,28,79,Evanilson,Justin Kluivert,0.924,0.526,0.1264,MissedShots,OpenPlay,Head,Cross,a,understat,31256
+701154,31256,79,8,2026-10-25 14:00:00,53,79,Evanilson,Tyler Adams,0.922,0.696,0.0952,MissedShots,OpenPlay,LeftFoot,Chipped,a,understat,31256
+701159,31256,79,8,2026-10-25 14:00:00,70,79,Evanilson,Lewis Cook,0.923,0.188,0.3942,Goal,OpenPlay,RightFoot,TakeOn,a,understat,31256
+9337818,,82,9,2026-10-31,31,79,Evanilson,,8.3,50.4,0.489,shot,assisted,right-foot,,h,sofascore,16363902
+9483571,,96,10,2026-11-08,5,79,Evanilson,,3.7,57.3,0.6359,shot,regular,right-foot,,a,sofascore,16363916
+9484143,,96,10,2026-11-08,37,79,Evanilson,,19.5,52.3,0.0316,shot,assisted,right-foot,,a,sofascore,16363916
+9484727,,96,10,2026-11-08,56,79,Evanilson,,21.1,49.2,0.0342,shot,regular,right-foot,,a,sofascore,16363916
+9484767,,96,10,2026-11-08,59,79,Evanilson,,5.1,37.3,0.1491,shot,set-piece,right-foot,,a,sofascore,16363916
+9686273,,102,11,2026-11-21,3,79,Evanilson,,7.9,67.8,0.0444,shot,assisted,right-foot,,h,sofascore,16363655
+9686377,,102,11,2026-11-21,9,79,Evanilson,,4.2,60.9,0.1348,shot,regular,right-foot,,h,sofascore,16363655
+9686520,,102,11,2026-11-21,10,79,Evanilson,,9.5,58.3,0.2586,shot,fast-break,right-foot,,h,sofascore,16363655
+9686606,,102,11,2026-11-21,19,79,Evanilson,,11.3,41.1,0.5154,shot,assisted,left-foot,,h,sofascore,16363655
+9687247,,102,11,2026-11-21,41,79,Evanilson,,7.1,49.5,0.1659,shot,throw-in-set-piece,left-foot,,h,sofascore,16363655
+9810970,,115,12,2026-11-29,48,79,Evanilson,,13.3,41.1,0.0383,shot,throw-in-set-piece,right-foot,,a,sofascore,16363669
+9876935,,122,13,2026-12-02,78,79,Evanilson,,8.7,51.4,0.1041,shot,throw-in-set-piece,right-foot,,h,sofascore,16363678
+9910983,,132,14,2026-12-05,51,79,Evanilson,,9.7,73.8,0.0403,shot,assisted,right-foot,,h,sofascore,16363698
+9911577,,132,14,2026-12-05,76,79,Evanilson,,14.6,57.4,0.1949,shot,assisted,right-foot,,h,sofascore,16363698

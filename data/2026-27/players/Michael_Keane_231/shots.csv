@@ -1,2 +1,4 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-697967,31237,56,6,2026-10-11 13:00:00,41,231,Keane,James Garner,0.872,0.408,0.0118,BlockedShot,FromCorner,Head,Aerial,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+697967,31237,56,6,2026-10-11 13:00:00,41,231,Keane,James Garner,0.872,0.408,0.0118,BlockedShot,FromCorner,Head,Aerial,a,understat,31237
+9927004,,135,14,2026-12-06,29,231,Keane,,9.9,59.7,0.0539,shot,set-piece,right-foot,,h,sofascore,16363702
+9927308,,135,14,2026-12-06,43,231,Keane,,2.3,57.7,0.1193,shot,corner,head,,h,sofascore,16363702

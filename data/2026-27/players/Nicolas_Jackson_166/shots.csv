@@ -1,20 +1,34 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-692565,31207,25,3,2026-09-05 16:30:00,1,166,N.Jackson,Ian Maatsen,0.955,0.462,0.1132,MissedShots,OpenPlay,Head,Aerial,a
-692569,31207,25,3,2026-09-05 16:30:00,13,166,N.Jackson,Matthew Cash,0.901,0.285,0.044,BlockedShot,FromCorner,RightFoot,Pass,a
-695669,31221,48,5,2026-09-19 11:30:00,27,166,N.Jackson,Emiliano Buendía,0.816,0.539,0.0581,MissedShots,OpenPlay,RightFoot,Pass,a
-695679,31221,48,5,2026-09-19 11:30:00,52,166,N.Jackson,,0.891,0.378,0.0709,MissedShots,OpenPlay,LeftFoot,TakeOn,a
-695680,31221,48,5,2026-09-19 11:30:00,52,166,N.Jackson,Johan Manzambi,0.863,0.67,0.3174,SavedShot,OpenPlay,RightFoot,Throughball,a
-695681,31221,48,5,2026-09-19 11:30:00,55,166,N.Jackson,Matteo Ruggeri,0.725,0.651,0.0264,MissedShots,OpenPlay,RightFoot,TakeOn,a
-695682,31221,48,5,2026-09-19 11:30:00,57,166,N.Jackson,John McGinn,0.764,0.607,0.0496,BlockedShot,OpenPlay,RightFoot,Pass,a
-695684,31221,48,5,2026-09-19 11:30:00,66,166,N.Jackson,Johan Manzambi,0.846,0.411,0.1156,Goal,OpenPlay,RightFoot,TakeOn,a
-697307,31231,52,6,2026-10-10 14:00:00,8,166,N.Jackson,Johan Manzambi,0.873,0.681,0.0542,BlockedShot,OpenPlay,LeftFoot,Pass,h
-697311,31231,52,6,2026-10-10 14:00:00,11,166,N.Jackson,,0.937,0.401,0.386,Goal,OpenPlay,RightFoot,Rebound,h
-697317,31231,52,6,2026-10-10 14:00:00,46,166,N.Jackson,Johan Manzambi,0.875,0.618,0.0934,MissedShots,OpenPlay,RightFoot,Pass,h
-697319,31231,52,6,2026-10-10 14:00:00,49,166,N.Jackson,Matteo Ruggeri,0.853,0.712,0.0308,SavedShot,OpenPlay,RightFoot,Pass,h
-699260,31244,68,7,2026-10-17 16:30:00,8,166,N.Jackson,Alysson Edward,0.855,0.448,0.3566,SavedShot,OpenPlay,RightFoot,Pass,a
-699266,31244,68,7,2026-10-17 16:30:00,28,166,N.Jackson,Johan Manzambi,0.863,0.607,0.0819,BlockedShot,OpenPlay,RightFoot,Pass,a
-699278,31244,68,7,2026-10-17 16:30:00,72,166,N.Jackson,Ibrahim Mbaye,0.875,0.658,0.0989,BlockedShot,OpenPlay,RightFoot,Pass,a
-699288,31244,68,7,2026-10-17 16:30:00,93,166,N.Jackson,John McGinn,0.874,0.354,0.1088,BlockedShot,OpenPlay,RightFoot,Pass,a
-700391,31251,72,8,2026-10-24 11:30:00,5,166,N.Jackson,John McGinn,0.939,0.658,0.1233,Goal,OpenPlay,RightFoot,TakeOn,h
-700394,31251,72,8,2026-10-24 11:30:00,18,166,N.Jackson,,0.771,0.372,0.0652,MissedShots,OpenPlay,RightFoot,None,h
-700405,31251,72,8,2026-10-24 11:30:00,59,166,N.Jackson,Ibrahim Mbaye,0.845,0.457,0.0817,Goal,OpenPlay,RightFoot,Pass,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+692565,31207,25,3,2026-09-05 16:30:00,1,166,N.Jackson,Ian Maatsen,0.955,0.462,0.1132,MissedShots,OpenPlay,Head,Aerial,a,understat,31207
+692569,31207,25,3,2026-09-05 16:30:00,13,166,N.Jackson,Matthew Cash,0.901,0.285,0.044,BlockedShot,FromCorner,RightFoot,Pass,a,understat,31207
+695669,31221,48,5,2026-09-19 11:30:00,27,166,N.Jackson,Emiliano Buendía,0.816,0.539,0.0581,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31221
+695679,31221,48,5,2026-09-19 11:30:00,52,166,N.Jackson,,0.891,0.378,0.0709,MissedShots,OpenPlay,LeftFoot,TakeOn,a,understat,31221
+695680,31221,48,5,2026-09-19 11:30:00,52,166,N.Jackson,Johan Manzambi,0.863,0.67,0.3174,SavedShot,OpenPlay,RightFoot,Throughball,a,understat,31221
+695681,31221,48,5,2026-09-19 11:30:00,55,166,N.Jackson,Matteo Ruggeri,0.725,0.651,0.0264,MissedShots,OpenPlay,RightFoot,TakeOn,a,understat,31221
+695682,31221,48,5,2026-09-19 11:30:00,57,166,N.Jackson,John McGinn,0.764,0.607,0.0496,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31221
+695684,31221,48,5,2026-09-19 11:30:00,66,166,N.Jackson,Johan Manzambi,0.846,0.411,0.1156,Goal,OpenPlay,RightFoot,TakeOn,a,understat,31221
+697307,31231,52,6,2026-10-10 14:00:00,8,166,N.Jackson,Johan Manzambi,0.873,0.681,0.0542,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31231
+697311,31231,52,6,2026-10-10 14:00:00,11,166,N.Jackson,,0.937,0.401,0.386,Goal,OpenPlay,RightFoot,Rebound,h,understat,31231
+697317,31231,52,6,2026-10-10 14:00:00,46,166,N.Jackson,Johan Manzambi,0.875,0.618,0.0934,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31231
+697319,31231,52,6,2026-10-10 14:00:00,49,166,N.Jackson,Matteo Ruggeri,0.853,0.712,0.0308,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31231
+699260,31244,68,7,2026-10-17 16:30:00,8,166,N.Jackson,Alysson Edward,0.855,0.448,0.3566,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31244
+699266,31244,68,7,2026-10-17 16:30:00,28,166,N.Jackson,Johan Manzambi,0.863,0.607,0.0819,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31244
+699278,31244,68,7,2026-10-17 16:30:00,72,166,N.Jackson,Ibrahim Mbaye,0.875,0.658,0.0989,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31244
+699288,31244,68,7,2026-10-17 16:30:00,93,166,N.Jackson,John McGinn,0.874,0.354,0.1088,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31244
+700391,31251,72,8,2026-10-24 11:30:00,5,166,N.Jackson,John McGinn,0.939,0.658,0.1233,Goal,OpenPlay,RightFoot,TakeOn,h,understat,31251
+700394,31251,72,8,2026-10-24 11:30:00,18,166,N.Jackson,,0.771,0.372,0.0652,MissedShots,OpenPlay,RightFoot,None,h,understat,31251
+700405,31251,72,8,2026-10-24 11:30:00,59,166,N.Jackson,Ibrahim Mbaye,0.845,0.457,0.0817,Goal,OpenPlay,RightFoot,Pass,h,understat,31251
+9344612,,81,9,2026-10-31,39,166,N.Jackson,,8.6,43.4,0.2889,shot,assisted,right-foot,,h,sofascore,16363901
+9345011,,81,9,2026-10-31,49,166,N.Jackson,,15.6,32.7,0.0375,shot,assisted,right-foot,,h,sofascore,16363901
+9486410,,98,10,2026-11-08,4,166,N.Jackson,,2.7,51.3,0.8831,shot,set-piece,right-foot,,a,sofascore,16363918
+9488006,,98,10,2026-11-08,53,166,N.Jackson,,2.7,49.2,0.4125,shot,set-piece,left-foot,,a,sofascore,16363918
+9687953,,101,11,2026-11-21,59,166,N.Jackson,,15.0,42.7,0.099,shot,regular,right-foot,,h,sofascore,16363654
+9795263,,116,12,2026-11-28,6,166,N.Jackson,,19.2,65.4,0.0374,shot,assisted,right-foot,,a,sofascore,16363670
+9796042,,116,12,2026-11-28,45,166,N.Jackson,,14.4,40.9,0.2348,shot,fast-break,left-foot,,a,sofascore,16363670
+9796338,,116,12,2026-11-28,47,166,N.Jackson,,20.1,51.1,0.0351,shot,assisted,right-foot,,a,sofascore,16363670
+9875659,,121,13,2026-12-02,19,166,N.Jackson,,13.6,62.2,0.0845,shot,assisted,right-foot,,h,sofascore,16363676
+9875878,,121,13,2026-12-02,37,166,N.Jackson,,13.4,51.4,0.0549,shot,assisted,right-foot,,h,sofascore,16363676
+9876770,,121,13,2026-12-02,60,166,N.Jackson,,19.2,65.4,0.0365,shot,assisted,left-foot,,h,sofascore,16363676
+9910059,,131,14,2026-12-05,19,166,N.Jackson,,24.6,46.3,0.022,shot,assisted,right-foot,,h,sofascore,16363695
+9910119,,131,14,2026-12-05,23,166,N.Jackson,,11.6,64.0,0.0384,shot,throw-in-set-piece,right-foot,,h,sofascore,16363695
+9910991,,131,14,2026-12-05,51,166,N.Jackson,,7.4,44.0,0.1099,shot,regular,left-foot,,h,sofascore,16363695

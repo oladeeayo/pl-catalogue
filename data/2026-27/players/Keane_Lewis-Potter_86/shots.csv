@@ -1,13 +1,29 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688732,31185,2,1,2026-08-22 16:30:00,3,86,Lewis-Potter,Mathias Jensen,0.811,0.448,0.0339,BlockedShot,FromCorner,RightFoot,Cross,h
-688736,31185,2,1,2026-08-22 16:30:00,11,86,Lewis-Potter,Mamadou Sangaré,0.925,0.494,0.5438,Goal,OpenPlay,RightFoot,Pass,h
-691095,31197,17,2,2026-08-30 13:00:00,8,86,Lewis-Potter,Jaidon Anthony,0.697,0.654,0.0111,BlockedShot,OpenPlay,RightFoot,Pass,a
-692402,31205,22,3,2026-09-05 14:00:00,4,86,Lewis-Potter,Mikkel Damsgaard,0.918,0.5,0.3594,BlockedShot,FromCorner,LeftFoot,Cross,h
-692407,31205,22,3,2026-09-05 14:00:00,48,86,Lewis-Potter,,0.741,0.521,0.016,MissedShots,FromCorner,RightFoot,None,h
-692416,31205,22,3,2026-09-05 14:00:00,67,86,Lewis-Potter,,0.878,0.565,0.0548,MissedShots,OpenPlay,RightFoot,Aerial,h
-693939,31210,32,4,2026-09-12 14:00:00,2,86,Lewis-Potter,Vitaly Janelt,0.867,0.718,0.0379,MissedShots,OpenPlay,RightFoot,Pass,a
-695606,31220,41,5,2026-09-18 19:00:00,22,86,Lewis-Potter,,0.853,0.358,0.0539,BlockedShot,OpenPlay,RightFoot,None,h
-695613,31220,41,5,2026-09-18 19:00:00,42,86,Lewis-Potter,Jaidon Anthony,0.858,0.69,0.0402,SavedShot,OpenPlay,RightFoot,Pass,h
-697322,31231,52,6,2026-10-10 14:00:00,49,86,Lewis-Potter,El Hadji Malick Diouf,0.849,0.702,0.0346,BlockedShot,OpenPlay,RightFoot,Pass,a
-699003,31242,62,7,2026-10-17 14:00:00,43,86,Lewis-Potter,Thiago,0.903,0.532,0.2599,Goal,OpenPlay,Head,Chipped,h
-699020,31242,62,7,2026-10-17 14:00:00,76,86,Lewis-Potter,Michael Kayode,0.857,0.489,0.0261,MissedShots,OpenPlay,Head,Cross,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688732,31185,2,1,2026-08-22 16:30:00,3,86,Lewis-Potter,Mathias Jensen,0.811,0.448,0.0339,BlockedShot,FromCorner,RightFoot,Cross,h,understat,31185
+688736,31185,2,1,2026-08-22 16:30:00,11,86,Lewis-Potter,Mamadou Sangaré,0.925,0.494,0.5438,Goal,OpenPlay,RightFoot,Pass,h,understat,31185
+691095,31197,17,2,2026-08-30 13:00:00,8,86,Lewis-Potter,Jaidon Anthony,0.697,0.654,0.0111,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31197
+692402,31205,22,3,2026-09-05 14:00:00,4,86,Lewis-Potter,Mikkel Damsgaard,0.918,0.5,0.3594,BlockedShot,FromCorner,LeftFoot,Cross,h,understat,31205
+692407,31205,22,3,2026-09-05 14:00:00,48,86,Lewis-Potter,,0.741,0.521,0.016,MissedShots,FromCorner,RightFoot,None,h,understat,31205
+692416,31205,22,3,2026-09-05 14:00:00,67,86,Lewis-Potter,,0.878,0.565,0.0548,MissedShots,OpenPlay,RightFoot,Aerial,h,understat,31205
+693939,31210,32,4,2026-09-12 14:00:00,2,86,Lewis-Potter,Vitaly Janelt,0.867,0.718,0.0379,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31210
+695606,31220,41,5,2026-09-18 19:00:00,22,86,Lewis-Potter,,0.853,0.358,0.0539,BlockedShot,OpenPlay,RightFoot,None,h,understat,31220
+695613,31220,41,5,2026-09-18 19:00:00,42,86,Lewis-Potter,Jaidon Anthony,0.858,0.69,0.0402,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31220
+697322,31231,52,6,2026-10-10 14:00:00,49,86,Lewis-Potter,El Hadji Malick Diouf,0.849,0.702,0.0346,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31231
+699003,31242,62,7,2026-10-17 14:00:00,43,86,Lewis-Potter,Thiago,0.903,0.532,0.2599,Goal,OpenPlay,Head,Chipped,h,understat,31242
+699020,31242,62,7,2026-10-17 14:00:00,76,86,Lewis-Potter,Michael Kayode,0.857,0.489,0.0261,MissedShots,OpenPlay,Head,Cross,h,understat,31242
+9483727,,92,10,2026-11-08,13,86,Lewis-Potter,,28.8,43.4,0.0124,shot,assisted,right-foot,,a,sofascore,16363912
+9722981,,103,11,2026-11-23,23,86,Lewis-Potter,,14.4,44.7,0.2222,shot,assisted,right-foot,,h,sofascore,16363656
+9723279,,103,11,2026-11-23,25,86,Lewis-Potter,,14.5,47.0,0.1148,shot,set-piece,left-foot,,h,sofascore,16363656
+9723274,,103,11,2026-11-23,26,86,Lewis-Potter,,12.6,45.2,0.1655,shot,set-piece,left-foot,,h,sofascore,16363656
+9723304,,103,11,2026-11-23,31,86,Lewis-Potter,,10.2,51.3,0.0577,shot,assisted,head,,h,sofascore,16363656
+9723472,,103,11,2026-11-23,42,86,Lewis-Potter,,23.1,38.5,0.0602,shot,free-kick,right-foot,,h,sofascore,16363656
+9723661,,103,11,2026-11-23,45,86,Lewis-Potter,,3.2,58.1,0.1036,shot,corner,head,,h,sofascore,16363656
+9723917,,103,11,2026-11-23,46,86,Lewis-Potter,,10.9,39.4,0.076,shot,assisted,right-foot,,h,sofascore,16363656
+9793505,,118,12,2026-11-28,62,86,Lewis-Potter,,7.5,63.1,0.0111,shot,corner,head,,a,sofascore,16363672
+9794043,,118,12,2026-11-28,81,86,Lewis-Potter,,11.4,35.0,0.0209,shot,corner,right-foot,,a,sofascore,16363672
+9875469,,123,13,2026-12-02,12,86,Lewis-Potter,,27.9,35.8,0.0198,shot,throw-in-set-piece,right-foot,,h,sofascore,16363679
+9875889,,123,13,2026-12-02,42,86,Lewis-Potter,,8.3,36.0,0.1281,shot,assisted,right-foot,,h,sofascore,16363679
+9876571,,123,13,2026-12-02,50,86,Lewis-Potter,,11.3,30.5,0.0439,shot,assisted,right-foot,,h,sofascore,16363679
+9915276,,133,14,2026-12-05,36,86,Lewis-Potter,,3.0,69.3,0.0054,shot,corner,head,,h,sofascore,16363700
+9915289,,133,14,2026-12-05,41,86,Lewis-Potter,,4.5,59.4,0.0739,shot,corner,head,,h,sofascore,16363700
+9915649,,133,14,2026-12-05,53,86,Lewis-Potter,,9.3,36.1,0.1165,shot,assisted,right-foot,,h,sofascore,16363700

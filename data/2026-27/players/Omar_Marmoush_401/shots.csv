@@ -1,14 +1,25 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-690575,31194,15,2,2026-08-29 16:30:00,32,401,Marmoush,Andrew Robertson,0.967,0.662,0.0353,MissedShots,FromCorner,RightFoot,Cross,h
-690584,31194,15,2,2026-08-29 16:30:00,59,401,Marmoush,,0.67,0.481,0.0108,MissedShots,OpenPlay,RightFoot,GoodSkill,h
-690593,31194,15,2,2026-08-29 16:30:00,86,401,Marmoush,Mateus Fernandes,0.907,0.599,0.0629,SavedShot,OpenPlay,LeftFoot,Cross,h
-692344,31203,28,3,2026-09-05 14:00:00,16,401,Marmoush,Pedro Porro,0.834,0.398,0.3392,MissedShots,OpenPlay,RightFoot,Chipped,a
-692353,31203,28,3,2026-09-05 14:00:00,53,401,Marmoush,,0.789,0.577,0.098,BlockedShot,DirectFreekick,RightFoot,Standard,a
-692358,31203,28,3,2026-09-05 14:00:00,70,401,Marmoush,Antonín Kinsky,0.84,0.705,0.0461,MissedShots,OpenPlay,RightFoot,Pass,a
-694164,31215,37,4,2026-09-12 16:30:00,9,401,Marmoush,Sávio,0.716,0.442,0.0157,BlockedShot,OpenPlay,RightFoot,Pass,h
-695686,31221,48,5,2026-09-19 11:30:00,74,401,Marmoush,Sávio,0.816,0.656,0.041,BlockedShot,OpenPlay,RightFoot,Pass,h
-700143,31249,70,7,2026-10-19 19:00:00,53,401,Marmoush,,0.855,0.758,0.0223,SavedShot,OpenPlay,RightFoot,None,h
-700145,31249,70,7,2026-10-19 19:00:00,57,401,Marmoush,Andrew Robertson,0.808,0.647,0.0346,Goal,OpenPlay,RightFoot,Pass,h
-700828,31255,73,8,2026-10-24 16:30:00,28,401,Marmoush,Andrew Robertson,0.888,0.543,0.3883,SavedShot,OpenPlay,RightFoot,Pass,a
-700832,31255,73,8,2026-10-24 16:30:00,37,401,Marmoush,Sandro Tonali,0.805,0.521,0.0517,BlockedShot,OpenPlay,RightFoot,Pass,a
-700834,31255,73,8,2026-10-24 16:30:00,41,401,Marmoush,Mateus Fernandes,0.843,0.463,0.0245,MissedShots,OpenPlay,Head,Chipped,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+690575,31194,15,2,2026-08-29 16:30:00,32,401,Marmoush,Andrew Robertson,0.967,0.662,0.0353,MissedShots,FromCorner,RightFoot,Cross,h,understat,31194
+690584,31194,15,2,2026-08-29 16:30:00,59,401,Marmoush,,0.67,0.481,0.0108,MissedShots,OpenPlay,RightFoot,GoodSkill,h,understat,31194
+690593,31194,15,2,2026-08-29 16:30:00,86,401,Marmoush,Mateus Fernandes,0.907,0.599,0.0629,SavedShot,OpenPlay,LeftFoot,Cross,h,understat,31194
+692344,31203,28,3,2026-09-05 14:00:00,16,401,Marmoush,Pedro Porro,0.834,0.398,0.3392,MissedShots,OpenPlay,RightFoot,Chipped,a,understat,31203
+692353,31203,28,3,2026-09-05 14:00:00,53,401,Marmoush,,0.789,0.577,0.098,BlockedShot,DirectFreekick,RightFoot,Standard,a,understat,31203
+692358,31203,28,3,2026-09-05 14:00:00,70,401,Marmoush,Antonín Kinsky,0.84,0.705,0.0461,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31203
+694164,31215,37,4,2026-09-12 16:30:00,9,401,Marmoush,Sávio,0.716,0.442,0.0157,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31215
+695686,31221,48,5,2026-09-19 11:30:00,74,401,Marmoush,Sávio,0.816,0.656,0.041,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31221
+700143,31249,70,7,2026-10-19 19:00:00,53,401,Marmoush,,0.855,0.758,0.0223,SavedShot,OpenPlay,RightFoot,None,h,understat,31249
+700145,31249,70,7,2026-10-19 19:00:00,57,401,Marmoush,Andrew Robertson,0.808,0.647,0.0346,Goal,OpenPlay,RightFoot,Pass,h,understat,31249
+700828,31255,73,8,2026-10-24 16:30:00,28,401,Marmoush,Andrew Robertson,0.888,0.543,0.3883,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31255
+700832,31255,73,8,2026-10-24 16:30:00,37,401,Marmoush,Sandro Tonali,0.805,0.521,0.0517,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31255
+700834,31255,73,8,2026-10-24 16:30:00,41,401,Marmoush,Mateus Fernandes,0.843,0.463,0.0245,MissedShots,OpenPlay,Head,Chipped,a,understat,31255
+9341378,,90,9,2026-10-31,41,401,Marmoush,,24.8,48.1,0.0299,shot,assisted,right-foot,,h,sofascore,16363910
+9342096,,90,9,2026-10-31,50,401,Marmoush,,10.5,44.0,0.0612,shot,assisted,head,,h,sofascore,16363910
+9342176,,90,9,2026-10-31,58,401,Marmoush,,25.1,55.8,0.0188,shot,assisted,right-foot,,h,sofascore,16363910
+9342466,,90,9,2026-10-31,68,401,Marmoush,,3.1,64.7,0.0296,shot,assisted,right-foot,,h,sofascore,16363910
+9463832,,97,10,2026-11-07,25,401,Marmoush,,15.3,47.4,0.1356,shot,fast-break,right-foot,,a,sofascore,16363917
+9464013,,97,10,2026-11-07,33,401,Marmoush,,6.4,39.1,0.0266,shot,corner,head,,a,sofascore,16363917
+9688324,,110,11,2026-11-21,72,401,Marmoush,,13.2,37.0,0.0428,shot,assisted,right-foot,,h,sofascore,16363663
+9810027,,120,12,2026-11-29,22,401,Marmoush,,19.7,28.0,0.0191,shot,assisted,right-foot,,a,sofascore,16363675
+9893354,,130,13,2026-12-03,14,401,Marmoush,,12.8,55.8,0.0538,shot,assisted,right-foot,,h,sofascore,16363693
+9893469,,130,13,2026-12-03,27,401,Marmoush,,20.7,68.9,0.014,shot,assisted,right-foot,,h,sofascore,16363693
+9893533,,130,13,2026-12-03,34,401,Marmoush,,4.8,67.7,0.0157,shot,corner,right-foot,,h,sofascore,16363693

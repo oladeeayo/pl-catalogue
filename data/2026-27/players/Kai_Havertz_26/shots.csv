@@ -1,15 +1,20 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-688498,31180,1,1,2026-08-21 19:00:00,14,26,Havertz,Riccardo Calafiori,0.854,0.484,0.0984,Goal,OpenPlay,LeftFoot,Pass,h
-691709,31199,20,2,2026-08-31 19:00:00,73,26,Havertz,Ben White,0.839,0.264,0.0351,SavedShot,OpenPlay,LeftFoot,Pass,a
-693058,31209,29,3,2026-09-06 15:30:00,14,26,Havertz,Martin Odegaard,0.958,0.562,0.0676,SavedShot,OpenPlay,Head,Aerial,h
-693060,31209,29,3,2026-09-06 15:30:00,19,26,Havertz,Christos Tzolis,0.849,0.514,0.0955,BlockedShot,OpenPlay,LeftFoot,Cross,h
-693065,31209,29,3,2026-09-06 15:30:00,24,26,Havertz,Declan Rice,0.823,0.334,0.0354,Goal,OpenPlay,LeftFoot,Pass,h
-694264,31216,36,4,2026-09-12 19:00:00,30,26,Havertz,Martin Odegaard,0.902,0.596,0.3808,MissedShots,OpenPlay,LeftFoot,Pass,a
-694265,31216,36,4,2026-09-12 19:00:00,32,26,Havertz,Martin Odegaard,0.877,0.558,0.0765,SavedShot,OpenPlay,LeftFoot,Aerial,a
-694276,31216,36,4,2026-09-12 19:00:00,74,26,Havertz,Bukayo Saka,0.966,0.606,0.0398,MissedShots,FromCorner,Head,Cross,a
-695956,31224,42,5,2026-09-19 14:00:00,75,26,Havertz,Bukayo Saka,0.954,0.517,0.0813,MissedShots,FromCorner,Head,Aerial,a
-695958,31224,42,5,2026-09-19 14:00:00,77,26,Havertz,Viktor Gyokeres,0.868,0.474,0.2693,SavedShot,OpenPlay,RightFoot,Chipped,a
-697105,31230,51,6,2026-10-10 11:30:00,20,26,Havertz,Noni Madueke,0.911,0.451,0.3064,SavedShot,OpenPlay,Head,Cross,h
-697111,31230,51,6,2026-10-10 11:30:00,41,26,Havertz,Noni Madueke,0.917,0.568,0.0927,MissedShots,OpenPlay,Head,Cross,h
-699897,31248,69,7,2026-10-18 15:30:00,36,26,Havertz,Declan Rice,0.929,0.482,0.067,MissedShots,SetPiece,Head,Aerial,a
-699898,31248,69,7,2026-10-18 15:30:00,40,26,Havertz,Martin Odegaard,0.958,0.342,0.0768,MissedShots,OpenPlay,RightFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+688498,31180,1,1,2026-08-21 19:00:00,14,26,Havertz,Riccardo Calafiori,0.854,0.484,0.0984,Goal,OpenPlay,LeftFoot,Pass,h,understat,31180
+691709,31199,20,2,2026-08-31 19:00:00,73,26,Havertz,Ben White,0.839,0.264,0.0351,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31199
+693058,31209,29,3,2026-09-06 15:30:00,14,26,Havertz,Martin Odegaard,0.958,0.562,0.0676,SavedShot,OpenPlay,Head,Aerial,h,understat,31209
+693060,31209,29,3,2026-09-06 15:30:00,19,26,Havertz,Christos Tzolis,0.849,0.514,0.0955,BlockedShot,OpenPlay,LeftFoot,Cross,h,understat,31209
+693065,31209,29,3,2026-09-06 15:30:00,24,26,Havertz,Declan Rice,0.823,0.334,0.0354,Goal,OpenPlay,LeftFoot,Pass,h,understat,31209
+694264,31216,36,4,2026-09-12 19:00:00,30,26,Havertz,Martin Odegaard,0.902,0.596,0.3808,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31216
+694265,31216,36,4,2026-09-12 19:00:00,32,26,Havertz,Martin Odegaard,0.877,0.558,0.0765,SavedShot,OpenPlay,LeftFoot,Aerial,a,understat,31216
+694276,31216,36,4,2026-09-12 19:00:00,74,26,Havertz,Bukayo Saka,0.966,0.606,0.0398,MissedShots,FromCorner,Head,Cross,a,understat,31216
+695956,31224,42,5,2026-09-19 14:00:00,75,26,Havertz,Bukayo Saka,0.954,0.517,0.0813,MissedShots,FromCorner,Head,Aerial,a,understat,31224
+695958,31224,42,5,2026-09-19 14:00:00,77,26,Havertz,Viktor Gyokeres,0.868,0.474,0.2693,SavedShot,OpenPlay,RightFoot,Chipped,a,understat,31224
+697105,31230,51,6,2026-10-10 11:30:00,20,26,Havertz,Noni Madueke,0.911,0.451,0.3064,SavedShot,OpenPlay,Head,Cross,h,understat,31230
+697111,31230,51,6,2026-10-10 11:30:00,41,26,Havertz,Noni Madueke,0.917,0.568,0.0927,MissedShots,OpenPlay,Head,Cross,h,understat,31230
+699897,31248,69,7,2026-10-18 15:30:00,36,26,Havertz,Declan Rice,0.929,0.482,0.067,MissedShots,SetPiece,Head,Aerial,a,understat,31248
+699898,31248,69,7,2026-10-18 15:30:00,40,26,Havertz,Martin Odegaard,0.958,0.342,0.0768,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31248
+9361187,,87,9,2026-11-01,16,26,Havertz,,3.7,44.5,0.6401,shot,assisted,left-foot,,a,sofascore,16363907
+9689661,,109,11,2026-11-21,22,26,Havertz,,14.5,36.0,0.058,shot,assisted,left-foot,,a,sofascore,16363662
+9812971,,111,12,2026-11-29,37,26,Havertz,,8.2,64.6,0.0811,shot,assisted,right-foot,,h,sofascore,16363664
+9813070,,111,12,2026-11-29,40,26,Havertz,,5.1,48.7,0.4284,shot,assisted,head,,h,sofascore,16363664
+9813971,,111,12,2026-11-29,66,26,Havertz,,8.6,65.0,0.1011,shot,assisted,right-foot,,h,sofascore,16363664

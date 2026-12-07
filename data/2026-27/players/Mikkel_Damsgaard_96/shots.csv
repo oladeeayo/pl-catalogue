@@ -1,6 +1,11 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-691098,31197,17,2,2026-08-30 13:00:00,13,96,Damsgaard,Keane Lewis-Potter,0.918,0.732,0.0429,SavedShot,OpenPlay,RightFoot,Pass,a
-691109,31197,17,2,2026-08-30 13:00:00,56,96,Damsgaard,Nathan Collins,0.9,0.416,0.0168,MissedShots,FromCorner,Head,Aerial,a
-693962,31210,32,4,2026-09-12 14:00:00,88,96,Damsgaard,Michael Kayode,0.917,0.5,0.0579,MissedShots,SetPiece,Head,Aerial,a
-695609,31220,41,5,2026-09-18 19:00:00,38,96,Damsgaard,Keane Lewis-Potter,0.761,0.627,0.0212,MissedShots,OpenPlay,RightFoot,Pass,h
-701183,31258,76,8,2026-10-25 14:00:00,62,96,Damsgaard,Jaidon Anthony,0.923,0.558,0.0871,MissedShots,OpenPlay,Head,Cross,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+691098,31197,17,2,2026-08-30 13:00:00,13,96,Damsgaard,Keane Lewis-Potter,0.918,0.732,0.0429,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31197
+691109,31197,17,2,2026-08-30 13:00:00,56,96,Damsgaard,Nathan Collins,0.9,0.416,0.0168,MissedShots,FromCorner,Head,Aerial,a,understat,31197
+693962,31210,32,4,2026-09-12 14:00:00,88,96,Damsgaard,Michael Kayode,0.917,0.5,0.0579,MissedShots,SetPiece,Head,Aerial,a,understat,31210
+695609,31220,41,5,2026-09-18 19:00:00,38,96,Damsgaard,Keane Lewis-Potter,0.761,0.627,0.0212,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31220
+701183,31258,76,8,2026-10-25 14:00:00,62,96,Damsgaard,Jaidon Anthony,0.923,0.558,0.0871,MissedShots,OpenPlay,Head,Cross,a,understat,31258
+9339590,,83,9,2026-10-31,88,96,Damsgaard,,20.0,48.8,0.042,shot,set-piece,right-foot,,h,sofascore,16363903
+9722893,,103,11,2026-11-23,15,96,Damsgaard,,14.7,35.8,0.0414,shot,fast-break,right-foot,,h,sofascore,16363656
+9723481,,103,11,2026-11-23,45,96,Damsgaard,,24.3,32.0,0.017,shot,assisted,right-foot,,h,sofascore,16363656
+9875967,,123,13,2026-12-02,45,96,Damsgaard,,14.2,56.0,0.1407,shot,assisted,right-foot,,h,sofascore,16363679
+9914998,,133,14,2026-12-05,18,96,Damsgaard,,14.5,56.6,0.0329,shot,corner,right-foot,,h,sofascore,16363700

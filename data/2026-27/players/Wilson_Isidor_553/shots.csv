@@ -1,8 +1,18 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-691049,31195,19,2,2026-08-30 13:00:00,66,553,Isidor,Granit Xhaka,0.875,0.589,0.0281,MissedShots,SetPiece,Head,Cross,h
-691051,31195,19,2,2026-08-30 13:00:00,70,553,Isidor,Enzo Le Fée,0.907,0.435,0.5389,ShotOnPost,OpenPlay,RightFoot,Pass,h
-691053,31195,19,2,2026-08-30 13:00:00,74,553,Isidor,Habib Diarra,0.908,0.496,0.4508,Goal,OpenPlay,RightFoot,Pass,h
-692417,31205,22,3,2026-09-05 14:00:00,74,553,Isidor,,0.811,0.285,0.0223,MissedShots,OpenPlay,RightFoot,None,a
-692418,31205,22,3,2026-09-05 14:00:00,78,553,Isidor,,0.762,0.436,0.0713,SavedShot,DirectFreekick,RightFoot,Standard,a
-697458,31234,60,6,2026-10-10 14:00:00,21,553,Isidor,Enzo Le Fée,0.951,0.577,0.1155,BlockedShot,OpenPlay,RightFoot,Cross,h
-697471,31234,60,6,2026-10-10 14:00:00,74,553,Isidor,Enzo Le Fée,0.805,0.476,0.0349,BlockedShot,OpenPlay,RightFoot,Cross,h
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+691049,31195,19,2,2026-08-30 13:00:00,66,553,Isidor,Granit Xhaka,0.875,0.589,0.0281,MissedShots,SetPiece,Head,Cross,h,understat,31195
+691051,31195,19,2,2026-08-30 13:00:00,70,553,Isidor,Enzo Le Fée,0.907,0.435,0.5389,ShotOnPost,OpenPlay,RightFoot,Pass,h,understat,31195
+691053,31195,19,2,2026-08-30 13:00:00,74,553,Isidor,Habib Diarra,0.908,0.496,0.4508,Goal,OpenPlay,RightFoot,Pass,h,understat,31195
+692417,31205,22,3,2026-09-05 14:00:00,74,553,Isidor,,0.811,0.285,0.0223,MissedShots,OpenPlay,RightFoot,None,a,understat,31205
+692418,31205,22,3,2026-09-05 14:00:00,78,553,Isidor,,0.762,0.436,0.0713,SavedShot,DirectFreekick,RightFoot,Standard,a,understat,31205
+697458,31234,60,6,2026-10-10 14:00:00,21,553,Isidor,Enzo Le Fée,0.951,0.577,0.1155,BlockedShot,OpenPlay,RightFoot,Cross,h,understat,31234
+697471,31234,60,6,2026-10-10 14:00:00,74,553,Isidor,Enzo Le Fée,0.805,0.476,0.0349,BlockedShot,OpenPlay,RightFoot,Cross,h,understat,31234
+9339859,,85,9,2026-10-31,90,553,Isidor,,12.2,56.2,0.016,shot,assisted,other,,a,sofascore,16363905
+9485242,,100,10,2026-11-08,77,553,Isidor,,9.3,47.1,0.4666,shot,regular,right-foot,,h,sofascore,16363920
+9485283,,100,10,2026-11-08,78,553,Isidor,,8.7,53.1,0.0852,shot,corner,head,,h,sofascore,16363920
+9686828,,101,11,2026-11-21,26,553,Isidor,,6.9,69.7,0.0342,shot,assisted,right-foot,,a,sofascore,16363654
+9811535,,120,12,2026-11-29,74,553,Isidor,,6.4,58.1,0.0695,shot,throw-in-set-piece,head,,h,sofascore,16363675
+9875177,,127,13,2026-12-02,32,553,Isidor,,9.5,44.6,0.1334,shot,assisted,left-foot,,a,sofascore,16363687
+9875182,,127,13,2026-12-02,33,553,Isidor,,8.6,33.8,0.1168,shot,assisted,right-foot,,a,sofascore,16363687
+9875283,,127,13,2026-12-02,40,553,Isidor,,20.9,49.9,0.0848,shot,fast-break,right-foot,,a,sofascore,16363687
+9875896,,127,13,2026-12-02,69,553,Isidor,,13.3,64.2,0.0407,shot,fast-break,right-foot,,a,sofascore,16363687
+9876248,,127,13,2026-12-02,87,553,Isidor,,8.8,46.8,0.0925,shot,regular,right-foot,,a,sofascore,16363687

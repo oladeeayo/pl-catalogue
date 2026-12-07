@@ -1,20 +1,36 @@
-shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a
-689397,31188,9,1,2026-08-23 15:30:00,89,453,Barnes,,0.834,0.65,0.0602,BlockedShot,OpenPlay,RightFoot,Dispossessed,h
-690569,31194,15,2,2026-08-29 16:30:00,8,453,Barnes,Yoane Wissa,0.811,0.522,0.055,MissedShots,OpenPlay,RightFoot,BallTouch,a
-692064,31201,27,3,2026-09-05 11:30:00,36,453,Barnes,Lewis Hall,0.859,0.725,0.0242,Goal,OpenPlay,RightFoot,Pass,h
-692072,31201,27,3,2026-09-05 11:30:00,87,453,Barnes,Malick Thiaw,0.872,0.503,0.0675,MissedShots,SetPiece,RightFoot,HeadPass,h
-695027,31219,40,4,2026-09-14 19:00:00,40,453,Barnes,Yoane Wissa,0.912,0.589,0.5448,SavedShot,OpenPlay,LeftFoot,BallTouch,a
-695032,31219,40,4,2026-09-14 19:00:00,64,453,Barnes,Joe Willock,0.756,0.679,0.0151,SavedShot,OpenPlay,RightFoot,Pass,a
-695922,31223,46,5,2026-09-19 14:00:00,63,453,Barnes,Sean Steur,0.846,0.742,0.044,MissedShots,OpenPlay,RightFoot,Pass,h
-695931,31223,46,5,2026-09-19 14:00:00,83,453,Barnes,Fabian Schär,0.911,0.715,0.0446,SavedShot,SetPiece,LeftFoot,Chipped,h
-698528,31239,54,6,2026-10-12 19:00:00,9,453,Barnes,Nico González,0.817,0.536,0.0545,BlockedShot,OpenPlay,RightFoot,Pass,a
-698529,31239,54,6,2026-10-12 19:00:00,12,453,Barnes,Joe Willock,0.856,0.587,0.068,SavedShot,OpenPlay,RightFoot,Pass,a
-698531,31239,54,6,2026-10-12 19:00:00,22,453,Barnes,,0.917,0.534,0.1219,MissedShots,OpenPlay,RightFoot,Rebound,a
-699259,31244,68,7,2026-10-17 16:30:00,6,453,Barnes,,0.829,0.581,0.0538,BlockedShot,OpenPlay,RightFoot,None,h
-699276,31244,68,7,2026-10-17 16:30:00,68,453,Barnes,Lewis Miley,0.8,0.497,0.0479,BlockedShot,OpenPlay,RightFoot,Pass,h
-699283,31244,68,7,2026-10-17 16:30:00,83,453,Barnes,Bazoumana Touré,0.89,0.587,0.0976,BlockedShot,OpenPlay,LeftFoot,Pass,h
-701302,31257,75,8,2026-10-25 14:00:00,24,453,Barnes,Jacob Murphy,0.774,0.726,0.0157,BlockedShot,SetPiece,RightFoot,Pass,a
-701303,31257,75,8,2026-10-25 14:00:00,25,453,Barnes,Jacob Murphy,0.854,0.683,0.0441,BlockedShot,OpenPlay,RightFoot,Pass,a
-701306,31257,75,8,2026-10-25 14:00:00,53,453,Barnes,Joe Willock,0.877,0.409,0.3675,BlockedShot,OpenPlay,RightFoot,BallTouch,a
-701308,31257,75,8,2026-10-25 14:00:00,57,453,Barnes,Amar Dedic,0.872,0.484,0.123,Goal,OpenPlay,RightFoot,Pass,a
-701311,31257,75,8,2026-10-25 14:00:00,67,453,Barnes,Joelinton,0.771,0.453,0.0374,MissedShots,OpenPlay,RightFoot,Pass,a
+shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+689397,31188,9,1,2026-08-23 15:30:00,89,453,Barnes,,0.834,0.65,0.0602,BlockedShot,OpenPlay,RightFoot,Dispossessed,h,understat,31188
+690569,31194,15,2,2026-08-29 16:30:00,8,453,Barnes,Yoane Wissa,0.811,0.522,0.055,MissedShots,OpenPlay,RightFoot,BallTouch,a,understat,31194
+692064,31201,27,3,2026-09-05 11:30:00,36,453,Barnes,Lewis Hall,0.859,0.725,0.0242,Goal,OpenPlay,RightFoot,Pass,h,understat,31201
+692072,31201,27,3,2026-09-05 11:30:00,87,453,Barnes,Malick Thiaw,0.872,0.503,0.0675,MissedShots,SetPiece,RightFoot,HeadPass,h,understat,31201
+695027,31219,40,4,2026-09-14 19:00:00,40,453,Barnes,Yoane Wissa,0.912,0.589,0.5448,SavedShot,OpenPlay,LeftFoot,BallTouch,a,understat,31219
+695032,31219,40,4,2026-09-14 19:00:00,64,453,Barnes,Joe Willock,0.756,0.679,0.0151,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31219
+695922,31223,46,5,2026-09-19 14:00:00,63,453,Barnes,Sean Steur,0.846,0.742,0.044,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31223
+695931,31223,46,5,2026-09-19 14:00:00,83,453,Barnes,Fabian Schär,0.911,0.715,0.0446,SavedShot,SetPiece,LeftFoot,Chipped,h,understat,31223
+698528,31239,54,6,2026-10-12 19:00:00,9,453,Barnes,Nico González,0.817,0.536,0.0545,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31239
+698529,31239,54,6,2026-10-12 19:00:00,12,453,Barnes,Joe Willock,0.856,0.587,0.068,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31239
+698531,31239,54,6,2026-10-12 19:00:00,22,453,Barnes,,0.917,0.534,0.1219,MissedShots,OpenPlay,RightFoot,Rebound,a,understat,31239
+699259,31244,68,7,2026-10-17 16:30:00,6,453,Barnes,,0.829,0.581,0.0538,BlockedShot,OpenPlay,RightFoot,None,h,understat,31244
+699276,31244,68,7,2026-10-17 16:30:00,68,453,Barnes,Lewis Miley,0.8,0.497,0.0479,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31244
+699283,31244,68,7,2026-10-17 16:30:00,83,453,Barnes,Bazoumana Touré,0.89,0.587,0.0976,BlockedShot,OpenPlay,LeftFoot,Pass,h,understat,31244
+701302,31257,75,8,2026-10-25 14:00:00,24,453,Barnes,Jacob Murphy,0.774,0.726,0.0157,BlockedShot,SetPiece,RightFoot,Pass,a,understat,31257
+701303,31257,75,8,2026-10-25 14:00:00,25,453,Barnes,Jacob Murphy,0.854,0.683,0.0441,BlockedShot,OpenPlay,RightFoot,Pass,a,understat,31257
+701306,31257,75,8,2026-10-25 14:00:00,53,453,Barnes,Joe Willock,0.877,0.409,0.3675,BlockedShot,OpenPlay,RightFoot,BallTouch,a,understat,31257
+701308,31257,75,8,2026-10-25 14:00:00,57,453,Barnes,Amar Dedic,0.872,0.484,0.123,Goal,OpenPlay,RightFoot,Pass,a,understat,31257
+701311,31257,75,8,2026-10-25 14:00:00,67,453,Barnes,Joelinton,0.771,0.453,0.0374,MissedShots,OpenPlay,RightFoot,Pass,a,understat,31257
+9388645,,89,9,2026-11-02,37,453,Barnes,,21.1,34.5,0.0315,shot,assisted,right-foot,,h,sofascore,16363909
+9466313,,95,10,2026-11-07,19,453,Barnes,,6.7,58.5,0.2591,shot,assisted,right-foot,,a,sofascore,16363915
+9466639,,95,10,2026-11-07,32,453,Barnes,,8.6,35.0,0.3534,shot,assisted,right-foot,,a,sofascore,16363915
+9467293,,95,10,2026-11-07,48,453,Barnes,,16.3,50.5,0.0505,shot,assisted,right-foot,,a,sofascore,16363915
+9689883,,109,11,2026-11-21,42,453,Barnes,,17.8,33.3,0.0387,shot,assisted,right-foot,,h,sofascore,16363662
+9690181,,109,11,2026-11-21,49,453,Barnes,,12.0,46.0,0.2459,shot,assisted,right-foot,,h,sofascore,16363662
+9809705,,112,12,2026-11-29,8,453,Barnes,,11.5,50.0,0.7884,shot,penalty,right-foot,,a,sofascore,16363666
+9875758,,129,13,2026-12-02,30,453,Barnes,,12.0,60.3,0.454,shot,fast-break,right-foot,,h,sofascore,16363691
+9876568,,129,13,2026-12-02,51,453,Barnes,,9.4,35.1,0.0426,shot,regular,right-foot,,h,sofascore,16363691
+9877143,,129,13,2026-12-02,80,453,Barnes,,10.9,39.6,0.2152,shot,regular,right-foot,,h,sofascore,16363691
+9877149,,129,13,2026-12-02,83,453,Barnes,,11.9,45.6,0.1399,shot,assisted,left-foot,,h,sofascore,16363691
+9877154,,129,13,2026-12-02,85,453,Barnes,,13.7,44.3,0.4123,shot,assisted,right-foot,,h,sofascore,16363691
+9926474,,138,14,2026-12-06,12,453,Barnes,,10.3,29.9,0.0458,shot,fast-break,right-foot,,h,sofascore,16363706
+9927135,,138,14,2026-12-06,33,453,Barnes,,9.2,41.6,0.0767,shot,corner,right-foot,,h,sofascore,16363706
+9928119,,138,14,2026-12-06,61,453,Barnes,,7.1,33.2,0.0372,shot,assisted,left-foot,,h,sofascore,16363706
+9928307,,138,14,2026-12-06,73,453,Barnes,,14.4,24.8,0.0247,shot,regular,right-foot,,h,sofascore,16363706
