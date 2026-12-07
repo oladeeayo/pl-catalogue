@@ -49,9 +49,10 @@ data/2026-27/
 - **`x`, `y`, `xg`** (shots) — one grid for both providers: `x` and `y` are
   normalized 0–1 with **x=1 at the goal being attacked**, so every shot attacks
   to the right and y runs across the pitch (0.5 down the middle). Understat
-  publishes that convention directly; SofaScore measures x outward from the
-  attacked goal on a 0–100 grid, so its x is inverted and both axes rescaled on
-  the way in. `source` says which provider a row came from (`understat` /
+  publishes that convention directly; SofaScore measures the same team frame
+  from the other end on a 0–100 grid, so its shots are half-turned on the way
+  in — `(x, y) → (1 − x/100, 1 − y/100)` — and land on the same left/right side
+  as Understat's. `source` says which provider a row came from (`understat` /
   `sofascore`) and `provider_match_id` is that provider's match id. Each fixture
   appears from one source only, Understat taking precedence.
 - Empty files are normal — header-only means "no rows yet" (didn't play / no history).
