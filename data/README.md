@@ -46,11 +46,14 @@ data/2026-27/
 - **`fee_type` / `fee_eur`** (transfers.csv) — permanent / loan / loan_fee / free /
   end_loan / unknown; euros (blank = undisclosed). `player_id` is filled only when
   the Transfermarkt person could be matched to an FPL player (839 of 1,897 rows).
-- **`x`, `y`, `xg`** (shots) — Understat rows are normalized 0–1 (attacker shoots
-  toward x=1); SofaScore rows are on a 0–100 grid in the same direction. `source`
-  says which provider a row came from (`understat` / `sofascore`) and
-  `provider_match_id` is that provider's match id. Each fixture appears from one
-  source only, Understat taking precedence.
+- **`x`, `y`, `xg`** (shots) — one grid for both providers: `x` and `y` are
+  normalized 0–1 with **x=1 at the goal being attacked**, so every shot attacks
+  to the right and y runs across the pitch (0.5 down the middle). Understat
+  publishes that convention directly; SofaScore measures x outward from the
+  attacked goal on a 0–100 grid, so its x is inverted and both axes rescaled on
+  the way in. `source` says which provider a row came from (`understat` /
+  `sofascore`) and `provider_match_id` is that provider's match id. Each fixture
+  appears from one source only, Understat taking precedence.
 - Empty files are normal — header-only means "no rows yet" (didn't play / no history).
 
 ## Coverage snapshot (exported 2026-12-07, GW1–14)
