@@ -20,3 +20,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9876557,,123,13,2026-12-02,49,15,Ødegaard,,0.813,0.521,0.0597,shot,assisted,left-foot,,a,sofascore,16363679
 9930441,,140,14,2026-12-06,12,15,Ødegaard,,0.866,0.562,0.0195,shot,assisted,head,,a,sofascore,16363708
 9932864,,140,14,2026-12-06,52,15,Ødegaard,,0.847,0.626,0.0701,shot,assisted,left-foot,,a,sofascore,16363708
+10057556,,141,15,2026-12-13,52,15,Ødegaard,,0.885,0.5,0.7884,shot,penalty,left-foot,,h,sofascore,16363709
+10058219,,141,15,2026-12-13,75,15,Ødegaard,,0.874,0.532,0.1997,shot,assisted,left-foot,,h,sofascore,16363709
+10058232,,141,15,2026-12-13,76,15,Ødegaard,,0.858,0.497,0.0761,shot,assisted,left-foot,,h,sofascore,16363709

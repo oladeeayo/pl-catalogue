@@ -10,3 +10,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9911182,,131,14,2026-12-05,60,52,Alysson,,0.87,0.309,0.1003,shot,regular,left-foot,,h,sofascore,16363695
 9911424,,131,14,2026-12-05,73,52,Alysson,,0.866,0.307,0.0393,shot,assisted,left-foot,,h,sofascore,16363695
 9911631,,131,14,2026-12-05,79,52,Alysson,,0.967,0.331,0.0323,shot,regular,right-foot,,h,sofascore,16363695
+10062758,,143,15,2026-12-13,78,52,Alysson,,0.908,0.409,0.2453,shot,fast-break,left-foot,,a,sofascore,16363712
+10062771,,143,15,2026-12-13,80,52,Alysson,,0.9,0.362,0.2435,shot,regular,left-foot,,a,sofascore,16363712

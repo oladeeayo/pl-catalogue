@@ -16,3 +16,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9875283,,127,13,2026-12-02,40,553,Isidor,,0.791,0.501,0.0848,shot,fast-break,right-foot,,a,sofascore,16363687
 9875896,,127,13,2026-12-02,69,553,Isidor,,0.867,0.358,0.0407,shot,fast-break,right-foot,,a,sofascore,16363687
 9876248,,127,13,2026-12-02,87,553,Isidor,,0.912,0.532,0.0925,shot,regular,right-foot,,a,sofascore,16363687
+10055671,,150,15,2026-12-13,4,553,Isidor,,0.952,0.51,0.7515,shot,fast-break,right-foot,,h,sofascore,16363720
+10055888,,150,15,2026-12-13,13,553,Isidor,,0.824,0.43,0.0684,shot,assisted,right-foot,,h,sofascore,16363720
+10056648,,150,15,2026-12-13,38,553,Isidor,,0.901,0.555,0.0942,shot,regular,left-foot,,h,sofascore,16363720

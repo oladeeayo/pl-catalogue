@@ -23,3 +23,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9344578,,81,9,2026-10-31,39,569,Gonzalo,,0.871,0.787,0.0191,shot,assisted,right-foot,,a,sofascore,16363901
 9345178,,81,9,2026-10-31,64,569,Gonzalo,,0.952,0.487,0.3458,shot,regular,right-foot,,a,sofascore,16363901
 9466231,,95,10,2026-11-07,14,569,Gonzalo,,0.957,0.399,0.0845,shot,corner,head,,h,sofascore,16363915
+10038398,,145,15,2026-12-12,85,569,Gonzalo,,0.911,0.541,0.0908,shot,assisted,left-foot,,h,sofascore,16363714
+10038349,,145,15,2026-12-12,90,569,Gonzalo,,0.936,0.306,0.0358,shot,assisted,right-foot,,h,sofascore,16363714
+10038357,,145,15,2026-12-12,90,569,Gonzalo,,0.887,0.427,0.6226,shot,fast-break,left-foot,,h,sofascore,16363714

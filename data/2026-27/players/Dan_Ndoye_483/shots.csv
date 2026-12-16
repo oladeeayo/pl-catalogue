@@ -22,3 +22,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9686321,,102,11,2026-11-21,6,483,Ndoye,,0.763,0.327,0.0299,shot,assisted,left-foot,,a,sofascore,16363655
 9913004,,139,14,2026-12-05,24,483,Ndoye,,0.909,0.691,0.0505,shot,assisted,left-foot,,h,sofascore,16363707
 9913762,,139,14,2026-12-05,52,483,Ndoye,,0.906,0.474,0.2727,shot,fast-break,right-foot,,h,sofascore,16363707
+10056347,,150,15,2026-12-13,29,483,Ndoye,,0.79,0.409,0.0692,shot,fast-break,right-foot,,a,sofascore,16363720
+10056986,,150,15,2026-12-13,45,483,Ndoye,,0.971,0.519,0.6675,shot,regular,right-foot,,a,sofascore,16363720
+10057743,,150,15,2026-12-13,52,483,Ndoye,,0.954,0.327,0.0547,shot,assisted,right-foot,,a,sofascore,16363720

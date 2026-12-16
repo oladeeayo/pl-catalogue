@@ -7,3 +7,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 701305,31257,75,8,2026-10-25 14:00:00,46,465,Osula,Jacob Murphy,0.943,0.462,0.508,Goal,OpenPlay,LeftFoot,Cross,a,understat,31257
 9389760,,89,9,2026-11-02,84,465,Osula,,0.874,0.458,0.0455,shot,assisted,head,,h,sofascore,16363909
 9926986,,138,14,2026-12-06,27,465,Osula,,0.896,0.703,0.0334,shot,assisted,right-foot,,h,sofascore,16363706
+10038094,,147,15,2026-12-12,82,465,Osula,,0.78,0.316,0.0123,shot,set-piece,right-foot,,a,sofascore,16363716
+10038096,,147,15,2026-12-12,82,465,Osula,,0.765,0.358,0.0537,shot,free-kick,right-foot,,a,sofascore,16363716

@@ -2,3 +2,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 695919,31223,46,5,2026-09-19 14:00:00,54,634,Fernandez-Pardo,Sean Steur,0.861,0.271,0.0524,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31223
 698536,31239,54,6,2026-10-12 19:00:00,42,634,Fernandez-Pardo,Nico González,0.89,0.417,0.807,BlockedShot,OpenPlay,RightFoot,TakeOn,a,understat,31239
 9467875,,95,10,2026-11-07,76,634,Fernandez-Pardo,,0.913,0.497,0.0772,shot,assisted,head,,a,sofascore,16363915
+10035997,,147,15,2026-12-12,1,634,Fernandez-Pardo,,0.927,0.472,0.5485,shot,assisted,right-foot,,a,sofascore,16363716
+10036070,,147,15,2026-12-12,7,634,Fernandez-Pardo,,0.899,0.302,0.1508,shot,fast-break,right-foot,,a,sofascore,16363716
+10037488,,147,15,2026-12-12,57,634,Fernandez-Pardo,,0.792,0.615,0.0399,shot,assisted,right-foot,,a,sofascore,16363716

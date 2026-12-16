@@ -14,3 +14,10 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9793642,,118,12,2026-11-28,69,418,Maguire,,0.965,0.551,0.1964,shot,set-piece,head,,h,sofascore,16363672
 9793972,,118,12,2026-11-28,77,418,Maguire,,0.959,0.567,0.0935,shot,corner,head,,h,sofascore,16363672
 9912665,,137,14,2026-12-05,45,418,Maguire,,0.911,0.498,0.0557,shot,corner,head,,h,sofascore,16363705
+10063391,,144,15,2026-12-13,12,418,Maguire,,0.85,0.323,0.0233,shot,assisted,right-foot,,a,sofascore,16363713
+10064004,,144,15,2026-12-13,70,418,Maguire,,0.747,0.385,0.0236,shot,assisted,right-foot,,a,sofascore,16363713
+10064109,,144,15,2026-12-13,85,418,Maguire,,0.748,0.382,0.0235,shot,assisted,right-foot,,a,sofascore,16363713
+10064191,,144,15,2026-12-13,90,418,Maguire,,0.919,0.586,0.0466,shot,assisted,head,,a,sofascore,16363713
+10064207,,144,15,2026-12-13,90,418,Maguire,,0.92,0.553,0.0753,shot,assisted,head,,a,sofascore,16363713
+10064208,,144,15,2026-12-13,90,418,Maguire,,0.916,0.519,0.0593,shot,corner,head,,a,sofascore,16363713
+10064218,,144,15,2026-12-13,90,418,Maguire,,0.925,0.442,0.2696,shot,corner,head,,a,sofascore,16363713

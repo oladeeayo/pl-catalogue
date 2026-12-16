@@ -19,3 +19,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9876792,,123,13,2026-12-02,64,105,Anthony,,0.799,0.55,0.0594,shot,assisted,right-foot,,h,sofascore,16363679
 9914876,,133,14,2026-12-05,5,105,Anthony,,0.931,0.55,0.2883,shot,corner,left-foot,,h,sofascore,16363700
 9914996,,133,14,2026-12-05,19,105,Anthony,,0.905,0.539,0.0804,shot,assisted,head,,h,sofascore,16363700
+10036044,,145,15,2026-12-12,5,105,Anthony,,0.858,0.495,0.2493,shot,regular,left-foot,,a,sofascore,16363714
+10036476,,145,15,2026-12-12,25,105,Anthony,,0.9,0.577,0.1304,shot,assisted,right-foot,,a,sofascore,16363714
+10036651,,145,15,2026-12-12,31,105,Anthony,,0.854,0.612,0.0639,shot,regular,right-foot,,a,sofascore,16363714
+10037402,,145,15,2026-12-12,49,105,Anthony,,0.869,0.497,0.1479,shot,assisted,right-foot,,a,sofascore,16363714
+10037756,,145,15,2026-12-12,66,105,Anthony,,0.927,0.359,0.1107,shot,assisted,right-foot,,a,sofascore,16363714
+10038012,,145,15,2026-12-12,75,105,Anthony,,0.961,0.57,0.2093,shot,corner,right-foot,,a,sofascore,16363714

@@ -5,3 +5,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700141,31249,70,7,2026-10-19 19:00:00,51,503,Van de Ven,Mohammed Kudus,0.916,0.385,0.0507,MissedShots,FromCorner,RightFoot,Cross,h,understat,31249
 9810232,,120,12,2026-11-29,32,503,Van de Ven,,0.793,0.638,0.0316,shot,assisted,left-foot,,a,sofascore,16363675
 9933215,,140,14,2026-12-06,65,503,Van de Ven,,0.911,0.515,0.0512,shot,corner,head,,h,sofascore,16363708
+10080808,,146,15,2026-12-14,85,503,Van de Ven,,0.923,0.37,0.0131,shot,corner,head,,a,sofascore,17371068

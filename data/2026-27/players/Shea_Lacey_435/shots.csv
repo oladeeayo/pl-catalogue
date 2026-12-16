@@ -3,3 +3,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 701168,31256,79,8,2026-10-25 14:00:00,92,435,Lacey,Diogo Dalot,0.758,0.484,0.0244,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31256
 9793962,,118,12,2026-11-28,77,435,Lacey,,0.877,0.325,0.0633,shot,corner,left-foot,,h,sofascore,16363672
 9794019,,118,12,2026-11-28,80,435,Lacey,,0.831,0.25,0.0322,shot,assisted,left-foot,,h,sofascore,16363672
+10064016,,144,15,2026-12-13,74,435,Lacey,,0.869,0.469,0.2766,shot,assisted,left-foot,,a,sofascore,16363713
+10064199,,144,15,2026-12-13,90,435,Lacey,,0.924,0.73,0.0216,shot,corner,left-foot,,a,sofascore,16363713

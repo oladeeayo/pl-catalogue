@@ -39,3 +39,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9876910,,122,13,2026-12-02,69,67,Rayan,,0.821,0.345,0.0266,shot,assisted,left-foot,,h,sofascore,16363678
 9909854,,132,14,2026-12-05,2,67,Rayan,,0.855,0.323,0.0493,shot,fast-break,right-foot,,h,sofascore,16363698
 9910759,,132,14,2026-12-05,45,67,Rayan,,0.713,0.464,0.0252,shot,assisted,left-foot,,h,sofascore,16363698
+10055751,,141,15,2026-12-13,4,67,Rayan,,0.955,0.636,0.0358,shot,corner,head,,a,sofascore,16363709
+10055776,,141,15,2026-12-13,14,67,Rayan,,0.769,0.421,0.0686,shot,assisted,left-foot,,a,sofascore,16363709
+10056379,,141,15,2026-12-13,33,67,Rayan,,0.799,0.285,0.0197,shot,assisted,left-foot,,a,sofascore,16363709
+10057708,,141,15,2026-12-13,58,67,Rayan,,0.845,0.357,0.0453,shot,assisted,left-foot,,a,sofascore,16363709

@@ -16,3 +16,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9686878,,110,11,2026-11-21,29,512,Kudus,,0.787,0.693,0.0497,shot,free-kick,left-foot,,h,sofascore,16363663
 9810412,,120,12,2026-11-29,39,512,Kudus,,0.887,0.26,0.0229,shot,assisted,left-foot,,a,sofascore,16363675
 9931691,,140,14,2026-12-06,37,512,Kudus,,0.912,0.483,0.158,shot,assisted,left-foot,,h,sofascore,16363708
+10079095,,146,15,2026-12-14,22,512,Kudus,,0.874,0.274,0.0296,shot,assisted,right-foot,,a,sofascore,17371068
+10080287,,146,15,2026-12-14,61,512,Kudus,,0.778,0.362,0.0124,shot,corner,left-foot,,a,sofascore,17371068
+10080800,,146,15,2026-12-14,81,512,Kudus,,0.835,0.31,0.0294,shot,fast-break,left-foot,,a,sofascore,17371068

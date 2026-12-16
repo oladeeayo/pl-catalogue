@@ -29,3 +29,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9688552,,102,11,2026-11-21,81,167,Delap,,0.91,0.427,0.0491,shot,corner,right-foot,,a,sofascore,16363655
 9783647,,119,12,2026-11-27,2,167,Delap,,0.807,0.543,0.11,shot,regular,left-foot,,h,sofascore,16363673
 9875056,,126,13,2026-12-02,21,167,Delap,,0.911,0.475,0.0736,shot,assisted,head,,a,sofascore,16363685
+10057586,,150,15,2026-12-13,52,167,Delap,,0.988,0.5,0.8452,shot,assisted,right-foot,,a,sofascore,16363720
+10058655,,150,15,2026-12-13,83,167,Delap,,0.892,0.44,0.0527,shot,assisted,head,,a,sofascore,16363720

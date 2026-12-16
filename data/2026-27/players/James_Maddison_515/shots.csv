@@ -12,3 +12,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9811405,,120,12,2026-11-29,70,515,Maddison,,0.996,0.994,0.0058,shot,corner,right-foot,,a,sofascore,16363675
 9930831,,140,14,2026-12-06,21,515,Maddison,,0.746,0.57,0.0379,shot,assisted,right-foot,,h,sofascore,16363708
 9933480,,140,14,2026-12-06,67,515,Maddison,,0.933,0.528,0.4133,shot,regular,right-foot,,h,sofascore,16363708
+10079103,,146,15,2026-12-14,26,515,Maddison,,0.967,0.432,0.179,shot,assisted,right-foot,,a,sofascore,17371068
+10080265,,146,15,2026-12-14,60,515,Maddison,,0.924,0.553,0.1611,shot,corner,left-foot,,a,sofascore,17371068
+10080554,,146,15,2026-12-14,74,515,Maddison,,0.907,0.337,0.0408,shot,corner,right-foot,,a,sofascore,17371068

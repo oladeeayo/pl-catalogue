@@ -12,3 +12,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9341983,,90,9,2026-10-31,46,514,Tel,,0.816,0.442,0.0613,shot,assisted,right-foot,,h,sofascore,16363910
 9342456,,90,9,2026-10-31,67,514,Tel,,0.808,0.617,0.031,shot,assisted,left-foot,,h,sofascore,16363910
 9342728,,90,9,2026-10-31,70,514,Tel,,0.899,0.66,0.1324,shot,fast-break,right-foot,,h,sofascore,16363910
+10080803,,146,15,2026-12-14,82,514,Tel,,0.95,0.613,0.0376,shot,assisted,head,,a,sofascore,17371068
+10080806,,146,15,2026-12-14,85,514,Tel,,0.821,0.693,0.0181,shot,corner,right-foot,,a,sofascore,17371068
+10080810,,146,15,2026-12-14,87,514,Tel,,0.78,0.718,0.0295,shot,assisted,right-foot,,a,sofascore,17371068

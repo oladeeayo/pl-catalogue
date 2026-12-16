@@ -13,3 +13,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9703958,,107,11,2026-11-22,35,43,Tielemans,,0.741,0.434,0.0243,shot,assisted,right-foot,,a,sofascore,16363660
 9793465,,118,12,2026-11-28,60,43,Tielemans,,0.74,0.479,0.0552,shot,fast-break,left-foot,,h,sofascore,16363672
 9876785,,129,13,2026-12-02,65,43,Tielemans,,0.76,0.594,0.0263,shot,assisted,left-foot,,a,sofascore,16363691
+10063325,,144,15,2026-12-13,4,43,Tielemans,,0.85,0.34,0.0338,shot,assisted,right-foot,,a,sofascore,16363713
+10063442,,144,15,2026-12-13,22,43,Tielemans,,0.862,0.342,0.066,shot,assisted,right-foot,,a,sofascore,16363713

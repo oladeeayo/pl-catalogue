@@ -32,3 +32,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9910059,,131,14,2026-12-05,19,166,N.Jackson,,0.754,0.537,0.022,shot,assisted,right-foot,,h,sofascore,16363695
 9910119,,131,14,2026-12-05,23,166,N.Jackson,,0.884,0.36,0.0384,shot,throw-in-set-piece,right-foot,,h,sofascore,16363695
 9910991,,131,14,2026-12-05,51,166,N.Jackson,,0.926,0.56,0.1099,shot,regular,left-foot,,h,sofascore,16363695
+10060287,,143,15,2026-12-13,13,166,N.Jackson,,0.819,0.599,0.3408,shot,assisted,right-foot,,a,sofascore,16363712
+10062081,,143,15,2026-12-13,49,166,N.Jackson,,0.959,0.492,0.9371,shot,assisted,right-foot,,a,sofascore,16363712
+10062753,,143,15,2026-12-13,78,166,N.Jackson,,0.825,0.424,0.1445,shot,fast-break,right-foot,,a,sofascore,16363712
+10062881,,143,15,2026-12-13,89,166,N.Jackson,,0.965,0.54,0.8143,shot,assisted,left-foot,,a,sofascore,16363712

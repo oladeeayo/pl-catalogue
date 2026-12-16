@@ -16,3 +16,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 701136,31252,78,8,2026-10-25 14:00:00,66,367,Gakpo,Alexander Isak,0.883,0.576,0.1346,BlockedShot,OpenPlay,RightFoot,Pass,h,understat,31252
 701139,31252,78,8,2026-10-25 14:00:00,84,367,Gakpo,Milos Kerkez,0.712,0.569,0.0148,MissedShots,OpenPlay,RightFoot,Pass,h,understat,31252
 9361410,,87,9,2026-11-01,27,367,Gakpo,,0.887,0.389,0.0422,shot,set-piece,right-foot,,h,sofascore,16363907
+10036098,,148,15,2026-12-12,10,367,Gakpo,,0.891,0.617,0.0548,shot,assisted,left-foot,,h,sofascore,16363717
+10037461,,148,15,2026-12-12,55,367,Gakpo,,0.942,0.664,0.1159,shot,assisted,right-foot,,h,sofascore,16363717
+10037969,,148,15,2026-12-12,76,367,Gakpo,,0.888,0.625,0.095,shot,throw-in-set-piece,left-foot,,h,sofascore,16363717

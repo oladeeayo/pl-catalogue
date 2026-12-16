@@ -1,3 +1,5 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 9928129,,135,14,2026-12-06,67,256,Tete,,0.795,0.386,0.0635,shot,assisted,left-foot,,a,sofascore,16363702
 9928337,,135,14,2026-12-06,82,256,Tete,,0.958,0.524,0.2179,shot,corner,head,,a,sofascore,16363702
+10036791,,145,15,2026-12-12,41,256,Tete,,0.713,0.303,0.0154,shot,assisted,right-foot,,h,sofascore,16363714
+10037966,,145,15,2026-12-12,71,256,Tete,,0.892,0.484,0.0784,shot,set-piece,right-foot,,h,sofascore,16363714

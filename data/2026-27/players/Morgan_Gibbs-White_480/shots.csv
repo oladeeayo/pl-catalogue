@@ -27,3 +27,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9912743,,139,14,2026-12-05,2,480,Gibbs-White,,0.853,0.703,0.0526,shot,assisted,right-foot,,h,sofascore,16363707
 9913090,,139,14,2026-12-05,25,480,Gibbs-White,,0.864,0.556,0.2601,shot,assisted,right-foot,,h,sofascore,16363707
 9913759,,139,14,2026-12-05,52,480,Gibbs-White,,0.905,0.664,0.2244,shot,fast-break,left-foot,,h,sofascore,16363707
+10055910,,150,15,2026-12-13,17,480,Gibbs-White,,0.726,0.669,0.0108,shot,assisted,right-foot,,a,sofascore,16363720
+10055961,,150,15,2026-12-13,20,480,Gibbs-White,,0.902,0.45,0.1161,shot,throw-in-set-piece,right-foot,,a,sofascore,16363720
+10056953,,150,15,2026-12-13,45,480,Gibbs-White,,0.877,0.682,0.0227,shot,assisted,right-foot,,a,sofascore,16363720
+10057731,,150,15,2026-12-13,57,480,Gibbs-White,,0.741,0.313,0.0375,shot,free-kick,right-foot,,a,sofascore,16363720
+10058948,,150,15,2026-12-13,90,480,Gibbs-White,,0.893,0.396,0.0338,shot,assisted,head,,a,sofascore,16363720

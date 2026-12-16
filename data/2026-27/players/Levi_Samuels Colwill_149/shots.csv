@@ -6,3 +6,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9875893,,124,13,2026-12-02,71,149,Colwill,,0.704,0.48,0.0194,shot,assisted,right-foot,,h,sofascore,16363680
 9876048,,124,13,2026-12-02,81,149,Colwill,,0.912,0.514,0.1128,shot,assisted,head,,h,sofascore,16363680
 9876558,,124,13,2026-12-02,90,149,Colwill,,0.913,0.476,0.215,shot,assisted,right-foot,,h,sofascore,16363680
+10039001,,149,15,2026-12-12,3,149,Colwill,,0.959,0.562,0.1302,shot,corner,left-foot,,a,sofascore,16363719
+10039359,,149,15,2026-12-12,20,149,Colwill,,0.975,0.49,0.9617,shot,set-piece,left-foot,,a,sofascore,16363719
+10040200,,149,15,2026-12-12,84,149,Colwill,,0.971,0.536,,shot,corner,head,,h,sofascore,16363719

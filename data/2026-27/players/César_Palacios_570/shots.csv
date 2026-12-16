@@ -9,3 +9,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 692391,31204,24,3,2026-09-05 14:00:00,60,570,Palacios,Joachim Andersen,0.857,0.629,0.0577,MissedShots,SetPiece,RightFoot,Pass,h,understat,31204
 9468219,,95,10,2026-11-07,90,570,Palacios,,0.808,0.428,0.036,shot,set-piece,right-foot,,h,sofascore,16363915
 9926710,,135,14,2026-12-06,15,570,Palacios,,0.781,0.413,0.098,shot,fast-break,right-foot,,a,sofascore,16363702
+10036113,,145,15,2026-12-12,11,570,Palacios,,0.864,0.5,0.1731,shot,assisted,right-foot,,h,sofascore,16363714
+10036858,,145,15,2026-12-12,44,570,Palacios,,0.86,0.585,0.0891,shot,regular,left-foot,,h,sofascore,16363714

@@ -4,3 +4,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9856274,,125,13,2026-12-01,21,304,O'Shea,,0.884,0.555,0.0193,shot,corner,head,,a,sofascore,16363682
 9857833,,125,13,2026-12-01,81,304,O'Shea,,0.918,0.403,0.0852,shot,assisted,right-foot,,a,sofascore,16363682
 9910485,,136,14,2026-12-05,32,304,O'Shea,,0.924,0.473,0.0965,shot,set-piece,head,,a,sofascore,16363703
+10036106,,147,15,2026-12-12,9,304,O'Shea,,0.976,0.479,,shot,set-piece,left-foot,,a,sofascore,16363716
+10036167,,147,15,2026-12-12,14,304,O'Shea,,0.929,0.421,0.044,shot,corner,head,,h,sofascore,16363716

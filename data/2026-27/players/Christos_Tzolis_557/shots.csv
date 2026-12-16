@@ -8,3 +8,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9466686,,91,10,2026-11-07,36,557,Tzolis,,0.915,0.542,0.0684,shot,assisted,head,,h,sofascore,16363911
 9466775,,91,10,2026-11-07,38,557,Tzolis,,0.914,0.555,0.1064,shot,assisted,right-foot,,h,sofascore,16363911
 9467555,,91,10,2026-11-07,59,557,Tzolis,,0.906,0.723,0.0157,shot,assisted,right-foot,,h,sofascore,16363911
+10055913,,141,15,2026-12-13,18,557,Tzolis,,0.836,0.573,0.0692,shot,corner,right-foot,,h,sofascore,16363709
+10056326,,141,15,2026-12-13,28,557,Tzolis,,0.902,0.605,0.5354,shot,assisted,left-foot,,h,sofascore,16363709
+10057725,,141,15,2026-12-13,59,557,Tzolis,,0.88,0.693,0.0244,shot,assisted,right-foot,,h,sofascore,16363709

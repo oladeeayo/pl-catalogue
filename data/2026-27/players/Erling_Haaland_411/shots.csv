@@ -47,3 +47,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9814362,,111,12,2026-11-29,90,411,Haaland,,0.902,0.354,0.0894,shot,assisted,right-foot,,a,sofascore,16363664
 9875311,,128,13,2026-12-02,40,411,Haaland,,0.871,0.501,0.5722,shot,assisted,left-foot,,h,sofascore,16363689
 9915452,,133,14,2026-12-05,45,411,Haaland,,0.885,0.5,0.7884,shot,penalty,left-foot,,a,sofascore,16363700
+10039478,,149,15,2026-12-12,30,411,Haaland,,0.961,0.5,0.4556,shot,fast-break,right-foot,,h,sofascore,16363719
+10039931,,149,15,2026-12-12,47,411,Haaland,,0.906,0.699,0.0241,shot,assisted,left-foot,,h,sofascore,16363719
+10039965,,149,15,2026-12-12,52,411,Haaland,,0.898,0.523,0.3737,shot,assisted,left-foot,,h,sofascore,16363719
+10040094,,149,15,2026-12-12,69,411,Haaland,,0.917,0.519,0.4726,shot,set-piece,right-foot,,h,sofascore,16363719
+10040493,,149,15,2026-12-12,90,411,Haaland,,0.861,0.442,0.1991,shot,assisted,left-foot,,h,sofascore,16363719
+10040520,,149,15,2026-12-12,90,411,Haaland,,0.891,0.486,0.1625,shot,regular,left-foot,,h,sofascore,16363719

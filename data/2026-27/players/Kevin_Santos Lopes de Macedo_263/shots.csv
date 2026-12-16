@@ -4,3 +4,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697381,31233,57,6,2026-10-10 14:00:00,93,263,Kevin,Kenny Tete,0.908,0.438,0.1153,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31233
 9928156,,135,14,2026-12-06,70,263,Kevin,,0.893,0.303,0.0442,shot,assisted,right-foot,,a,sofascore,16363702
 9928323,,135,14,2026-12-06,80,263,Kevin,,0.878,0.344,0.0537,shot,assisted,left-foot,,a,sofascore,16363702
+10037594,,145,15,2026-12-12,57,263,Kevin,,0.768,0.344,0.0082,shot,corner,right-foot,,h,sofascore,16363714

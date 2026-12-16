@@ -18,3 +18,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9686495,,105,11,2026-11-21,13,211,Yeremy,,0.903,0.458,0.2515,shot,throw-in-set-piece,left-foot,,a,sofascore,16363658
 9875665,,124,13,2026-12-02,49,211,Yeremy,,0.825,0.512,0.0739,shot,assisted,right-foot,,a,sofascore,16363680
 9910597,,131,14,2026-12-05,35,211,Yeremy,,0.937,0.326,0.0429,shot,assisted,right-foot,,a,sofascore,16363695
+10063421,,144,15,2026-12-13,19,211,Yeremy,,0.739,0.696,0.0272,shot,fast-break,right-foot,,h,sofascore,16363713
+10063547,,144,15,2026-12-13,27,211,Yeremy,,0.814,0.458,0.0613,shot,regular,right-foot,,h,sofascore,16363713

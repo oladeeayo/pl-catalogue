@@ -8,3 +8,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9468163,,95,10,2026-11-07,88,449,Hall,,0.878,0.554,0.2433,shot,regular,right-foot,,a,sofascore,16363915
 9927899,,138,14,2026-12-06,57,449,Hall,,0.781,0.716,0.0172,shot,corner,left-foot,,h,sofascore,16363706
 9929032,,138,14,2026-12-06,90,449,Hall,,0.896,0.569,0.1324,shot,regular,right-foot,,h,sofascore,16363706
+10036840,,147,15,2026-12-12,43,449,Hall,,0.945,0.714,0.0317,shot,fast-break,left-foot,,a,sofascore,16363716
+10036901,,147,15,2026-12-12,45,449,Hall,,0.912,0.54,0.0901,shot,assisted,head,,a,sofascore,16363716

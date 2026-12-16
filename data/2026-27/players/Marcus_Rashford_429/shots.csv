@@ -12,3 +12,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 696676,31229,50,5,2026-09-20 15:30:00,43,429,Rashford,Bryan Mbeumo,0.921,0.536,0.4745,MissedShots,OpenPlay,RightFoot,Rebound,a,understat,31229
 696683,31229,50,5,2026-09-20 15:30:00,71,429,Rashford,,0.864,0.582,0.0609,SavedShot,OpenPlay,RightFoot,None,a,understat,31229
 696685,31229,50,5,2026-09-20 15:30:00,74,429,Rashford,,0.746,0.689,0.0136,BlockedShot,FromCorner,RightFoot,None,a,understat,31229
+10063852,,144,15,2026-12-13,50,429,Rashford,,0.919,0.696,0.0615,shot,assisted,left-foot,,a,sofascore,16363713
+10063944,,144,15,2026-12-13,66,429,Rashford,,0.907,0.625,0.0704,shot,regular,right-foot,,a,sofascore,16363713
+10064017,,144,15,2026-12-13,75,429,Rashford,,0.802,0.721,0.0259,shot,corner,right-foot,,a,sofascore,16363713

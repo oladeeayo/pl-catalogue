@@ -10,3 +10,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9811726,,115,12,2026-11-29,90,69,Scott,,0.85,0.564,0.1074,shot,assisted,right-foot,,a,sofascore,16363669
 9910084,,132,14,2026-12-05,21,69,Scott,,0.959,0.423,0.0891,shot,corner,head,,h,sofascore,16363698
 9910784,,132,14,2026-12-05,45,69,Scott,,0.896,0.262,0.0214,shot,corner,left-foot,,h,sofascore,16363698
+10055983,,141,15,2026-12-13,22,69,Scott,,0.973,0.573,0.2393,shot,corner,right-foot,,a,sofascore,16363709
+10055982,,141,15,2026-12-13,23,69,Scott,,0.957,0.446,0.1519,shot,corner,head,,a,sofascore,16363709

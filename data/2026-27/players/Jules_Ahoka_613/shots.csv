@@ -3,3 +3,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9810567,,120,12,2026-11-29,45,613,Ahoka,,0.905,0.481,0.3298,shot,set-piece,left-foot,,h,sofascore,16363675
 9875678,,127,13,2026-12-02,50,613,Ahoka,,0.871,0.374,0.0114,shot,throw-in-set-piece,head,,a,sofascore,16363687
 9928291,,138,14,2026-12-06,72,613,Ahoka,,0.796,0.658,0.0286,shot,assisted,left-foot,,a,sofascore,16363706
+10056006,,150,15,2026-12-13,24,613,Ahoka,,0.717,0.399,0.025,shot,regular,right-foot,,h,sofascore,16363720
+10057825,,150,15,2026-12-13,66,613,Ahoka,,0.757,0.362,0.0342,shot,assisted,right-foot,,h,sofascore,16363720
+10058604,,150,15,2026-12-13,80,613,Ahoka,,0.958,0.622,0.0397,shot,throw-in-set-piece,head,,h,sofascore,16363720
+10059197,,150,15,2026-12-13,90,613,Ahoka,,0.892,0.38,0.0632,shot,set-piece,right-foot,,h,sofascore,16363720

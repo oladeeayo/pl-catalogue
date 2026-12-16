@@ -3,3 +3,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 689371,31188,9,1,2026-08-23 15:30:00,28,358,Kerkez,Jérémy Jacquet,0.733,0.658,0.0159,SavedShot,OpenPlay,LeftFoot,Pass,a,understat,31188
 696432,31228,49,5,2026-09-20 13:00:00,60,358,Kerkez,Florian Wirtz,0.791,0.607,0.0418,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31228
 9361583,,87,9,2026-11-01,31,358,Kerkez,,0.859,0.501,0.1174,shot,fast-break,left-foot,,h,sofascore,16363907
+10038013,,148,15,2026-12-12,79,358,Kerkez,,0.842,0.693,0.0485,shot,assisted,left-foot,,h,sofascore,16363717
+10038184,,148,15,2026-12-12,85,358,Kerkez,,0.867,0.72,0.0325,shot,assisted,left-foot,,h,sofascore,16363717

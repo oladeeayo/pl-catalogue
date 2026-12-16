@@ -3,3 +3,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 701310,31257,75,8,2026-10-25 14:00:00,65,458,Joelinton,Fabian Schär,0.868,0.335,0.0486,MissedShots,SetPiece,RightFoot,Pass,a,understat,31257
 9387887,,89,9,2026-11-02,16,458,Joelinton,,0.823,0.433,0.0576,shot,assisted,left-foot,,h,sofascore,16363909
 9388660,,89,9,2026-11-02,40,458,Joelinton,,0.744,0.325,0.0254,shot,assisted,right-foot,,h,sofascore,16363909
+10036097,,147,15,2026-12-12,9,458,Joelinton,,0.967,0.342,0.0206,shot,set-piece,right-foot,,a,sofascore,16363716

@@ -22,3 +22,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9857881,,125,13,2026-12-01,88,194,Thomas-Asante,,0.925,0.48,0.5433,shot,assisted,left-foot,,h,sofascore,16363682
 9912232,,137,14,2026-12-05,35,194,Thomas-Asante,,0.938,0.308,0.0749,shot,assisted,right-foot,,a,sofascore,16363705
 9913435,,137,14,2026-12-05,75,194,Thomas-Asante,,0.868,0.489,0.0841,shot,assisted,right-foot,,a,sofascore,16363705
+10059996,,143,15,2026-12-13,5,194,Thomas-Asante,,0.813,0.524,0.0894,shot,assisted,left-foot,,h,sofascore,16363712
+10061097,,143,15,2026-12-13,38,194,Thomas-Asante,,0.929,0.575,0.1001,shot,assisted,left-foot,,h,sofascore,16363712
+10062095,,143,15,2026-12-13,50,194,Thomas-Asante,,0.784,0.415,0.0437,shot,assisted,right-foot,,h,sofascore,16363712

@@ -7,3 +7,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9345149,,81,9,2026-10-31,54,580,Charles,,0.97,0.491,0.4602,shot,corner,right-foot,,a,sofascore,16363901
 9345161,,81,9,2026-10-31,61,580,Charles,,0.818,0.379,0.0486,shot,regular,left-foot,,a,sofascore,16363901
 9928317,,135,14,2026-12-06,81,580,Charles,,0.9,0.492,0.0713,shot,corner,right-foot,,a,sofascore,16363702
+10036860,,145,15,2026-12-12,44,580,Charles,,0.881,0.414,0.0582,shot,regular,right-foot,,h,sofascore,16363714
+10037620,,145,15,2026-12-12,58,580,Charles,,0.728,0.66,0.0149,shot,assisted,right-foot,,h,sofascore,16363714

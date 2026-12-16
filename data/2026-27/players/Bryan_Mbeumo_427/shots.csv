@@ -36,3 +36,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9911651,,137,14,2026-12-05,2,427,Mbeumo,,0.898,0.27,0.0304,shot,assisted,left-foot,,h,sofascore,16363705
 9911808,,137,14,2026-12-05,9,427,Mbeumo,,0.874,0.292,0.037,shot,assisted,right-foot,,h,sofascore,16363705
 9912946,,137,14,2026-12-05,50,427,Mbeumo,,0.924,0.501,0.2424,shot,regular,left-foot,,h,sofascore,16363705
+10063487,,144,15,2026-12-13,26,427,Mbeumo,,0.785,0.545,0.0915,shot,assisted,left-foot,,a,sofascore,16363713
+10063565,,144,15,2026-12-13,31,427,Mbeumo,,0.869,0.316,0.0392,shot,assisted,left-foot,,a,sofascore,16363713
+10064092,,144,15,2026-12-13,81,427,Mbeumo,,0.971,0.492,0.9227,shot,assisted,right-foot,,a,sofascore,16363713
+10064198,,144,15,2026-12-13,88,427,Mbeumo,,0.913,0.464,0.0656,shot,set-piece,head,,a,sofascore,16363713
