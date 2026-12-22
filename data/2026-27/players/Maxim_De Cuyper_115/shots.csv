@@ -24,3 +24,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10055726,,142,15,2026-12-13,10,115,De Cuyper,,0.912,0.697,0.0458,shot,regular,left-foot,,h,sofascore,16363710
 10056317,,142,15,2026-12-13,26,115,De Cuyper,,0.88,0.658,0.0736,shot,assisted,left-foot,,h,sofascore,16363710
 10058155,,142,15,2026-12-13,67,115,De Cuyper,,0.871,0.385,0.1108,shot,regular,left-foot,,h,sofascore,16363710
+10183946,,154,16,2026-12-20,14,115,De Cuyper,,0.933,0.546,0.2346,shot,assisted,head,,h,sofascore,16363724
+10183973,,154,16,2026-12-20,17,115,De Cuyper,,0.88,0.554,0.138,shot,assisted,right-foot,,h,sofascore,16363724
+10184959,,154,16,2026-12-20,68,115,De Cuyper,,0.812,0.685,0.0342,shot,assisted,left-foot,,h,sofascore,16363724
+10185149,,154,16,2026-12-20,85,115,De Cuyper,,0.916,0.497,0.1401,shot,fast-break,head,,h,sofascore,16363724

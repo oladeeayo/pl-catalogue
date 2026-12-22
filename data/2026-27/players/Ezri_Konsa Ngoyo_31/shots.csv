@@ -3,3 +3,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700653,31254,71,8,2026-10-24 14:00:00,5,31,Konsa,Declan Rice,0.955,0.561,0.0625,BlockedShot,FromCorner,Head,Aerial,h,understat,31254
 700655,31254,71,8,2026-10-24 14:00:00,6,31,Konsa,Viktor Gyokeres,0.975,0.54,0.6546,Goal,FromCorner,RightFoot,None,h,understat,31254
 9465940,,91,10,2026-11-07,6,31,Konsa,,0.884,0.488,0.0273,shot,set-piece,head,,h,sofascore,16363911
+10185915,,151,16,2026-12-20,30,31,Konsa,,0.942,0.644,0.0139,shot,corner,head,,h,sofascore,16363721

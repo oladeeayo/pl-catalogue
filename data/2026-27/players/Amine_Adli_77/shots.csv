@@ -5,3 +5,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9875763,,122,13,2026-12-02,32,77,Adli,,0.755,0.478,0.0751,shot,free-kick,left-foot,,h,sofascore,16363678
 9912024,,132,14,2026-12-05,90,77,Adli,,0.889,0.421,0.0823,shot,regular,right-foot,,h,sofascore,16363698
 10058600,,141,15,2026-12-13,82,77,Adli,,0.865,0.687,0.0366,shot,regular,left-foot,,a,sofascore,16363709
+10164318,,152,16,2026-12-19,19,77,Adli,,0.918,0.531,0.0601,shot,corner,head,,h,sofascore,16363722
+10163249,,152,16,2026-12-19,26,77,Adli,,0.799,0.282,0.0195,shot,assisted,left-foot,,h,sofascore,16363722
+10164496,,152,16,2026-12-19,48,77,Adli,,0.867,0.534,0.0742,shot,assisted,left-foot,,h,sofascore,16363722

@@ -3,3 +3,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699563,31246,61,7,2026-10-18 13:00:00,31,64,Smith,,0.939,0.44,0.4977,MissedShots,OpenPlay,RightFoot,Rebound,h,understat,31246
 9483724,,96,10,2026-11-08,13,64,Smith,,0.765,0.319,0.0304,shot,fast-break,right-foot,,a,sofascore,16363916
 9875438,,122,13,2026-12-02,6,64,Smith,,0.884,0.403,0.0495,shot,assisted,right-foot,,h,sofascore,16363678
+10163894,,152,16,2026-12-19,40,64,Smith,,0.877,0.325,0.0613,shot,assisted,right-foot,,h,sofascore,16363722
+10164360,,152,16,2026-12-19,48,64,Smith,,0.74,0.334,0.0307,shot,assisted,right-foot,,h,sofascore,16363722

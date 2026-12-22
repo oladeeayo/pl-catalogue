@@ -13,3 +13,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9686618,,110,11,2026-11-21,19,112,Van Hecke,,0.971,0.597,0.0653,shot,set-piece,head,,h,sofascore,16363663
 9810137,,120,12,2026-11-29,26,112,Van Hecke,,0.709,0.452,0.0211,shot,assisted,right-foot,,a,sofascore,16363675
 9893538,,130,13,2026-12-03,35,112,Van Hecke,,0.902,0.425,0.0208,shot,corner,head,,h,sofascore,16363693
+10169356,,157,16,2026-12-19,90,112,Van Hecke,,0.913,0.633,0.0222,shot,assisted,head,,a,sofascore,16363728
+10169374,,157,16,2026-12-19,90,112,Van Hecke,,0.955,0.547,0.1342,shot,corner,head,,a,sofascore,16363728

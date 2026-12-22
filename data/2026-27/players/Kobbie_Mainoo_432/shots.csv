@@ -10,3 +10,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9792577,,118,12,2026-11-28,40,432,Mainoo,,0.788,0.407,0.0228,shot,set-piece,right-foot,,h,sofascore,16363672
 9794008,,118,12,2026-11-28,79,432,Mainoo,,0.763,0.521,0.0331,shot,assisted,left-foot,,h,sofascore,16363672
 9876918,,129,13,2026-12-02,70,432,Mainoo,,0.799,0.6,0.0184,shot,corner,right-foot,,a,sofascore,16363691
+10186058,,151,16,2026-12-20,45,432,Mainoo,,0.981,0.584,0.09,shot,corner,head,,a,sofascore,16363721
+10186677,,151,16,2026-12-20,72,432,Mainoo,,0.87,0.474,0.0872,shot,corner,left-foot,,a,sofascore,16363721

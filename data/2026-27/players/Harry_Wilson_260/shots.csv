@@ -8,3 +8,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10036066,,148,15,2026-12-12,7,260,Wilson,,0.726,0.419,0.0551,shot,regular,left-foot,,a,sofascore,16363717
 10036734,,148,15,2026-12-12,39,260,Wilson,,0.858,0.695,0.0382,shot,assisted,left-foot,,a,sofascore,16363717
 10037633,,148,15,2026-12-12,61,260,Wilson,,0.719,0.421,0.0224,shot,regular,left-foot,,a,sofascore,16363717
+10163615,,156,16,2026-12-19,35,260,Wilson,,0.821,0.564,0.051,shot,regular,right-foot,,h,sofascore,16363727
+10164171,,156,16,2026-12-19,45,260,Wilson,,0.82,0.457,0.1451,shot,free-kick,left-foot,,h,sofascore,16363727

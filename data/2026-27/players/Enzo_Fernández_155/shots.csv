@@ -19,3 +19,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9914881,,133,14,2026-12-05,6,155,Enzo,,0.943,0.526,0.4062,shot,fast-break,left-foot,,a,sofascore,16363700
 9915126,,133,14,2026-12-05,30,155,Enzo,,0.916,0.489,0.0936,shot,assisted,head,,a,sofascore,16363700
 9915730,,133,14,2026-12-05,64,155,Enzo,,0.893,0.344,0.0416,shot,assisted,right-foot,,a,sofascore,16363700
+10162599,,158,16,2026-12-19,2,155,Enzo,,0.714,0.508,0.0225,shot,assisted,right-foot,,h,sofascore,16363729
+10164867,,158,16,2026-12-19,57,155,Enzo,,0.855,0.369,0.0562,shot,assisted,right-foot,,h,sofascore,16363729
+10165257,,158,16,2026-12-19,68,155,Enzo,,0.926,0.684,0.0376,shot,corner,left-foot,,h,sofascore,16363729

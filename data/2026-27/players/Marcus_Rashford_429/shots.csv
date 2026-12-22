@@ -15,3 +15,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10063852,,144,15,2026-12-13,50,429,Rashford,,0.919,0.696,0.0615,shot,assisted,left-foot,,a,sofascore,16363713
 10063944,,144,15,2026-12-13,66,429,Rashford,,0.907,0.625,0.0704,shot,regular,right-foot,,a,sofascore,16363713
 10064017,,144,15,2026-12-13,75,429,Rashford,,0.802,0.721,0.0259,shot,corner,right-foot,,a,sofascore,16363713
+10185757,,151,16,2026-12-20,17,429,Rashford,,0.881,0.27,0.0317,shot,assisted,right-foot,,a,sofascore,16363721
+10186559,,151,16,2026-12-20,69,429,Rashford,,0.904,0.542,0.4012,shot,assisted,right-foot,,a,sofascore,16363721
+10186712,,151,16,2026-12-20,79,429,Rashford,,0.868,0.613,0.1021,shot,assisted,left-foot,,a,sofascore,16363721

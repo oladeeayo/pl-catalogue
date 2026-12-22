@@ -13,3 +13,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9913384,,137,14,2026-12-05,71,430,Mount,,0.813,0.366,0.0232,shot,corner,right-foot,,h,sofascore,16363705
 10063911,,144,15,2026-12-13,60,430,Mount,,0.923,0.69,0.0467,shot,assisted,left-foot,,a,sofascore,16363713
 10064018,,144,15,2026-12-13,75,430,Mount,,0.832,0.644,0.0352,shot,corner,right-foot,,a,sofascore,16363713
+10185842,,151,16,2026-12-20,25,430,Mount,,0.912,0.603,0.2337,shot,assisted,left-foot,,a,sofascore,16363721
+10185847,,151,16,2026-12-20,25,430,Mount,,0.883,0.587,0.1154,shot,regular,right-foot,,a,sofascore,16363721

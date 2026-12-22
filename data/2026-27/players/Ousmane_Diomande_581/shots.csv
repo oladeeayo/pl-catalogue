@@ -4,3 +4,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697933,31236,55,6,2026-10-11 13:00:00,20,581,Diomande,,0.894,0.501,0.0975,BlockedShot,FromCorner,RightFoot,None,a,understat,31236
 9913858,,139,14,2026-12-05,63,581,Diomande,,0.903,0.519,0.0369,shot,corner,head,,h,sofascore,16363707
 10056397,,150,15,2026-12-13,34,581,Diomande,,0.944,0.487,0.1819,shot,corner,head,,a,sofascore,16363720
+10184130,,159,16,2026-12-20,28,581,Diomande,,0.928,0.506,0.3953,shot,set-piece,right-foot,,h,sofascore,16363730

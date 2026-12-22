@@ -22,3 +22,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9875968,,124,13,2026-12-02,73,156,Neto,,0.756,0.672,0.017,shot,assisted,right-foot,,h,sofascore,16363680
 9908044,,134,14,2026-12-05,12,156,Neto,,0.851,0.629,0.0641,shot,regular,right-foot,,h,sofascore,16363701
 10039115,,149,15,2026-12-12,14,156,Neto,,0.801,0.624,0.0256,shot,assisted,left-foot,,a,sofascore,16363719
+10203664,,155,16,2026-12-21,9,156,Neto,,0.85,0.669,0.0976,shot,fast-break,right-foot,,h,sofascore,16363726
+10205268,,155,16,2026-12-21,90,156,Neto,,0.952,0.599,0.1516,shot,regular,right-foot,,h,sofascore,16363726

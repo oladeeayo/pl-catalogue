@@ -2,3 +2,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 695953,31224,42,5,2026-09-19 14:00:00,67,328,Struijk,Maxim De Cuyper,0.96,0.453,0.0785,MissedShots,FromCorner,Head,Aerial,h,understat,31224
 697461,31234,60,6,2026-10-10 14:00:00,47,328,Struijk,Olivier Boscagli,0.897,0.443,0.1226,ShotOnPost,SetPiece,Head,Cross,a,understat,31234
 9913961,,139,14,2026-12-05,67,328,Struijk,,0.971,0.446,0.3264,shot,corner,head,,a,sofascore,16363707
+10183807,,154,16,2026-12-20,3,328,Struijk,,0.973,0.47,0.2727,shot,corner,head,,h,sofascore,16363724
+10185071,,154,16,2026-12-20,81,328,Struijk,,0.963,0.399,0.068,shot,corner,head,,h,sofascore,16363724

@@ -10,3 +10,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9810542,,120,12,2026-11-29,44,534,Hume,,0.872,0.329,0.0369,shot,set-piece,right-foot,,h,sofascore,16363675
 9927388,,138,14,2026-12-06,45,534,Hume,,0.885,0.5,0.7884,shot,penalty,right-foot,,a,sofascore,16363706
 10059200,,150,15,2026-12-13,90,534,Hume,,0.711,0.504,0.0351,shot,free-kick,right-foot,,h,sofascore,16363720
+10184098,,160,16,2026-12-20,25,534,Hume,,0.816,0.606,0.0559,shot,assisted,right-foot,,h,sofascore,16363731
+10184635,,160,16,2026-12-20,50,534,Hume,,0.836,0.452,0.1117,shot,assisted,right-foot,,h,sofascore,16363731
+10184885,,160,16,2026-12-20,66,534,Hume,,0.848,0.449,0.0908,shot,assisted,right-foot,,h,sofascore,16363731
+10185089,,160,16,2026-12-20,78,534,Hume,,0.879,0.481,0.0541,shot,throw-in-set-piece,head,,h,sofascore,16363731

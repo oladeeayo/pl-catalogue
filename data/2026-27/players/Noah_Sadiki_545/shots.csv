@@ -8,3 +8,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 696478,31222,45,5,2026-09-20 13:00:00,47,545,Sadiki,Enzo Le Fée,0.748,0.559,0.0217,MissedShots,OpenPlay,LeftFoot,Pass,a,understat,31222
 9810346,,120,12,2026-11-29,34,545,Sadiki,,0.92,0.695,0.0464,shot,fast-break,left-foot,,h,sofascore,16363675
 9875195,,127,13,2026-12-02,35,545,Sadiki,,0.853,0.544,0.1035,shot,assisted,left-foot,,a,sofascore,16363687
+10184884,,160,16,2026-12-20,66,545,Sadiki,,0.805,0.424,0.047,shot,regular,left-foot,,h,sofascore,16363731

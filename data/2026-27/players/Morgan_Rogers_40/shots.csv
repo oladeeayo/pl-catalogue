@@ -37,3 +37,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9908999,,134,14,2026-12-05,73,40,Rogers,,0.881,0.393,0.1067,shot,fast-break,right-foot,,h,sofascore,16363701
 10039920,,149,15,2026-12-12,46,40,Rogers,,0.773,0.558,0.0571,shot,fast-break,right-foot,,a,sofascore,16363719
 10040143,,149,15,2026-12-12,75,40,Rogers,,0.945,0.419,0.072,shot,corner,head,,a,sofascore,16363719
+10203802,,155,16,2026-12-21,30,40,Rogers,,0.809,0.731,0.0206,shot,assisted,right-foot,,h,sofascore,16363726
+10205479,,155,16,2026-12-21,90,40,Rogers,,0.842,0.761,0.0293,shot,corner,right-foot,,h,sofascore,16363726
+10205481,,155,16,2026-12-21,90,40,Rogers,,0.883,0.664,0.0526,shot,assisted,left-foot,,h,sofascore,16363726

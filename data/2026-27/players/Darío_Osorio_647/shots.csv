@@ -5,3 +5,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9485681,,93,10,2026-11-08,90,647,Osorio,,0.864,0.378,0.0677,shot,regular,right-foot,,h,sofascore,16363913
 9811666,,113,12,2026-11-29,86,647,Osorio,,0.825,0.278,0.0315,shot,regular,left-foot,,h,sofascore,16363667
 9911146,,131,14,2026-12-05,57,647,Osorio,,0.833,0.372,0.0553,shot,assisted,left-foot,,a,sofascore,16363695
+10184046,,160,16,2026-12-20,18,647,Osorio,,0.954,0.475,0.4152,shot,assisted,head,,a,sofascore,16363731
+10184347,,160,16,2026-12-20,45,647,Osorio,,0.894,0.573,0.1326,shot,assisted,right-foot,,a,sofascore,16363731

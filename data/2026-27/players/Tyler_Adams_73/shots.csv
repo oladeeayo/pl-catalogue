@@ -3,3 +3,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699555,31246,61,7,2026-10-18 13:00:00,1,73,Adams,,0.849,0.417,0.0626,MissedShots,OpenPlay,RightFoot,None,h,understat,31246
 9339273,,82,9,2026-10-31,71,73,Adams,,0.74,0.513,0.0254,shot,assisted,right-foot,,h,sofascore,16363902
 9686503,,102,11,2026-11-21,14,73,Adams,,0.732,0.481,0.0188,shot,regular,right-foot,,h,sofascore,16363655
+10164577,,152,16,2026-12-19,54,73,Adams,,0.714,0.518,0.0225,shot,regular,right-foot,,h,sofascore,16363722

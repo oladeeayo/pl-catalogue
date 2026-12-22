@@ -1,1 +1,12 @@
 player_id,season,source,metric,value,fetched_at
+83,2026-27,opta,apps,1.0,2026-12-22
+83,2026-27,opta,goals_conceded,4.0,2026-12-22
+83,2026-27,opta,goals_prevented,0.0,2026-12-22
+83,2026-27,opta,goals_prevented_rate,0.0,2026-12-22
+83,2026-27,opta,mins_played,57.0,2026-12-22
+83,2026-27,opta,ogs,0.0,2026-12-22
+83,2026-27,opta,save_perc,55.56,2026-12-22
+83,2026-27,opta,saves_made,5.0,2026-12-22
+83,2026-27,opta,team_mins,1440.0,2026-12-22
+83,2026-27,opta,team_mins_perc,4.0,2026-12-22
+83,2026-27,opta,xgot_conceded,0.0,2026-12-22

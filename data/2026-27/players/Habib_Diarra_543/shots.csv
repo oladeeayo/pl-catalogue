@@ -1,3 +1,5 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 688631,31183,5,1,2026-08-22 14:00:00,93,543,Diarra,,0.746,0.648,0.0154,BlockedShot,OpenPlay,RightFoot,None,a,understat,31183
 10059216,,150,15,2026-12-13,90,543,Diarra,,0.803,0.405,0.039,shot,throw-in-set-piece,left-foot,,h,sofascore,16363720
+10183805,,160,16,2026-12-20,4,543,Diarra,,0.694,0.521,0.0184,shot,assisted,right-foot,,h,sofascore,16363731
+10184939,,160,16,2026-12-20,72,543,Diarra,,0.901,0.584,0.147,shot,assisted,left-foot,,h,sofascore,16363731

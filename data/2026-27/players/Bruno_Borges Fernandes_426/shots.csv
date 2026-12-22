@@ -49,3 +49,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9913376,,137,14,2026-12-05,70,426,B.Fernandes,,0.894,0.688,0.082,shot,assisted,right-foot,,h,sofascore,16363705
 10063567,,144,15,2026-12-13,32,426,B.Fernandes,,0.737,0.491,0.0555,shot,fast-break,left-foot,,a,sofascore,16363713
 10063932,,144,15,2026-12-13,65,426,B.Fernandes,,0.822,0.309,0.033,shot,assisted,right-foot,,a,sofascore,16363713
+10185954,,151,16,2026-12-20,16,426,B.Fernandes,,0.9,0.435,0.0572,shot,assisted,head,,a,sofascore,16363721
+10186072,,151,16,2026-12-20,45,426,B.Fernandes,,0.885,0.5,0.7884,shot,penalty,right-foot,,a,sofascore,16363721
+10186366,,151,16,2026-12-20,53,426,B.Fernandes,,0.953,0.515,0.429,shot,assisted,head,,a,sofascore,16363721
+10186506,,151,16,2026-12-20,63,426,B.Fernandes,,0.746,0.358,0.0277,shot,regular,right-foot,,a,sofascore,16363721
+10186648,,151,16,2026-12-20,71,426,B.Fernandes,,0.778,0.632,0.045,shot,assisted,right-foot,,a,sofascore,16363721

@@ -31,3 +31,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9875056,,126,13,2026-12-02,21,167,Delap,,0.911,0.475,0.0736,shot,assisted,head,,a,sofascore,16363685
 10057586,,150,15,2026-12-13,52,167,Delap,,0.988,0.5,0.8452,shot,assisted,right-foot,,a,sofascore,16363720
 10058655,,150,15,2026-12-13,83,167,Delap,,0.892,0.44,0.0527,shot,assisted,head,,a,sofascore,16363720
+10183801,,159,16,2026-12-20,3,167,Delap,,0.777,0.521,0.0466,shot,regular,right-foot,,h,sofascore,16363730
+10183912,,159,16,2026-12-20,12,167,Delap,,0.785,0.472,0.0544,shot,assisted,right-foot,,h,sofascore,16363730
+10184165,,159,16,2026-12-20,32,167,Delap,,0.861,0.515,0.1627,shot,throw-in-set-piece,left-foot,,h,sofascore,16363730
+10184324,,159,16,2026-12-20,45,167,Delap,,0.895,0.417,0.1057,shot,assisted,right-foot,,h,sofascore,16363730
+10184382,,159,16,2026-12-20,45,167,Delap,,0.855,0.45,0.1008,shot,assisted,right-foot,,h,sofascore,16363730
+10184870,,159,16,2026-12-20,60,167,Delap,,0.92,0.36,0.1942,shot,fast-break,right-foot,,h,sofascore,16363730

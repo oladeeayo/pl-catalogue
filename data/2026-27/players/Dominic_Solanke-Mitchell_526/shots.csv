@@ -24,3 +24,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9934094,,140,14,2026-12-06,90,526,Solanke,,0.746,0.515,0.026,shot,assisted,left-foot,,h,sofascore,16363708
 10080547,,146,15,2026-12-14,71,526,Solanke,,0.864,0.568,0.1926,shot,assisted,left-foot,,a,sofascore,17371068
 10080566,,146,15,2026-12-14,79,526,Solanke,,0.967,0.546,0.2235,shot,corner,left-foot,,a,sofascore,17371068
+10166915,,157,16,2026-12-19,1,526,Solanke,,0.845,0.367,0.5128,shot,fast-break,right-foot,,a,sofascore,16363728
+10168349,,157,16,2026-12-19,47,526,Solanke,,0.739,0.536,0.025,shot,assisted,right-foot,,a,sofascore,16363728
+10169129,,157,16,2026-12-19,88,526,Solanke,,0.903,0.512,0.1156,shot,assisted,right-foot,,a,sofascore,16363728

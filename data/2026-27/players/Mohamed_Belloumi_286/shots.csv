@@ -33,3 +33,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9911352,,132,14,2026-12-05,67,286,Belloumi,,0.854,0.563,0.4011,shot,regular,left-foot,,a,sofascore,16363698
 10080560,,146,15,2026-12-14,75,286,Belloumi,,0.808,0.376,0.042,shot,set-piece,left-foot,,h,sofascore,17371068
 10081054,,146,15,2026-12-14,90,286,Belloumi,,0.753,0.679,0.042,shot,free-kick,left-foot,,h,sofascore,17371068
+10162921,,158,16,2026-12-19,10,286,Belloumi,,0.787,0.676,0.0219,shot,assisted,left-foot,,a,sofascore,16363729
+10164588,,158,16,2026-12-19,48,286,Belloumi,,0.782,0.699,0.0301,shot,throw-in-set-piece,right-foot,,a,sofascore,16363729
+10165606,,158,16,2026-12-19,79,286,Belloumi,,0.902,0.327,0.0985,shot,fast-break,left-foot,,a,sofascore,16363729
+10165876,,158,16,2026-12-19,87,286,Belloumi,,0.853,0.323,0.0402,shot,assisted,left-foot,,a,sofascore,16363729

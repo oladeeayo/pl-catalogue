@@ -35,3 +35,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10036871,,148,15,2026-12-12,45,366,Wirtz,,0.917,0.517,0.3421,shot,regular,right-foot,,h,sofascore,16363717
 10038207,,148,15,2026-12-12,86,366,Wirtz,,0.878,0.383,0.0233,shot,corner,right-foot,,h,sofascore,16363717
 10038242,,148,15,2026-12-12,88,366,Wirtz,,0.815,0.673,0.06,shot,fast-break,right-foot,,h,sofascore,16363717
+10167621,,157,16,2026-12-19,34,366,Wirtz,,0.887,0.567,0.1314,shot,assisted,left-foot,,h,sofascore,16363728
+10168605,,157,16,2026-12-19,57,366,Wirtz,,0.802,0.577,0.0354,shot,corner,right-foot,,h,sofascore,16363728
+10168615,,157,16,2026-12-19,58,366,Wirtz,,0.804,0.503,0.0701,shot,corner,right-foot,,h,sofascore,16363728

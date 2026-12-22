@@ -6,3 +6,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699551,31245,63,7,2026-10-18 13:00:00,73,213,Lerma,Adam Wharton,0.955,0.539,0.1274,ShotOnPost,FromCorner,Head,Cross,a,understat,31245
 9485174,,93,10,2026-11-08,77,213,Lerma,,0.777,0.572,0.0612,shot,regular,right-foot,,h,sofascore,16363913
 9688884,,105,11,2026-11-21,90,213,Lerma,,0.709,0.501,0.0159,shot,assisted,right-foot,,a,sofascore,16363658
+10184129,,160,16,2026-12-20,27,213,Lerma,,0.878,0.558,0.0204,shot,set-piece,head,,a,sofascore,16363731

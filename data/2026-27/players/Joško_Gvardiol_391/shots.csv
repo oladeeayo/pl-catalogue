@@ -11,3 +11,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9813144,,111,12,2026-11-29,45,391,Gvardiol,,0.91,0.602,0.0236,shot,set-piece,head,,a,sofascore,16363664
 9814371,,111,12,2026-11-29,90,391,Gvardiol,,0.945,0.548,0.1285,shot,corner,head,,a,sofascore,16363664
 10040104,,149,15,2026-12-12,70,391,Gvardiol,,0.918,0.606,0.0877,shot,assisted,left-foot,,h,sofascore,16363719
+10163104,,158,16,2026-12-19,14,391,Gvardiol,,0.971,0.601,0.1358,shot,corner,head,,h,sofascore,16363729
+10165828,,158,16,2026-12-19,82,391,Gvardiol,,0.912,0.558,0.0938,shot,corner,left-foot,,h,sofascore,16363729

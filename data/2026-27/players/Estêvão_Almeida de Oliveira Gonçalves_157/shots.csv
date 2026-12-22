@@ -14,3 +14,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9876244,,124,13,2026-12-02,89,157,Estêvão,,0.819,0.434,0.0667,shot,assisted,left-foot,,h,sofascore,16363680
 9876573,,124,13,2026-12-02,90,157,Estêvão,,0.961,0.301,0.042,shot,assisted,right-foot,,h,sofascore,16363680
 9909153,,134,14,2026-12-05,87,157,Estêvão,,0.9,0.352,0.0871,shot,assisted,left-foot,,h,sofascore,16363701
+10203803,,155,16,2026-12-21,31,157,Estêvão,,0.79,0.294,0.01,shot,corner,left-foot,,h,sofascore,16363726
+10203830,,155,16,2026-12-21,41,157,Estêvão,,0.926,0.726,0.0292,shot,assisted,left-foot,,h,sofascore,16363726
+10203996,,155,16,2026-12-21,44,157,Estêvão,,0.887,0.654,0.0555,shot,assisted,left-foot,,h,sofascore,16363726
+10205267,,155,16,2026-12-21,90,157,Estêvão,,0.865,0.35,0.0788,shot,regular,left-foot,,h,sofascore,16363726
+10205483,,155,16,2026-12-21,90,157,Estêvão,,0.902,0.27,0.0153,shot,assisted,left-foot,,h,sofascore,16363726

@@ -4,3 +4,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 698544,31239,54,6,2026-10-12 19:00:00,69,447,Botman,Nico González,0.816,0.723,0.0212,Goal,OpenPlay,LeftFoot,Pass,a,understat,31239
 699267,31244,68,7,2026-10-17 16:30:00,32,447,Botman,Lewis Hall,0.918,0.391,0.0136,BlockedShot,SetPiece,Head,Aerial,h,understat,31244
 699271,31244,68,7,2026-10-17 16:30:00,48,447,Botman,,0.846,0.592,0.0619,SavedShot,SetPiece,LeftFoot,Dispossessed,h,understat,31244
+10162097,,153,16,2026-12-19,90,447,Botman,,0.933,0.591,0.034,shot,corner,head,,a,sofascore,16363723

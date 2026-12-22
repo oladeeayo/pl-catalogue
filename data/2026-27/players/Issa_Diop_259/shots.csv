@@ -2,3 +2,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 696026,31226,43,5,2026-09-19 14:00:00,96,259,Diop,Dara O&#039;Shea,0.86,0.416,0.0699,BlockedShot,SetPiece,LeftFoot,BallTouch,a,understat,31226
 697376,31233,57,6,2026-10-10 14:00:00,67,259,Diop,,0.907,0.625,0.0693,MissedShots,SetPiece,LeftFoot,None,h,understat,31233
 9795262,,116,12,2026-11-28,5,259,Diop,,0.784,0.37,0.0235,shot,assisted,right-foot,,h,sofascore,16363670
+10184639,,154,16,2026-12-20,50,259,Diop,,0.886,0.55,0.4624,shot,set-piece,right-foot,,a,sofascore,16363724

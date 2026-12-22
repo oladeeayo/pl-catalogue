@@ -29,3 +29,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9910985,,132,14,2026-12-05,51,68,Tavernier,,0.837,0.716,0.0547,shot,fast-break,left-foot,,h,sofascore,16363698
 9911042,,132,14,2026-12-05,55,68,Tavernier,,0.784,0.427,0.0254,shot,assisted,left-foot,,h,sofascore,16363698
 9911440,,132,14,2026-12-05,74,68,Tavernier,,0.729,0.383,0.037,shot,free-kick,left-foot,,h,sofascore,16363698
+10163514,,152,16,2026-12-19,28,68,Tavernier,,0.872,0.699,0.0355,shot,regular,left-foot,,h,sofascore,16363722
+10163815,,152,16,2026-12-19,36,68,Tavernier,,0.714,0.561,0.0224,shot,assisted,left-foot,,h,sofascore,16363722
+10165293,,152,16,2026-12-19,76,68,Tavernier,,0.832,0.669,0.0503,shot,assisted,left-foot,,h,sofascore,16363722

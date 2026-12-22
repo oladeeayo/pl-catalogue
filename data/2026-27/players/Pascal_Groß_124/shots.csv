@@ -26,3 +26,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10055978,,142,15,2026-12-13,21,124,Groß,,0.968,0.523,0.708,shot,set-piece,other,,h,sofascore,16363710
 10056332,,142,15,2026-12-13,26,124,Groß,,0.83,0.523,0.0726,shot,regular,right-foot,,h,sofascore,16363710
 10057737,,142,15,2026-12-13,58,124,Groß,,0.735,0.477,0.0326,shot,assisted,right-foot,,h,sofascore,16363710
+10183977,,154,16,2026-12-20,17,124,Groß,,0.811,0.323,0.0356,shot,assisted,right-foot,,h,sofascore,16363724
+10184896,,154,16,2026-12-20,68,124,Groß,,0.793,0.648,0.0288,shot,assisted,right-foot,,h,sofascore,16363724

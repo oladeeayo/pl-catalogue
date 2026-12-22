@@ -4,3 +4,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 701314,31257,75,8,2026-10-25 14:00:00,71,153,Disasi,,0.91,0.51,0.0463,MissedShots,FromCorner,Head,None,h,understat,31257
 701318,31257,75,8,2026-10-25 14:00:00,92,153,Disasi,,0.758,0.481,0.0164,BlockedShot,OpenPlay,RightFoot,None,h,understat,31257
 9811016,,113,12,2026-11-29,55,153,Disasi,,0.91,0.488,0.2777,shot,set-piece,right-foot,,h,sofascore,16363667
+10184375,,160,16,2026-12-20,45,153,Disasi,,0.881,0.506,0.0293,shot,set-piece,head,,a,sofascore,16363731
+10184914,,160,16,2026-12-20,69,153,Disasi,,0.926,0.46,0.0897,shot,corner,head,,a,sofascore,16363731

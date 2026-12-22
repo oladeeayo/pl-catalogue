@@ -41,3 +41,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9913807,,139,14,2026-12-05,56,127,Gomez,,0.88,0.667,0.0296,shot,assisted,right-foot,,a,sofascore,16363707
 10056605,,142,15,2026-12-13,38,127,Gomez,,0.861,0.319,0.0654,shot,assisted,left-foot,,h,sofascore,16363710
 10057591,,142,15,2026-12-13,51,127,Gomez,,0.859,0.315,0.023,shot,assisted,right-foot,,h,sofascore,16363710
+10184168,,154,16,2026-12-20,32,127,Gomez,,0.819,0.668,0.0234,shot,corner,right-foot,,h,sofascore,16363724
+10184206,,154,16,2026-12-20,36,127,Gomez,,0.915,0.452,0.1451,shot,regular,right-foot,,h,sofascore,16363724
+10184648,,154,16,2026-12-20,53,127,Gomez,,0.896,0.446,0.1065,shot,assisted,right-foot,,h,sofascore,16363724
+10184807,,154,16,2026-12-20,59,127,Gomez,,0.887,0.366,0.1262,shot,assisted,right-foot,,h,sofascore,16363724
+10184817,,154,16,2026-12-20,61,127,Gomez,,0.858,0.352,0.0854,shot,fast-break,right-foot,,h,sofascore,16363724

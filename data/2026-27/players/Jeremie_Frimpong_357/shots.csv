@@ -2,3 +2,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 689399,31188,9,1,2026-08-23 15:30:00,91,357,Frimpong,,0.737,0.33,0.0135,BlockedShot,FromCorner,LeftFoot,None,a,understat,31188
 9807543,,114,12,2026-11-29,23,357,Frimpong,,0.782,0.395,0.0469,shot,assisted,right-foot,,a,sofascore,16363668
 9807573,,114,12,2026-11-29,25,357,Frimpong,,0.973,0.514,,shot,set-piece,left-foot,,h,sofascore,16363668
+10169085,,157,16,2026-12-19,81,357,Frimpong,,0.869,0.339,0.0517,shot,fast-break,right-foot,,h,sofascore,16363728
