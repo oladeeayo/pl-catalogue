@@ -18,3 +18,9 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10058634,,142,15,2026-12-13,82,242,George,,0.818,0.733,0.0283,shot,corner,right-foot,,a,sofascore,16363710
 10058915,,142,15,2026-12-13,88,242,George,,0.712,0.658,0.0182,shot,assisted,right-foot,,a,sofascore,16363710
 10185205,,159,16,2026-12-20,90,242,George,,0.846,0.702,0.0535,shot,assisted,right-foot,,a,sofascore,16363730
+10288238,,164,17,2026-12-26,50,242,George,,0.799,0.324,0.0217,shot,corner,left-foot,,h,sofascore,16363736
+10288740,,164,17,2026-12-26,59,242,George,,0.937,0.829,0.0321,shot,free-kick,right-foot,,h,sofascore,16363736
+10351547,,174,18,2026-12-29,28,242,George,,0.798,0.667,0.0165,shot,assisted,right-foot,,h,sofascore,16363748
+10351946,,174,18,2026-12-29,42,242,George,,0.843,0.63,0.0158,shot,corner,right-foot,,h,sofascore,16363748
+10351959,,174,18,2026-12-29,42,242,George,,0.855,0.685,0.0401,shot,corner,left-foot,,h,sofascore,16363748
+10353692,,174,18,2026-12-29,72,242,George,,0.846,0.805,0.0166,shot,assisted,right-foot,,h,sofascore,16363748

@@ -36,3 +36,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9911577,,132,14,2026-12-05,76,79,Evanilson,,0.854,0.426,0.1949,shot,assisted,right-foot,,h,sofascore,16363698
 10055962,,141,15,2026-12-13,21,79,Evanilson,,0.94,0.419,0.1169,shot,assisted,right-foot,,a,sofascore,16363709
 10164324,,152,16,2026-12-19,8,79,Evanilson,,0.861,0.609,0.0447,shot,assisted,right-foot,,h,sofascore,16363722
+10288752,,170,17,2026-12-26,70,79,Evanilson,,0.847,0.528,0.0415,shot,regular,left-foot,,a,sofascore,16363743
+10288767,,170,17,2026-12-26,70,79,Evanilson,,0.808,0.507,0.034,shot,regular,right-foot,,a,sofascore,16363743
+10289030,,170,17,2026-12-26,84,79,Evanilson,,0.952,0.576,0.0974,shot,set-piece,head,,a,sofascore,16363743

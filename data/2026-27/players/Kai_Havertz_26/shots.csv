@@ -21,3 +21,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10055716,,141,15,2026-12-13,9,26,Havertz,,0.885,0.5,0.7884,shot,penalty,left-foot,,h,sofascore,16363709
 10058157,,141,15,2026-12-13,68,26,Havertz,,0.916,0.467,0.0683,shot,set-piece,head,,h,sofascore,16363709
 10186321,,151,16,2026-12-20,49,26,Havertz,,0.957,0.468,0.4921,shot,assisted,left-foot,,h,sofascore,16363721
+10319959,,163,17,2026-12-27,71,26,Havertz,,0.879,0.5,0.1757,shot,assisted,left-foot,,a,sofascore,16363735
+10320116,,163,17,2026-12-27,74,26,Havertz,,0.857,0.605,0.2842,shot,set-piece,left-foot,,a,sofascore,16363735
+10320118,,163,17,2026-12-27,82,26,Havertz,,0.89,0.333,0.0861,shot,fast-break,right-foot,,a,sofascore,16363735

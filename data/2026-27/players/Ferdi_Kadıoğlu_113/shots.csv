@@ -6,3 +6,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699542,31245,63,7,2026-10-18 13:00:00,37,113,F.Kadıoğlu,Pascal Groß,0.773,0.344,0.0213,SavedShot,OpenPlay,RightFoot,Pass,h,understat,31245
 9875662,,122,13,2026-12-02,20,113,F.Kadıoğlu,,0.817,0.492,0.0627,shot,regular,right-foot,,a,sofascore,16363678
 9913434,,139,14,2026-12-05,44,113,F.Kadıoğlu,,0.74,0.325,0.0159,shot,assisted,right-foot,,a,sofascore,16363707
+10287844,,165,17,2026-12-26,33,113,F.Kadıoğlu,,0.738,0.64,0.0261,shot,assisted,right-foot,,a,sofascore,16363737
+10351712,,180,18,2026-12-29,69,113,F.Kadıoğlu,,0.858,0.342,0.0523,shot,assisted,right-foot,,a,sofascore,16363755

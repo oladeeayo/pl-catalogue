@@ -13,3 +13,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9911337,,136,14,2026-12-05,65,305,Davis,,0.905,0.63,0.0197,shot,assisted,head,,a,sofascore,16363703
 10037428,,147,15,2026-12-12,55,305,Davis,,0.89,0.63,0.0758,shot,assisted,left-foot,,h,sofascore,16363716
 10038301,,147,15,2026-12-12,90,305,Davis,,0.92,0.572,0.0364,shot,corner,head,,h,sofascore,16363716
+10287541,,167,17,2026-12-26,18,305,Davis,,0.958,0.528,0.545,shot,regular,left-foot,,h,sofascore,16363740
+10287927,,167,17,2026-12-26,40,305,Davis,,0.753,0.338,0.0151,shot,corner,left-foot,,h,sofascore,16363740

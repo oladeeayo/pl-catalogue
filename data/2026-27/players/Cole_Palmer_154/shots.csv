@@ -43,3 +43,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10205009,,155,16,2026-12-21,74,154,Palmer,,0.808,0.289,0.0232,shot,assisted,left-foot,,h,sofascore,16363726
 10205014,,155,16,2026-12-21,80,154,Palmer,,0.85,0.492,0.0372,shot,corner,left-foot,,h,sofascore,16363726
 10205269,,155,16,2026-12-21,90,154,Palmer,,0.852,0.489,0.1059,shot,assisted,left-foot,,h,sofascore,16363726
+10312579,,162,17,2026-12-27,17,154,Palmer,,0.84,0.483,0.0488,shot,assisted,left-foot,,a,sofascore,16363734
+10312899,,162,17,2026-12-27,24,154,Palmer,,0.768,0.322,0.0233,shot,set-piece,left-foot,,a,sofascore,16363734
+10313252,,162,17,2026-12-27,45,154,Palmer,,0.752,0.348,0.0183,shot,assisted,left-foot,,a,sofascore,16363734

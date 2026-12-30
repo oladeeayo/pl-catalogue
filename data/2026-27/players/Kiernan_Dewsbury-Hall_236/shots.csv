@@ -38,3 +38,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10058626,,142,15,2026-12-13,82,236,Dewsbury-Hall,,0.796,0.309,0.0079,shot,corner,left-foot,,a,sofascore,16363710
 10184974,,159,16,2026-12-20,69,236,Dewsbury-Hall,,0.767,0.507,0.0328,shot,set-piece,left-foot,,a,sofascore,16363730
 10185225,,159,16,2026-12-20,90,236,Dewsbury-Hall,,0.815,0.507,0.0557,shot,set-piece,left-foot,,a,sofascore,16363730
+10288241,,164,17,2026-12-26,52,236,Dewsbury-Hall,,0.75,0.434,0.0395,shot,corner,left-foot,,h,sofascore,16363736
+10351361,,174,18,2026-12-29,17,236,Dewsbury-Hall,,0.794,0.611,0.0147,shot,set-piece,left-foot,,h,sofascore,16363748
+10353542,,174,18,2026-12-29,63,236,Dewsbury-Hall,,0.725,0.548,0.0337,shot,assisted,left-foot,,h,sofascore,16363748
+10353792,,174,18,2026-12-29,87,236,Dewsbury-Hall,,0.865,0.711,0.0573,shot,regular,left-foot,,h,sofascore,16363748

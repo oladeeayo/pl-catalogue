@@ -19,3 +19,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9810170,,112,12,2026-11-29,26,504,Vuskovic,,0.825,0.474,0.0502,shot,corner,right-foot,,h,sofascore,16363666
 9875856,,122,13,2026-12-02,35,504,Vuskovic,,0.872,0.479,0.0662,shot,set-piece,right-foot,,a,sofascore,16363678
 9876929,,122,13,2026-12-02,74,504,Vuskovic,,0.968,0.549,0.1932,shot,corner,left-foot,,a,sofascore,16363678
+10288695,,165,17,2026-12-26,66,504,Vuskovic,,0.924,0.455,0.0978,shot,corner,head,,a,sofascore,16363737
+10350965,,180,18,2026-12-29,45,504,Vuskovic,,0.955,0.568,0.0958,shot,corner,head,,a,sofascore,16363755

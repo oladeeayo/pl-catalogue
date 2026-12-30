@@ -8,3 +8,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9470012,,99,10,2026-11-07,49,387,O'Reilly,,0.953,0.438,0.2335,shot,assisted,head,,a,sofascore,16363919
 9684069,,108,11,2026-11-21,8,387,O'Reilly,,0.908,0.679,0.0563,shot,assisted,left-foot,,h,sofascore,16363661
 9915012,,133,14,2026-12-05,23,387,O'Reilly,,0.768,0.65,0.0365,shot,assisted,left-foot,,a,sofascore,16363700
+10293256,,169,17,2026-12-26,65,387,O'Reilly,,0.982,0.485,0.7649,shot,regular,left-foot,,a,sofascore,16363742
+10351215,,174,18,2026-12-29,7,387,O'Reilly,,0.785,0.692,0.0222,shot,assisted,left-foot,,a,sofascore,16363748

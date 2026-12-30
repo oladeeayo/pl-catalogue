@@ -6,3 +6,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9338045,,86,9,2026-10-31,37,277,Egan,,0.961,0.427,0.122,shot,corner,head,,h,sofascore,16363906
 9465914,,91,10,2026-11-07,2,277,Egan,,0.969,0.396,0.0608,shot,corner,head,,a,sofascore,16363911
 9810374,,113,12,2026-11-29,36,277,Egan,,0.822,0.591,0.0344,shot,corner,right-foot,,a,sofascore,16363667
+10291223,,166,17,2026-12-26,60,277,Egan,,0.943,0.462,0.4949,shot,throw-in-set-piece,right-foot,,h,sofascore,16363738
+10291316,,166,17,2026-12-26,63,277,Egan,,0.94,0.55,0.7169,shot,set-piece,head,,h,sofascore,16363738

@@ -2,3 +2,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9337528,,86,9,2026-10-31,22,571,Florentino,,0.952,0.346,0.2195,shot,assisted,right-foot,,a,sofascore,16363906
 9687954,,110,11,2026-11-21,58,571,Florentino,,0.884,0.485,0.0333,shot,assisted,head,,a,sofascore,16363663
 9911379,,136,14,2026-12-05,68,571,Florentino,,0.895,0.515,0.2251,shot,assisted,right-foot,,a,sofascore,16363703
+10286996,,167,17,2026-12-26,9,571,Florentino,,0.749,0.417,0.056,shot,fast-break,right-foot,,h,sofascore,16363740
+10287553,,167,17,2026-12-26,18,571,Florentino,,0.986,0.391,0.0667,shot,assisted,right-foot,,h,sofascore,16363740
+10287894,,167,17,2026-12-26,38,571,Florentino,,0.839,0.485,0.109,shot,fast-break,right-foot,,h,sofascore,16363740

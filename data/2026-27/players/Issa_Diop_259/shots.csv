@@ -3,3 +3,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697376,31233,57,6,2026-10-10 14:00:00,67,259,Diop,,0.907,0.625,0.0693,MissedShots,SetPiece,LeftFoot,None,h,understat,31233
 9795262,,116,12,2026-11-28,5,259,Diop,,0.784,0.37,0.0235,shot,assisted,right-foot,,h,sofascore,16363670
 10184639,,154,16,2026-12-20,50,259,Diop,,0.886,0.55,0.4624,shot,set-piece,right-foot,,a,sofascore,16363724
+10288792,,167,17,2026-12-26,72,259,Diop,,0.883,0.472,0.0494,shot,set-piece,left-foot,,h,sofascore,16363740
+10289307,,167,17,2026-12-26,88,259,Diop,,0.895,0.499,0.0765,shot,set-piece,head,,h,sofascore,16363740

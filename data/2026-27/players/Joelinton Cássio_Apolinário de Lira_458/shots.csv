@@ -5,3 +5,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9388660,,89,9,2026-11-02,40,458,Joelinton,,0.744,0.325,0.0254,shot,assisted,right-foot,,h,sofascore,16363909
 10036097,,147,15,2026-12-12,9,458,Joelinton,,0.967,0.342,0.0206,shot,set-piece,right-foot,,a,sofascore,16363716
 10161512,,153,16,2026-12-19,47,458,Joelinton,,0.962,0.575,0.2247,shot,assisted,head,,a,sofascore,16363723
+10293243,,169,17,2026-12-26,52,458,Joelinton,,0.952,0.588,0.0526,shot,corner,head,,h,sofascore,16363742
+10293254,,169,17,2026-12-26,61,458,Joelinton,,0.919,0.491,0.1645,shot,assisted,head,,h,sofascore,16363742
+10293252,,169,17,2026-12-26,62,458,Joelinton,,0.945,0.594,0.0476,shot,corner,head,,h,sofascore,16363742

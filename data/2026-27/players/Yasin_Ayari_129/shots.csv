@@ -32,3 +32,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9913732,,139,14,2026-12-05,49,129,Ayari,,0.874,0.533,0.0254,shot,throw-in-set-piece,head,,a,sofascore,16363707
 9913874,,139,14,2026-12-05,65,129,Ayari,,0.862,0.66,0.0567,shot,assisted,right-foot,,a,sofascore,16363707
 10184995,,154,16,2026-12-20,79,129,Ayari,,0.924,0.578,0.0946,shot,assisted,left-foot,,h,sofascore,16363724
+10289344,,165,17,2026-12-26,90,129,Ayari,,0.945,0.474,0.237,shot,regular,right-foot,,a,sofascore,16363737
+10289346,,165,17,2026-12-26,90,129,Ayari,,0.92,0.507,0.4164,shot,assisted,right-foot,,a,sofascore,16363737

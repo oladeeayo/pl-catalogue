@@ -34,3 +34,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9909033,,134,14,2026-12-05,78,368,Szoboszlai,,0.883,0.671,0.055,shot,fast-break,right-foot,,a,sofascore,16363701
 10037432,,148,15,2026-12-12,54,368,Szoboszlai,,0.946,0.468,0.5263,shot,assisted,right-foot,,h,sofascore,16363717
 10167812,,157,16,2026-12-19,44,368,Szoboszlai,,0.735,0.325,0.0134,shot,regular,right-foot,,h,sofascore,16363728
+10290027,,166,17,2026-12-26,11,368,Szoboszlai,,0.751,0.486,0.0266,shot,assisted,right-foot,,a,sofascore,16363738
+10290360,,166,17,2026-12-26,18,368,Szoboszlai,,0.868,0.529,0.1952,shot,fast-break,right-foot,,a,sofascore,16363738
+10291379,,166,17,2026-12-26,78,368,Szoboszlai,,0.791,0.487,0.1354,shot,free-kick,right-foot,,a,sofascore,16363738

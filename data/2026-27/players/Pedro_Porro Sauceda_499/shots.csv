@@ -19,3 +19,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10081057,,146,15,2026-12-14,90,499,Pedro Porro,,0.77,0.7,0.0164,shot,corner,right-foot,,a,sofascore,17371068
 10081059,,146,15,2026-12-14,90,499,Pedro Porro,,0.97,0.427,0.2229,shot,corner,right-foot,,a,sofascore,17371068
 10167198,,157,16,2026-12-19,12,499,Pedro Porro,,0.806,0.5,0.0622,shot,assisted,right-foot,,a,sofascore,16363728
+10288021,,170,17,2026-12-26,43,499,Pedro Porro,,0.709,0.501,0.0281,shot,free-kick,right-foot,,h,sofascore,16363743
+10288369,,170,17,2026-12-26,55,499,Pedro Porro,,0.821,0.401,0.0917,shot,assisted,right-foot,,h,sofascore,16363743
+10351944,,180,18,2026-12-29,72,499,Pedro Porro,,0.726,0.391,0.0207,shot,corner,right-foot,,h,sofascore,16363755
+10352183,,180,18,2026-12-29,83,499,Pedro Porro,,0.819,0.43,0.1954,shot,regular,right-foot,,h,sofascore,16363755

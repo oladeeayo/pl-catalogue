@@ -17,3 +17,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 698805,31240,64,7,2026-10-17 11:30:00,81,165,João Pedro,Jordan Henderson,0.952,0.582,0.0358,SavedShot,FromCorner,Head,Aerial,a,understat,31240
 698807,31240,64,7,2026-10-17 11:30:00,85,165,João Pedro,Cole Palmer,0.881,0.38,0.3748,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31240
 10204828,,155,16,2026-12-21,69,165,João Pedro,,0.884,0.528,0.0315,shot,assisted,head,,h,sofascore,16363726
+10312441,,162,17,2026-12-27,7,165,João Pedro,,0.914,0.48,0.4745,shot,assisted,left-foot,,a,sofascore,16363734
+10313536,,162,17,2026-12-27,50,165,João Pedro,,0.824,0.419,0.041,shot,assisted,right-foot,,a,sofascore,16363734
+10313720,,162,17,2026-12-27,56,165,João Pedro,,0.955,0.489,0.8162,shot,assisted,right-foot,,a,sofascore,16363734
+10313762,,162,17,2026-12-27,62,165,João Pedro,,0.902,0.352,0.148,shot,assisted,right-foot,,a,sofascore,16363734

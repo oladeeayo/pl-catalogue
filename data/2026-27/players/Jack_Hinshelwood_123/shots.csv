@@ -17,3 +17,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10184122,,154,16,2026-12-20,26,123,Hinshelwood,,0.851,0.558,0.0207,shot,assisted,head,,h,sofascore,16363724
 10184118,,154,16,2026-12-20,27,123,Hinshelwood,,0.853,0.522,0.1067,shot,assisted,right-foot,,h,sofascore,16363724
 10184293,,154,16,2026-12-20,43,123,Hinshelwood,,0.788,0.479,0.0238,shot,assisted,right-foot,,h,sofascore,16363724
+10286949,,165,17,2026-12-26,6,123,Hinshelwood,,0.898,0.478,0.4801,shot,regular,right-foot,,a,sofascore,16363737
+10288212,,165,17,2026-12-26,50,123,Hinshelwood,,0.92,0.472,0.1712,shot,assisted,right-foot,,a,sofascore,16363737
+10289276,,165,17,2026-12-26,86,123,Hinshelwood,,0.847,0.34,0.0571,shot,assisted,right-foot,,a,sofascore,16363737
+10350727,,180,18,2026-12-29,28,123,Hinshelwood,,0.791,0.458,0.0498,shot,assisted,right-foot,,a,sofascore,16363755

@@ -18,3 +18,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10036611,,145,15,2026-12-12,30,95,O.Dango,,0.908,0.328,0.0383,shot,assisted,left-foot,,a,sofascore,16363714
 10160899,,153,16,2026-12-19,4,95,O.Dango,,0.908,0.511,0.3107,shot,assisted,left-foot,,h,sofascore,16363723
 10161544,,153,16,2026-12-19,52,95,O.Dango,,0.912,0.309,0.0812,shot,regular,left-foot,,h,sofascore,16363723
+10287200,,167,17,2026-12-26,17,95,O.Dango,,0.906,0.546,0.1153,shot,assisted,left-foot,,a,sofascore,16363740
+10287539,,167,17,2026-12-26,28,95,O.Dango,,0.958,0.658,0.0171,shot,assisted,head,,a,sofascore,16363740

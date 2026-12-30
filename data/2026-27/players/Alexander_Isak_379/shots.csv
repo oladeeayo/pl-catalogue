@@ -41,3 +41,10 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10167471,,157,16,2026-12-19,24,379,Isak,,0.867,0.66,0.0635,shot,assisted,right-foot,,h,sofascore,16363728
 10168097,,157,16,2026-12-19,44,379,Isak,,0.839,0.483,0.069,shot,assisted,left-foot,,h,sofascore,16363728
 10168622,,157,16,2026-12-19,58,379,Isak,,0.902,0.528,0.0766,shot,corner,left-foot,,h,sofascore,16363728
+10290024,,166,17,2026-12-26,7,379,Isak,,0.967,0.544,0.809,shot,assisted,left-foot,,a,sofascore,16363738
+10290514,,166,17,2026-12-26,22,379,Isak,,0.89,0.289,0.0343,shot,assisted,right-foot,,a,sofascore,16363738
+10290525,,166,17,2026-12-26,27,379,Isak,,0.89,0.534,0.051,shot,corner,left-foot,,a,sofascore,16363738
+10290698,,166,17,2026-12-26,39,379,Isak,,0.945,0.503,0.5657,shot,assisted,head,,a,sofascore,16363738
+10290699,,166,17,2026-12-26,40,379,Isak,,0.85,0.601,0.0828,shot,regular,left-foot,,a,sofascore,16363738
+10290700,,166,17,2026-12-26,40,379,Isak,,0.831,0.624,0.0425,shot,assisted,right-foot,,a,sofascore,16363738
+10291778,,166,17,2026-12-26,90,379,Isak,,0.906,0.472,0.0459,shot,corner,head,,a,sofascore,16363738

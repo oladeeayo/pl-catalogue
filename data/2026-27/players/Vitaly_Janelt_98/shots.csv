@@ -5,3 +5,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 695612,31220,41,5,2026-09-18 19:00:00,42,98,Janelt,,0.722,0.545,0.0119,BlockedShot,OpenPlay,LeftFoot,Rebound,h,understat,31220
 9724269,,103,11,2026-11-23,67,98,Janelt,,0.709,0.511,0.0201,shot,assisted,left-foot,,h,sofascore,16363656
 9876790,,123,13,2026-12-02,65,98,Janelt,,0.865,0.609,0.0612,shot,corner,right-foot,,h,sofascore,16363679
+10287202,,167,17,2026-12-26,17,98,Janelt,,0.862,0.611,0.0717,shot,regular,left-foot,,a,sofascore,16363740
+10287489,,167,17,2026-12-26,24,98,Janelt,,0.874,0.534,0.0899,shot,assisted,right-foot,,a,sofascore,16363740

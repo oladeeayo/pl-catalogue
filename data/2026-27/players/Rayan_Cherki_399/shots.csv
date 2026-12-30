@@ -21,3 +21,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9915826,,133,14,2026-12-05,83,399,Cherki,,0.99,0.401,0.0679,shot,assisted,left-foot,,a,sofascore,16363700
 10164884,,158,16,2026-12-19,58,399,Cherki,,0.915,0.501,0.1382,shot,regular,left-foot,,h,sofascore,16363729
 10165152,,158,16,2026-12-19,63,399,Cherki,,0.817,0.66,0.0367,shot,fast-break,left-foot,,h,sofascore,16363729
+10293590,,169,17,2026-12-26,88,399,Cherki,,0.86,0.283,0.03,shot,assisted,left-foot,,a,sofascore,16363742
+10293592,,169,17,2026-12-26,90,399,Cherki,,0.862,0.466,0.1426,shot,assisted,left-foot,,a,sofascore,16363742
+10293593,,169,17,2026-12-26,90,399,Cherki,,0.899,0.338,0.1337,shot,assisted,right-foot,,a,sofascore,16363742

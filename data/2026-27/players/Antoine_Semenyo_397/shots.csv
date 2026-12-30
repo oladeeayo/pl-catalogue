@@ -17,3 +17,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10039488,,149,15,2026-12-12,30,397,Semenyo,,0.906,0.474,0.2258,shot,fast-break,left-foot,,h,sofascore,16363719
 10165653,,158,16,2026-12-19,82,397,Semenyo,,0.84,0.307,0.0318,shot,assisted,left-foot,,h,sofascore,16363729
 10165916,,158,16,2026-12-19,87,397,Semenyo,,0.812,0.434,0.0592,shot,fast-break,right-foot,,h,sofascore,16363729
+10292590,,169,17,2026-12-26,34,397,Semenyo,,0.864,0.534,0.0718,shot,assisted,left-foot,,a,sofascore,16363742
+10292940,,169,17,2026-12-26,49,397,Semenyo,,0.955,0.44,0.1311,shot,corner,right-foot,,a,sofascore,16363742
+10293245,,169,17,2026-12-26,57,397,Semenyo,,0.862,0.425,0.0737,shot,assisted,left-foot,,a,sofascore,16363742
+10353570,,174,18,2026-12-29,67,397,Semenyo,,0.857,0.4,0.0842,shot,regular,left-foot,,a,sofascore,16363748
+10353795,,174,18,2026-12-29,87,397,Semenyo,,0.95,0.683,0.0862,shot,fast-break,left-foot,,a,sofascore,16363748

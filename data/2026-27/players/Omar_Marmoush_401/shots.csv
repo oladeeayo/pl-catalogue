@@ -26,3 +26,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10168879,,157,16,2026-12-19,77,401,Marmoush,,0.794,0.707,0.0468,shot,free-kick,right-foot,,a,sofascore,16363728
 10169126,,157,16,2026-12-19,87,401,Marmoush,,0.853,0.569,0.0546,shot,corner,right-foot,,a,sofascore,16363728
 10169334,,157,16,2026-12-19,90,401,Marmoush,,0.775,0.659,0.0135,shot,assisted,right-foot,,a,sofascore,16363728
+10350308,,180,18,2026-12-29,4,401,Marmoush,,0.875,0.644,0.1612,shot,assisted,left-foot,,h,sofascore,16363755
+10351546,,180,18,2026-12-29,57,401,Marmoush,,0.927,0.487,0.5623,shot,assisted,right-foot,,h,sofascore,16363755
+10351665,,180,18,2026-12-29,63,401,Marmoush,,0.965,0.675,0.0716,shot,regular,right-foot,,h,sofascore,16363755

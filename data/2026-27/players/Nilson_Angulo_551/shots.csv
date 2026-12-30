@@ -8,3 +8,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 701536,31259,80,8,2026-10-25 16:30:00,71,551,N.Angulo,Luke O&#039;Nien,0.912,0.61,0.0832,BlockedShot,FromCorner,RightFoot,Rebound,h,understat,31259
 9338642,,85,9,2026-10-31,47,551,N.Angulo,,0.894,0.73,0.0281,shot,assisted,right-foot,,a,sofascore,16363905
 10184656,,160,16,2026-12-20,53,551,N.Angulo,,0.763,0.702,0.0431,shot,free-kick,right-foot,,h,sofascore,16363731
+10286901,,164,17,2026-12-26,2,551,N.Angulo,,0.697,0.634,0.0264,shot,regular,left-foot,,a,sofascore,16363736
+10287995,,164,17,2026-12-26,41,551,N.Angulo,,0.846,0.513,0.0901,shot,throw-in-set-piece,right-foot,,a,sofascore,16363736
+10289406,,164,17,2026-12-26,90,551,N.Angulo,,0.756,0.635,0.0526,shot,free-kick,right-foot,,a,sofascore,16363736

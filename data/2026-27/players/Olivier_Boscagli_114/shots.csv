@@ -5,3 +5,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 701127,31252,78,8,2026-10-25 14:00:00,45,114,Boscagli,,0.822,0.601,0.0343,MissedShots,OpenPlay,LeftFoot,None,a,understat,31252
 10056577,,142,15,2026-12-13,36,114,Boscagli,,0.73,0.565,0.027,shot,assisted,left-foot,,h,sofascore,16363710
 10184273,,154,16,2026-12-20,41,114,Boscagli,,0.712,0.528,0.0085,shot,corner,right-foot,,h,sofascore,16363724
+10286992,,165,17,2026-12-26,10,114,Boscagli,,0.861,0.552,0.0102,shot,corner,head,,a,sofascore,16363737
+10287524,,165,17,2026-12-26,26,114,Boscagli,,0.718,0.581,0.0122,shot,regular,right-foot,,a,sofascore,16363737
+10287829,,165,17,2026-12-26,33,114,Boscagli,,0.868,0.658,0.0309,shot,corner,left-foot,,a,sofascore,16363737
+10287924,,165,17,2026-12-26,40,114,Boscagli,,0.922,0.564,0.1968,shot,assisted,left-foot,,a,sofascore,16363737
+10288368,,165,17,2026-12-26,54,114,Boscagli,,0.849,0.409,0.0571,shot,corner,left-foot,,a,sofascore,16363737

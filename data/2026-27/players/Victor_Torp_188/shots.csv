@@ -12,3 +12,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10062361,,143,15,2026-12-13,55,188,Torp,,0.854,0.368,0.0706,shot,regular,right-foot,,h,sofascore,16363712
 10062441,,143,15,2026-12-13,63,188,Torp,,0.872,0.421,0.1318,shot,assisted,right-foot,,h,sofascore,16363712
 10165539,,152,16,2026-12-19,81,188,Torp,,0.782,0.266,0.042,shot,free-kick,right-foot,,a,sofascore,16363722
+10312568,,162,17,2026-12-27,8,188,Torp,,0.715,0.168,0.0107,shot,assisted,right-foot,,h,sofascore,16363734
+10313714,,162,17,2026-12-27,54,188,Torp,,0.853,0.523,0.0669,shot,assisted,left-foot,,h,sofascore,16363734
+10313991,,162,17,2026-12-27,71,188,Torp,,0.791,0.566,0.0152,shot,set-piece,right-foot,,h,sofascore,16363734

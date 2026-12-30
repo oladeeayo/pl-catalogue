@@ -3,3 +3,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9455266,,94,10,2026-11-06,9,233,Mykolenko,,0.845,0.419,0.136,shot,assisted,left-foot,,h,sofascore,16363914
 9808590,,114,12,2026-11-29,63,233,Mykolenko,,0.717,0.613,0.0199,shot,assisted,left-foot,,h,sofascore,16363668
 9927589,,135,14,2026-12-06,50,233,Mykolenko,,0.771,0.56,0.0281,shot,corner,left-foot,,h,sofascore,16363702
+10287840,,164,17,2026-12-26,34,233,Mykolenko,,0.903,0.497,0.0622,shot,assisted,head,,h,sofascore,16363736
+10288682,,164,17,2026-12-26,64,233,Mykolenko,,0.852,0.732,0.0183,shot,regular,left-foot,,h,sofascore,16363736
+10353221,,174,18,2026-12-29,54,233,Mykolenko,,0.843,0.611,0.0653,shot,assisted,left-foot,,h,sofascore,16363748

@@ -3,3 +3,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 690428,31193,12,2,2026-08-29 14:00:00,90,229,Tarkowski,,0.917,0.368,0.0669,Goal,FromCorner,RightFoot,None,a,understat,31193
 692872,31208,30,3,2026-09-06 13:00:00,69,229,Tarkowski,James Garner,0.903,0.605,0.0111,MissedShots,SetPiece,Head,Aerial,h,understat,31208
 695996,31226,43,5,2026-09-19 14:00:00,10,229,Tarkowski,,0.734,0.472,0.0156,MissedShots,OpenPlay,RightFoot,None,h,understat,31226
+10288188,,164,17,2026-12-26,47,229,Tarkowski,,0.867,0.678,0.0322,shot,assisted,left-foot,,h,sofascore,16363736
+10288376,,164,17,2026-12-26,53,229,Tarkowski,,0.761,0.517,0.0176,shot,assisted,right-foot,,h,sofascore,16363736
+10351541,,174,18,2026-12-29,25,229,Tarkowski,,0.867,0.395,0.0135,shot,throw-in-set-piece,head,,h,sofascore,16363748
