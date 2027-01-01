@@ -5,7 +5,7 @@ player_id,season,source,metric,value,fetched_at
 155,2026-27,fbref,fouls,0.0,2027-01-01
 155,2026-27,fbref,goals,3.0,2027-01-01
 155,2026-27,fbref,interceptions,0.0,2027-01-01
-155,2026-27,fbref,nineties,12.2,2027-01-01
+155,2026-27,fbref,nineties,12.200000000000001,2027-01-01
 155,2026-27,fbref,offsides,0.0,2027-01-01
 155,2026-27,fbref,own_goals,0.0,2027-01-01
 155,2026-27,fbref,red_cards,0.0,2027-01-01
