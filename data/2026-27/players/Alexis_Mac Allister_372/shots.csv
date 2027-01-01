@@ -31,3 +31,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10291323,,166,17,2026-12-26,70,372,Mac Allister,,0.911,0.523,0.1674,shot,set-piece,head,,a,sofascore,16363738
 10291383,,166,17,2026-12-26,81,372,Mac Allister,,0.756,0.501,0.0466,shot,assisted,left-foot,,a,sofascore,16363738
 10291442,,166,17,2026-12-26,84,372,Mac Allister,,0.811,0.569,0.089,shot,assisted,left-foot,,a,sofascore,16363738
+10365712,,171,18,2026-12-30,32,372,Mac Allister,,0.731,0.477,0.0274,shot,fast-break,right-foot,,a,sofascore,16363744
+10366215,,171,18,2026-12-30,46,372,Mac Allister,,0.86,0.299,0.0359,shot,regular,right-foot,,a,sofascore,16363744
+10366400,,171,18,2026-12-30,62,372,Mac Allister,,0.956,0.5,0.6127,shot,assisted,right-foot,,a,sofascore,16363744

@@ -15,3 +15,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9687294,,102,11,2026-11-21,43,469,N.Williams,,0.858,0.652,0.0391,shot,set-piece,right-foot,,a,sofascore,16363655
 9874903,,126,13,2026-12-02,14,469,N.Williams,,0.838,0.298,0.0244,shot,corner,right-foot,,a,sofascore,16363685
 9913834,,139,14,2026-12-05,60,469,N.Williams,,0.736,0.663,0.0208,shot,assisted,right-foot,,h,sofascore,16363707
+10365156,,179,18,2026-12-30,13,469,N.Williams,,0.866,0.283,0.0426,shot,fast-break,right-foot,,a,sofascore,16363754
+10365635,,179,18,2026-12-30,49,469,N.Williams,,0.836,0.448,0.0358,shot,corner,right-foot,,a,sofascore,16363754
+10365903,,179,18,2026-12-30,79,469,N.Williams,,0.921,0.301,0.0225,shot,assisted,right-foot,,a,sofascore,16363754
+10365904,,179,18,2026-12-30,79,469,N.Williams,,0.901,0.407,0.0233,shot,regular,head,,a,sofascore,16363754

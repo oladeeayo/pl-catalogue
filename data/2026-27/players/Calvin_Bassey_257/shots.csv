@@ -6,3 +6,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 700643,31253,74,8,2026-10-24 14:00:00,57,257,Bassey,Oscar Bobb,0.745,0.436,0.019,BlockedShot,OpenPlay,LeftFoot,Pass,a,understat,31253
 9344371,,81,9,2026-10-31,33,257,Bassey,,0.917,0.513,0.0873,shot,corner,left-foot,,a,sofascore,16363901
 9685214,,108,11,2026-11-21,69,257,Bassey,,0.96,0.691,0.0674,shot,assisted,left-foot,,a,sofascore,16363661
+10365157,,175,18,2026-12-30,12,257,Bassey,,0.967,0.536,0.5983,shot,corner,left-foot,,h,sofascore,16363749

@@ -1,2 +1,3 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 699573,31246,61,7,2026-10-18 13:00:00,52,71,Cook,,0.826,0.594,0.0924,BlockedShot,OpenPlay,LeftFoot,TakeOn,h,understat,31246
+10365700,,173,18,2026-12-30,50,71,Cook,,0.768,0.305,0.0292,shot,assisted,right-foot,,a,sofascore,16363747

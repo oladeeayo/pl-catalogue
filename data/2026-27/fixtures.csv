@@ -169,16 +169,16 @@ fixture_id,gw,kickoff_time,home_team,away_team,home_score,away_score,finished,st
 168,17,2026-12-27T16:30:00Z,Man Utd,Nott'm Forest,2.0,0.0,1,1,2,3,31346
 169,17,2026-12-26T20:00:00Z,Newcastle,Man City,1.0,2.0,1,1,4,3,31347
 170,17,2026-12-26T15:00:00Z,Spurs,Bournemouth,1.0,0.0,1,1,3,3,31348
-171,18,2026-12-30T20:15:00Z,Aston Villa,Liverpool,,,0,0,4,3,31350
-172,18,2026-12-30T19:30:00Z,Coventry City,Brentford,,,0,0,3,2,31351
-173,18,2026-12-30T19:30:00Z,Crystal Palace,Bournemouth,,,0,0,3,2,31352
-174,18,2026-12-29T20:15:00Z,Everton,Man City,0.0,0.0,0,1,4,3,31359
-175,18,2026-12-30T19:30:00Z,Fulham,Arsenal,,,0,0,4,2,31353
-176,18,2026-12-29T19:30:00Z,Hull City,Leeds,0.0,5.0,0,1,3,3,31358
-177,18,2026-12-30T20:15:00Z,Ipswich Town,Chelsea,,,0,0,3,2,31357
-178,18,2026-12-30T19:30:00Z,Man Utd,Sunderland,,,0,0,2,3,31356
-179,18,2026-12-30T19:30:00Z,Newcastle,Nott'm Forest,,,0,0,2,3,31355
-180,18,2026-12-29T19:30:00Z,Spurs,Brighton,1.0,1.0,0,1,4,3,31354
+171,18,2026-12-30T20:15:00Z,Aston Villa,Liverpool,2.0,5.0,1,1,4,3,31350
+172,18,2026-12-30T19:30:00Z,Coventry City,Brentford,1.0,3.0,1,1,3,2,31351
+173,18,2026-12-30T19:30:00Z,Crystal Palace,Bournemouth,0.0,2.0,1,1,3,2,31352
+174,18,2026-12-29T20:15:00Z,Everton,Man City,0.0,0.0,1,1,4,3,31359
+175,18,2026-12-30T19:30:00Z,Fulham,Arsenal,1.0,2.0,1,1,4,2,31353
+176,18,2026-12-29T19:30:00Z,Hull City,Leeds,0.0,5.0,1,1,3,3,31358
+177,18,2026-12-30T20:15:00Z,Ipswich Town,Chelsea,0.0,4.0,1,1,3,2,31357
+178,18,2026-12-30T19:30:00Z,Man Utd,Sunderland,2.0,0.0,1,1,2,3,31356
+179,18,2026-12-30T19:30:00Z,Newcastle,Nott'm Forest,2.0,2.0,1,1,2,3,31355
+180,18,2026-12-29T19:30:00Z,Spurs,Brighton,1.0,1.0,1,1,4,3,31354
 181,19,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,,,0,0,2,5,31361
 182,19,2027-01-02T17:30:00Z,Bournemouth,Aston Villa,,,0,0,3,3,31360
 183,19,2027-01-02T15:00:00Z,Brentford,Crystal Palace,,,0,0,2,4,31362

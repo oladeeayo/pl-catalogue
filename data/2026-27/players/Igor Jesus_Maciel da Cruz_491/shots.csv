@@ -16,3 +16,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9783675,,119,12,2026-11-27,5,491,Igor Jesus,,0.87,0.538,0.0809,shot,assisted,right-foot,,h,sofascore,16363673
 9913745,,139,14,2026-12-05,50,491,Igor Jesus,,0.816,0.509,0.1653,shot,fast-break,left-foot,,h,sofascore,16363707
 9913864,,139,14,2026-12-05,64,491,Igor Jesus,,0.76,0.519,0.0216,shot,assisted,right-foot,,h,sofascore,16363707
+10365768,,179,18,2026-12-30,67,491,Igor Jesus,,0.899,0.507,0.0971,shot,throw-in-set-piece,right-foot,,a,sofascore,16363754
+10365781,,179,18,2026-12-30,70,491,Igor Jesus,,0.855,0.309,0.0214,shot,throw-in-set-piece,right-foot,,a,sofascore,16363754
+10365787,,179,18,2026-12-30,71,491,Igor Jesus,,0.837,0.495,0.0999,shot,regular,right-foot,,a,sofascore,16363754

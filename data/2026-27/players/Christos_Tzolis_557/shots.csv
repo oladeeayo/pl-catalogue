@@ -14,3 +14,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10185605,,151,16,2026-12-20,7,557,Tzolis,,0.867,0.676,0.0498,shot,set-piece,right-foot,,h,sofascore,16363721
 10186040,,151,16,2026-12-20,43,557,Tzolis,,0.778,0.54,0.0318,shot,regular,left-foot,,h,sofascore,16363721
 10319144,,163,17,2026-12-27,45,557,Tzolis,,0.914,0.695,0.0606,shot,fast-break,right-foot,,a,sofascore,16363735
+10365359,,175,18,2026-12-30,41,557,Tzolis,,0.961,0.581,0.9287,shot,fast-break,left-foot,,a,sofascore,16363749
+10365775,,175,18,2026-12-30,70,557,Tzolis,,0.896,0.654,0.047,shot,assisted,right-foot,,a,sofascore,16363749

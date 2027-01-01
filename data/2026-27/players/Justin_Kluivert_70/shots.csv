@@ -26,3 +26,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10055681,,141,15,2026-12-13,6,70,Kluivert,,0.867,0.342,0.0679,shot,fast-break,right-foot,,a,sofascore,16363709
 10164569,,152,16,2026-12-19,53,70,Kluivert,,0.785,0.276,0.029,shot,assisted,right-foot,,h,sofascore,16363722
 10286904,,170,17,2026-12-26,2,70,Kluivert,,0.774,0.53,0.0628,shot,regular,right-foot,,a,sofascore,16363743
+10365889,,173,18,2026-12-30,72,70,Kluivert,,0.778,0.566,0.077,shot,assisted,left-foot,,a,sofascore,16363747
+10366213,,173,18,2026-12-30,90,70,Kluivert,,0.885,0.5,0.7884,shot,penalty,right-foot,,a,sofascore,16363747

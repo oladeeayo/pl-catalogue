@@ -2,3 +2,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9876912,,122,13,2026-12-02,69,74,Brooks,,0.927,0.604,0.1737,shot,assisted,right-foot,,h,sofascore,16363678
 10058595,,141,15,2026-12-13,81,74,Brooks,,0.877,0.491,0.1458,shot,regular,right-foot,,a,sofascore,16363709
 10165873,,152,16,2026-12-19,90,74,Brooks,,0.953,0.549,0.2798,shot,assisted,head,,h,sofascore,16363722
+10365893,,173,18,2026-12-30,72,74,Brooks,,0.913,0.332,0.0936,shot,regular,left-foot,,a,sofascore,16363747
+10366217,,173,18,2026-12-30,90,74,Brooks,,0.908,0.491,0.7632,shot,assisted,left-foot,,a,sofascore,16363747

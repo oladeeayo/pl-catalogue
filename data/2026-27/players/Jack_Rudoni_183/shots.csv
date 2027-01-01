@@ -25,3 +25,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10060707,,143,15,2026-12-13,26,183,Rudoni,,0.892,0.321,0.0315,shot,assisted,right-foot,,h,sofascore,16363712
 10061497,,143,15,2026-12-13,45,183,Rudoni,,0.917,0.644,0.0477,shot,throw-in-set-piece,left-foot,,h,sofascore,16363712
 10062648,,143,15,2026-12-13,72,183,Rudoni,,0.851,0.412,0.0896,shot,assisted,left-foot,,h,sofascore,16363712
+10365141,,172,18,2026-12-30,6,183,Rudoni,,0.849,0.507,0.06,shot,regular,left-foot,,h,sofascore,16363745
+10365230,,172,18,2026-12-30,27,183,Rudoni,,0.912,0.34,0.0545,shot,assisted,right-foot,,h,sofascore,16363745
+10365288,,172,18,2026-12-30,39,183,Rudoni,,0.756,0.409,0.0527,shot,regular,right-foot,,h,sofascore,16363745
+10365632,,172,18,2026-12-30,49,183,Rudoni,,0.747,0.707,0.0074,shot,regular,left-foot,,h,sofascore,16363745

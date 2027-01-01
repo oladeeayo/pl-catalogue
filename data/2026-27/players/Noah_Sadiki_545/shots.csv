@@ -10,3 +10,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9875195,,127,13,2026-12-02,35,545,Sadiki,,0.853,0.544,0.1035,shot,assisted,left-foot,,a,sofascore,16363687
 10184884,,160,16,2026-12-20,66,545,Sadiki,,0.805,0.424,0.047,shot,regular,left-foot,,h,sofascore,16363731
 10288791,,164,17,2026-12-26,70,545,Sadiki,,0.766,0.615,0.042,shot,assisted,right-foot,,a,sofascore,16363736
+10365228,,178,18,2026-12-30,27,545,Sadiki,,0.824,0.63,0.0145,shot,set-piece,left-foot,,a,sofascore,16363753
+10365887,,178,18,2026-12-30,77,545,Sadiki,,0.929,0.362,0.0717,shot,assisted,right-foot,,a,sofascore,16363753

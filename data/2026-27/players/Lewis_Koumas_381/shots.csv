@@ -5,3 +5,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 699023,31242,62,7,2026-10-17 14:00:00,93,381,Koumas,Virgil van Dijk,0.772,0.639,0.0517,SavedShot,OpenPlay,RightFoot,Pass,a,understat,31242
 9876255,,127,13,2026-12-02,89,381,Koumas,,0.946,0.568,0.104,shot,corner,head,,h,sofascore,16363687
 10038179,,148,15,2026-12-12,84,381,Koumas,,0.949,0.481,0.3719,shot,assisted,right-foot,,h,sofascore,16363717
+10366486,,171,18,2026-12-30,87,381,Koumas,,0.966,0.48,0.8809,shot,assisted,right-foot,,a,sofascore,16363744
+10366489,,171,18,2026-12-30,90,381,Koumas,,0.951,0.568,0.1874,shot,assisted,left-foot,,a,sofascore,16363744

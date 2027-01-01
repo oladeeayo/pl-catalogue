@@ -13,3 +13,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9912454,,137,14,2026-12-05,40,655,Gboho,,0.732,0.601,0.019,shot,assisted,right-foot,,a,sofascore,16363705
 10165638,,152,16,2026-12-19,86,655,Gboho,,0.931,0.711,0.0379,shot,throw-in-set-piece,right-foot,,a,sofascore,16363722
 10312435,,162,17,2026-12-27,5,655,Gboho,,0.799,0.38,0.134,shot,regular,right-foot,,h,sofascore,16363734
+10365286,,172,18,2026-12-30,40,655,Gboho,,0.771,0.622,0.029,shot,regular,right-foot,,h,sofascore,16363745
+10365378,,172,18,2026-12-30,45,655,Gboho,,0.898,0.617,0.104,shot,assisted,right-foot,,h,sofascore,16363745
+10365637,,172,18,2026-12-30,50,655,Gboho,,0.864,0.673,0.0475,shot,assisted,right-foot,,h,sofascore,16363745

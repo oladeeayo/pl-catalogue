@@ -1,24 +1,24 @@
 {
   "season": "2026-27",
-  "exported_at": "2026-12-30T07:11:22",
+  "exported_at": "2027-01-01T16:19:19",
   "gw_range": [
     1,
     18
   ],
   "counts": {
-    "players": 692,
+    "players": 695,
     "clubs": 20,
     "fixtures": 380,
-    "player_fixture_rows": 12019,
-    "shots": 4781,
+    "player_fixture_rows": 12022,
+    "shots": 4978,
     "market_rows": 1062,
-    "season_stats_rows": 40261,
+    "season_stats_rows": 41344,
     "history_rows": 2120,
-    "xp_rows": 26296,
-    "transfer_rows": 1904,
+    "xp_rows": 26410,
+    "transfer_rows": 1905,
     "club_stats_rows": 2440,
-    "player_folders": 692,
-    "csv_files": 4872
+    "player_folders": 695,
+    "csv_files": 4893
   },
   "sources": [
     "fpl",

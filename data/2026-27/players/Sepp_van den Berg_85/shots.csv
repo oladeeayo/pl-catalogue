@@ -4,3 +4,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9914997,,133,14,2026-12-05,18,85,Van den Berg,,0.939,0.417,0.0557,shot,corner,head,,h,sofascore,16363700
 10161655,,153,16,2026-12-19,64,85,Van den Berg,,0.918,0.53,0.0721,shot,corner,head,,h,sofascore,16363723
 10161739,,153,16,2026-12-19,64,85,Van den Berg,,0.934,0.438,0.1293,shot,throw-in-set-piece,left-foot,,h,sofascore,16363723
+10365143,,172,18,2026-12-30,4,85,Van den Berg,,0.923,0.703,0.0254,shot,corner,left-foot,,a,sofascore,16363745
+10365181,,172,18,2026-12-30,21,85,Van den Berg,,0.931,0.547,0.0925,shot,corner,head,,a,sofascore,16363745

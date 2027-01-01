@@ -29,3 +29,7 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10286929,,167,17,2026-12-26,5,106,Thiago,,0.911,0.454,0.1831,shot,assisted,head,,a,sofascore,16363740
 10287775,,167,17,2026-12-26,32,106,Thiago,,0.722,0.423,0.012,shot,assisted,right-foot,,a,sofascore,16363740
 10289453,,167,17,2026-12-26,90,106,Thiago,,0.887,0.477,0.133,shot,set-piece,left-foot,,a,sofascore,16363740
+10365160,,172,18,2026-12-30,14,106,Thiago,,0.955,0.493,0.2766,shot,throw-in-set-piece,head,,a,sofascore,16363745
+10365364,,172,18,2026-12-30,45,106,Thiago,,0.885,0.5,0.7884,shot,penalty,right-foot,,a,sofascore,16363745
+10365758,,172,18,2026-12-30,63,106,Thiago,,0.907,0.477,0.0693,shot,assisted,head,,a,sofascore,16363745
+10366019,,172,18,2026-12-30,87,106,Thiago,,0.974,0.667,0.1035,shot,regular,left-foot,,a,sofascore,16363745

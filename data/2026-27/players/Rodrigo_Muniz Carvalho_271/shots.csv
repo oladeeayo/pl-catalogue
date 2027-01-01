@@ -19,3 +19,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10038263,,145,15,2026-12-12,86,271,Muniz,,0.893,0.457,0.1272,shot,corner,left-foot,,h,sofascore,16363714
 10038319,,145,15,2026-12-12,89,271,Muniz,,0.926,0.505,0.1219,shot,assisted,head,,h,sofascore,16363714
 10163173,,156,16,2026-12-19,21,271,Muniz,,0.863,0.36,0.0702,shot,fast-break,right-foot,,a,sofascore,16363727
+10365235,,175,18,2026-12-30,28,271,Muniz,,0.954,0.536,0.2195,shot,set-piece,right-foot,,h,sofascore,16363749
+10365269,,175,18,2026-12-30,34,271,Muniz,,0.85,0.454,0.0452,shot,assisted,right-foot,,h,sofascore,16363749

@@ -13,3 +13,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10057606,,141,15,2026-12-13,56,452,Bruno G.,,0.946,0.474,0.3549,shot,throw-in-set-piece,right-foot,,h,sofascore,16363709
 10185692,,151,16,2026-12-20,11,452,Bruno G.,,0.834,0.487,0.0508,shot,assisted,right-foot,,h,sofascore,16363721
 10186497,,151,16,2026-12-20,61,452,Bruno G.,,0.965,0.617,0.0526,shot,corner,head,,h,sofascore,16363721
+10365164,,175,18,2026-12-30,17,452,Bruno G.,,0.887,0.497,0.0392,shot,assisted,head,,a,sofascore,16363749
+10365227,,175,18,2026-12-30,26,452,Bruno G.,,0.971,0.405,0.1254,shot,set-piece,head,,a,sofascore,16363749
+10365639,,175,18,2026-12-30,53,452,Bruno G.,,0.872,0.624,0.1341,shot,assisted,right-foot,,a,sofascore,16363749
+10365776,,175,18,2026-12-30,70,452,Bruno G.,,0.849,0.513,0.0422,shot,assisted,right-foot,,a,sofascore,16363749
+10365778,,175,18,2026-12-30,70,452,Bruno G.,,0.862,0.491,0.1156,shot,assisted,right-foot,,a,sofascore,16363749

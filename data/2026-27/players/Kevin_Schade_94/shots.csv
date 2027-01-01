@@ -28,3 +28,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10037882,,145,15,2026-12-12,67,94,Schade,,0.902,0.512,0.059,shot,throw-in-set-piece,head,,a,sofascore,16363714
 10161757,,153,16,2026-12-19,69,94,Schade,,0.862,0.658,0.0418,shot,assisted,left-foot,,h,sofascore,16363723
 10289002,,167,17,2026-12-26,80,94,Schade,,0.878,0.491,0.1023,shot,assisted,left-foot,,a,sofascore,16363740
+10365178,,172,18,2026-12-30,21,94,Schade,,0.906,0.454,0.0571,shot,assisted,head,,a,sofascore,16363745
+10365895,,172,18,2026-12-30,76,94,Schade,,0.884,0.535,0.0333,shot,assisted,head,,a,sofascore,16363745
+10366033,,172,18,2026-12-30,90,94,Schade,,0.872,0.6,0.0306,shot,assisted,head,,a,sofascore,16363745

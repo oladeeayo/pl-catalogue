@@ -1,3 +1,5 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
 10183932,,159,16,2026-12-20,14,478,Netz,,0.885,0.674,0.0838,shot,assisted,left-foot,,h,sofascore,16363730
 10316970,,168,17,2026-12-27,61,478,Netz,,0.884,0.693,0.0411,shot,assisted,left-foot,,a,sofascore,16363741
+10365146,,179,18,2026-12-30,6,478,Netz,,0.782,0.423,0.0424,shot,throw-in-set-piece,left-foot,,a,sofascore,16363754
+10365710,,179,18,2026-12-30,59,478,Netz,,0.817,0.616,0.0452,shot,regular,right-foot,,a,sofascore,16363754

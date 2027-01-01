@@ -13,3 +13,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10165291,,152,16,2026-12-19,76,78,Kroupi.Jr,,0.978,0.665,0.05,shot,assisted,right-foot,,h,sofascore,16363722
 10165599,,152,16,2026-12-19,84,78,Kroupi.Jr,,0.752,0.548,0.0199,shot,assisted,right-foot,,h,sofascore,16363722
 10288043,,170,17,2026-12-26,45,78,Kroupi.Jr,,0.91,0.399,0.1431,shot,assisted,right-foot,,a,sofascore,16363743
+10365365,,173,18,2026-12-30,45,78,Kroupi.Jr,,0.905,0.483,0.1129,shot,regular,right-foot,,a,sofascore,16363747
+10365706,,173,18,2026-12-30,52,78,Kroupi.Jr,,0.931,0.411,0.086,shot,assisted,left-foot,,a,sofascore,16363747

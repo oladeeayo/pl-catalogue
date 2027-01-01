@@ -21,3 +21,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 9875871,,126,13,2026-12-02,56,472,Murillo,,0.791,0.536,0.1101,shot,free-kick,left-foot,,a,sofascore,16363685
 10317196,,168,17,2026-12-27,64,472,Murillo,,0.729,0.596,0.0185,shot,assisted,left-foot,,a,sofascore,16363741
 10317200,,168,17,2026-12-27,68,472,Murillo,,0.968,0.677,0.013,shot,set-piece,head,,a,sofascore,16363741
+10365147,,179,18,2026-12-30,8,472,Murillo,,0.859,0.502,0.0562,shot,corner,left-foot,,a,sofascore,16363754
+10365158,,179,18,2026-12-30,14,472,Murillo,,0.927,0.532,0.0962,shot,corner,head,,a,sofascore,16363754
+10365287,,179,18,2026-12-30,39,472,Murillo,,0.76,0.701,0.0167,shot,assisted,left-foot,,a,sofascore,16363754

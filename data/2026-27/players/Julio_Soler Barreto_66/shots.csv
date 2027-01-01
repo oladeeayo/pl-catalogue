@@ -1,1 +1,3 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+10365153,,173,18,2026-12-30,11,66,Soler,,0.784,0.752,0.0142,shot,corner,left-foot,,a,sofascore,16363747
+10365381,,173,18,2026-12-30,45,66,Soler,,0.889,0.694,0.0509,shot,fast-break,left-foot,,a,sofascore,16363747

@@ -42,3 +42,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10161864,,153,16,2026-12-19,79,453,Barnes,,0.878,0.379,0.0541,shot,assisted,right-foot,,a,sofascore,16363723
 10292472,,169,17,2026-12-26,24,453,Barnes,,0.753,0.469,0.0199,shot,regular,right-foot,,h,sofascore,16363742
 10293246,,169,17,2026-12-26,58,453,Barnes,,0.891,0.594,0.0249,shot,assisted,head,,h,sofascore,16363742
+10365152,,179,18,2026-12-30,10,453,Barnes,,0.907,0.494,0.2562,shot,regular,left-foot,,h,sofascore,16363754
+10365203,,179,18,2026-12-30,20,453,Barnes,,0.924,0.484,0.3902,shot,set-piece,head,,h,sofascore,16363754
+10365759,,179,18,2026-12-30,61,453,Barnes,,0.85,0.581,0.0974,shot,assisted,right-foot,,h,sofascore,16363754

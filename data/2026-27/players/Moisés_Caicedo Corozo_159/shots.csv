@@ -3,3 +3,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 698796,31240,64,7,2026-10-17 11:30:00,39,159,Caicedo,Jordan Henderson,0.866,0.367,0.0236,ShotOnPost,FromCorner,RightFoot,Chipped,a,understat,31240
 9875900,,124,13,2026-12-02,72,159,Caicedo,,0.858,0.399,0.0475,shot,assisted,right-foot,,h,sofascore,16363680
 9908069,,134,14,2026-12-05,17,159,Caicedo,,0.923,0.468,0.0857,shot,corner,head,,h,sofascore,16363701
+10365756,,177,18,2026-12-30,37,159,Caicedo,,0.924,0.479,0.1495,shot,corner,head,,a,sofascore,16363752
+10366201,,177,18,2026-12-30,50,159,Caicedo,,0.854,0.392,0.0444,shot,corner,right-foot,,a,sofascore,16363752

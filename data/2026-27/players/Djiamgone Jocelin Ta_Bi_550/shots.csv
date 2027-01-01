@@ -1,1 +1,3 @@
 shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y,xg,result,situation,shot_type,last_action,h_a,source,provider_match_id
+10365170,,178,18,2026-12-30,18,550,Jocelin.T,,0.852,0.407,0.0765,shot,throw-in-set-piece,left-foot,,a,sofascore,16363753
+10365717,,178,18,2026-12-30,61,550,Jocelin.T,,0.956,0.373,0.0489,shot,assisted,left-foot,,a,sofascore,16363753
