@@ -8,3 +8,6 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10058656,,142,15,2026-12-13,84,243,Alcaraz,,0.866,0.617,0.1609,shot,regular,right-foot,,a,sofascore,16363710
 10289277,,164,17,2026-12-26,85,243,Alcaraz,,0.75,0.419,0.0489,shot,regular,right-foot,,h,sofascore,16363736
 10351548,,174,18,2026-12-29,28,243,Alcaraz,,0.912,0.53,0.5782,shot,regular,left-foot,,h,sofascore,16363748
+10376655,,186,19,2027-01-01,42,243,Alcaraz,,0.915,0.611,0.1263,shot,fast-break,left-foot,,a,sofascore,16363763
+10376728,,186,19,2027-01-01,64,243,Alcaraz,,0.726,0.41,0.0141,shot,set-piece,right-foot,,a,sofascore,16363763
+10376766,,186,19,2027-01-01,80,243,Alcaraz,,0.799,0.482,0.0496,shot,throw-in-set-piece,right-foot,,a,sofascore,16363763

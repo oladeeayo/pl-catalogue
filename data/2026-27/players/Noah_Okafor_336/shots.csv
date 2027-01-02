@@ -21,3 +21,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10286029,,161,17,2026-12-26,72,336,Okafor,,0.892,0.546,0.1551,shot,assisted,right-foot,,a,sofascore,16363733
 10350762,,176,18,2026-12-29,31,336,Okafor,,0.87,0.671,0.0414,shot,regular,left-foot,,a,sofascore,16363750
 10351373,,176,18,2026-12-29,47,336,Okafor,,0.862,0.75,0.0284,shot,assisted,right-foot,,a,sofascore,16363750
+10376623,,186,19,2027-01-01,8,336,Okafor,,0.89,0.678,0.0509,shot,assisted,right-foot,,h,sofascore,16363763
+10376624,,186,19,2027-01-01,9,336,Okafor,,0.877,0.575,0.2251,shot,fast-break,left-foot,,h,sofascore,16363763

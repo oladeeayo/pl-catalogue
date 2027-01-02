@@ -2,3 +2,4 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 697967,31237,56,6,2026-10-11 13:00:00,41,231,Keane,James Garner,0.872,0.408,0.0118,BlockedShot,FromCorner,Head,Aerial,a,understat,31237
 9927004,,135,14,2026-12-06,29,231,Keane,,0.901,0.403,0.0539,shot,set-piece,right-foot,,h,sofascore,16363702
 9927308,,135,14,2026-12-06,43,231,Keane,,0.977,0.423,0.1193,shot,corner,head,,h,sofascore,16363702
+10376729,,186,19,2027-01-01,64,231,Keane,,0.849,0.56,0.0392,shot,set-piece,right-foot,,a,sofascore,16363763

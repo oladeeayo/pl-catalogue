@@ -39,3 +39,8 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10166117,,156,16,2026-12-19,90,346,Calvert-Lewin,,0.97,0.458,0.7059,shot,fast-break,right-foot,,h,sofascore,16363727
 10286009,,161,17,2026-12-26,63,346,Calvert-Lewin,,0.923,0.416,0.0597,shot,assisted,head,,a,sofascore,16363733
 10350313,,176,18,2026-12-29,5,346,Calvert-Lewin,,0.885,0.5,0.7884,shot,penalty,right-foot,,a,sofascore,16363750
+10376625,,186,19,2027-01-01,21,346,Calvert-Lewin,,0.948,0.532,0.5803,shot,assisted,left-foot,,h,sofascore,16363763
+10376627,,186,19,2027-01-01,33,346,Calvert-Lewin,,0.909,0.401,0.2772,shot,assisted,right-foot,,h,sofascore,16363763
+10376657,,186,19,2027-01-01,45,346,Calvert-Lewin,,0.933,0.444,0.2835,shot,regular,right-foot,,h,sofascore,16363763
+10376730,,186,19,2027-01-01,65,346,Calvert-Lewin,,0.921,0.63,0.0715,shot,assisted,left-foot,,h,sofascore,16363763
+10376767,,186,19,2027-01-01,81,346,Calvert-Lewin,,0.836,0.435,0.099,shot,regular,left-foot,,h,sofascore,16363763

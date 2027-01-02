@@ -24,3 +24,5 @@ shot_id,us_match_id,fixture_id,gw,date,minute,player_id,player,assisted_name,x,y
 10285540,,161,17,2026-12-26,48,330,Bogle,,0.746,0.405,0.02,shot,corner,right-foot,,a,sofascore,16363733
 10286054,,161,17,2026-12-26,74,330,Bogle,,0.771,0.662,0.029,shot,corner,right-foot,,a,sofascore,16363733
 10286116,,161,17,2026-12-26,89,330,Bogle,,0.877,0.431,0.089,shot,regular,left-foot,,a,sofascore,16363733
+10376656,,186,19,2027-01-01,45,330,Bogle,,0.886,0.303,0.0377,shot,assisted,right-foot,,h,sofascore,16363763
+10376733,,186,19,2027-01-01,72,330,Bogle,,0.811,0.505,0.0421,shot,corner,left-foot,,h,sofascore,16363763

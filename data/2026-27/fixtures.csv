@@ -184,7 +184,7 @@ fixture_id,gw,kickoff_time,home_team,away_team,home_score,away_score,finished,st
 183,19,2027-01-02T15:00:00Z,Brentford,Crystal Palace,,,0,0,2,4,31362
 184,19,2027-01-02T12:30:00Z,Brighton,Man Utd,,,0,0,2,4,31363
 185,19,2027-01-03T14:00:00Z,Chelsea,Newcastle,,,0,0,3,4,31364
-186,19,2027-01-01T20:00:00Z,Leeds,Everton,,,0,0,3,4,31365
+186,19,2027-01-01T20:00:00Z,Leeds,Everton,3.0,1.0,0,1,3,4,31365
 187,19,2027-01-02T15:00:00Z,Liverpool,Coventry City,,,0,0,2,4,31366
 188,19,2027-01-03T16:30:00Z,Man City,Spurs,,,0,0,3,5,31367
 189,19,2027-01-02T15:00:00Z,Nott'm Forest,Fulham,,,0,0,2,3,31369
